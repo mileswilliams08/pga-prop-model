@@ -724,3 +724,13 @@ date,tournament,round,player,category,line,source,model_prob,picked_side,actual_
 2026-11-15,VidantaWorld Mexico Open,4,Hank Lebioda,strokes,71.5,prizepicks,0.6998318703395907,under,69.0,hit,False
 2026-11-15,VidantaWorld Mexico Open,4,Austin Smotherman,birdies,4.5,prizepicks,0.6275388568944049,over,6,hit,False
 2026-11-15,VidantaWorld Mexico Open,4,Austin Smotherman,strokes,70.5,prizepicks,0.6695123502946878,under,68.0,hit,False
+2026-12-02,VidantaWorld Mexico Open,1,Sepp Straka,birdies,4.5,prizepicks,0.5293313191134845,under,6,miss,False
+2026-12-02,VidantaWorld Mexico Open,1,Sepp Straka,strokes,70.5,prizepicks,0.5524686553004226,under,66.0,hit,False
+2026-12-02,VidantaWorld Mexico Open,1,Sepp Straka,pars,10.5,prizepicks,0.5670520991821589,over,10,miss,False
+2026-12-02,VidantaWorld Mexico Open,1,Michael Brennan,strokes,70.0,prizepicks,0.5835536921536965,under,69.0,hit,False
+2026-12-02,VidantaWorld Mexico Open,1,Michael Brennan,pars,10.5,prizepicks,0.5658080290147098,over,13,hit,False
+2026-12-02,VidantaWorld Mexico Open,1,Michael Brennan,bogeys,2.5,prizepicks,0.5383971805560764,over,2,miss,False
+2026-12-02,VidantaWorld Mexico Open,1,Keegan Bradley,strokes,70.5,prizepicks,0.5901981535810965,under,69.0,hit,False
+2026-12-02,VidantaWorld Mexico Open,1,Keegan Bradley,pars,11.0,prizepicks,0.5295510665241285,under,9,hit,False
+2026-12-02,VidantaWorld Mexico Open,1,Ryan Gerard,strokes,70.0,prizepicks,0.6158865927022089,under,66.0,hit,False
+2026-12-02,VidantaWorld Mexico Open,1,Ryan Gerard,pars,11.0,prizepicks,0.5243183716889092,over,11,push,False

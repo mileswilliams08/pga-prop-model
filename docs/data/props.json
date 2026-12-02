@@ -1,6 +1,6 @@
 {
   "tournament_name": "VidantaWorld Mexico Open",
-  "generated_at": "2026-11-30T21:30:28.062166+00:00",
+  "generated_at": "2026-12-02T05:52:22.513561+00:00",
   "course_par": 71,
   "props": [
     {
@@ -190,8 +190,8 @@
       "fairways": {
         "line": 8.5,
         "source": null,
-        "over": 0.9444168649504516,
-        "under": 0.05558313504954837
+        "over": 0.9444168649504489,
+        "under": 0.05558313504955115
       },
       "birdies": {
         "line": 3.5,
@@ -372,8 +372,8 @@
       "birdies": {
         "line": 3.5,
         "source": null,
-        "over": 0.6908619383939162,
-        "under": 0.3091380616060838
+        "over": 0.6908619383939161,
+        "under": 0.3091380616060839
       },
       "strokes": {
         "line": 70.5,
@@ -474,7 +474,7 @@
         "source": null,
         "experimental": true,
         "expected": 11.05,
-        "over": 0.42247489028005286,
+        "over": 0.42247489028005275,
         "under": 0.5775251097199472
       },
       "bogeys": {
@@ -816,28 +816,56 @@
         "under": 0.2552119889127077
       },
       "strokes": {
-        "line": 70.5,
-        "source": null,
-        "under": 0.6743495981659082,
-        "over": 0.3256504018340918
+        "line": 69.5,
+        "source": "prizepicks",
+        "odds_type": "standard",
+        "under": 0.5377683084067388,
+        "over": 0.46223169159326116
       },
       "pars": {
-        "line": 11.5,
-        "source": null,
+        "line": 11.0,
+        "source": "prizepicks",
+        "odds_type": "standard",
         "experimental": true,
         "expected": 10.81,
-        "over": 0.37687239557654933,
-        "under": 0.6231276044234506
+        "over": 0.4642835083954104,
+        "under": 0.5357164916045896
       },
       "bogeys": {
-        "line": 2.5,
-        "source": null,
+        "line": 2.0,
+        "source": "prizepicks",
+        "odds_type": "standard",
         "experimental": true,
         "expected": 2.78,
-        "over": 0.5264658176823452,
-        "under": 0.47353418231765476
+        "over": 0.6897400894992861,
+        "under": 0.3102599105007139
       },
-      "platform_lines": []
+      "platform_lines": [
+        {
+          "source": "prizepicks",
+          "category": "strokes",
+          "line": 69.5,
+          "odds_type": "standard"
+        },
+        {
+          "source": "prizepicks",
+          "category": "pars",
+          "line": 11.0,
+          "odds_type": "standard"
+        },
+        {
+          "source": "prizepicks",
+          "category": "birdies",
+          "line": 4.5,
+          "odds_type": "goblin"
+        },
+        {
+          "source": "prizepicks",
+          "category": "bogeys",
+          "line": 2.0,
+          "odds_type": "standard"
+        }
+      ]
     },
     {
       "player": "Brice Garnett",
@@ -922,8 +950,8 @@
         "source": null,
         "experimental": true,
         "expected": 3.05,
-        "over": 0.5892074440478404,
-        "under": 0.4107925559521596
+        "over": 0.5892074440478403,
+        "under": 0.4107925559521597
       },
       "platform_lines": []
     },
@@ -1142,8 +1170,8 @@
         "source": null,
         "experimental": true,
         "expected": 2.7,
-        "over": 0.5060815820733103,
-        "under": 0.49391841792668967
+        "over": 0.5060815820733102,
+        "under": 0.4939184179266898
       },
       "platform_lines": []
     },
@@ -1152,8 +1180,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.693839627028467,
-        "under": 0.306160372971533
+        "over": 0.6938396270284718,
+        "under": 0.3061603729715282
       },
       "fairways": {
         "line": 8.5,
@@ -1196,8 +1224,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.5409164475257583,
-        "under": 0.4590835524742417
+        "over": 0.540916447525792,
+        "under": 0.45908355247420796
       },
       "fairways": {
         "line": 8.5,
@@ -1284,8 +1312,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.6656774907360227,
-        "under": 0.33432250926397733
+        "over": 0.665677490736025,
+        "under": 0.334322509263975
       },
       "fairways": {
         "line": 8.5,
@@ -1494,8 +1522,8 @@
         "source": null,
         "experimental": true,
         "expected": 2.77,
-        "over": 0.5237542952492569,
-        "under": 0.4762457047507431
+        "over": 0.5237542952492568,
+        "under": 0.47624570475074324
       },
       "platform_lines": []
     },
@@ -1538,8 +1566,8 @@
         "source": null,
         "experimental": true,
         "expected": 2.71,
-        "over": 0.5097736672181873,
-        "under": 0.4902263327818127
+        "over": 0.5097736672181872,
+        "under": 0.4902263327818128
       },
       "platform_lines": []
     },
@@ -1548,8 +1576,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.6471978343223582,
-        "under": 0.3528021656776418
+        "over": 0.6471978343223957,
+        "under": 0.35280216567760425
       },
       "fairways": {
         "line": 8.5,
@@ -1706,7 +1734,7 @@
         "source": null,
         "experimental": true,
         "expected": 10.92,
-        "over": 0.39755420182610735,
+        "over": 0.3975542018261073,
         "under": 0.6024457981738927
       },
       "bogeys": {
@@ -1866,34 +1894,69 @@
         "under": 0.1120568594300213
       },
       "birdies": {
-        "line": 3.5,
-        "source": null,
-        "over": 0.7085431955110684,
-        "under": 0.29145680448893163
+        "line": 5.0,
+        "source": "prizepicks",
+        "odds_type": "standard",
+        "over": 0.40948704135836644,
+        "under": 0.5905129586416336
       },
       "strokes": {
-        "line": 70.5,
-        "source": null,
-        "under": 0.6522921670858353,
-        "over": 0.34770783291416474
+        "line": 69.5,
+        "source": "prizepicks",
+        "odds_type": "standard",
+        "under": 0.5137103072495096,
+        "over": 0.4862896927504904
       },
       "pars": {
-        "line": 11.5,
-        "source": null,
+        "line": 11.0,
+        "source": "prizepicks",
+        "odds_type": "standard",
         "experimental": true,
         "expected": 10.9,
-        "over": 0.39401457407517865,
-        "under": 0.6059854259248214
+        "over": 0.48574431057524753,
+        "under": 0.5142556894247525
       },
       "bogeys": {
-        "line": 2.5,
-        "source": null,
+        "line": 2.0,
+        "source": "prizepicks",
+        "odds_type": "standard",
         "experimental": true,
         "expected": 2.75,
-        "over": 0.5182778501321729,
-        "under": 0.48172214986782713
+        "over": 0.680848875754124,
+        "under": 0.319151124245876
       },
-      "platform_lines": []
+      "platform_lines": [
+        {
+          "source": "prizepicks",
+          "category": "strokes",
+          "line": 69.5,
+          "odds_type": "standard"
+        },
+        {
+          "source": "prizepicks",
+          "category": "pars",
+          "line": 11.0,
+          "odds_type": "standard"
+        },
+        {
+          "source": "prizepicks",
+          "category": "birdies",
+          "line": 5.0,
+          "odds_type": "standard"
+        },
+        {
+          "source": "prizepicks",
+          "category": "birdies",
+          "line": 4.5,
+          "odds_type": "goblin"
+        },
+        {
+          "source": "prizepicks",
+          "category": "bogeys",
+          "line": 2.0,
+          "odds_type": "standard"
+        }
+      ]
     },
     {
       "player": "Adam Svensson",
@@ -1944,8 +2007,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.5646488266457532,
-        "under": 0.4353511733542468
+        "over": 0.5646488266457549,
+        "under": 0.4353511733542451
       },
       "fairways": {
         "line": 8.5,
@@ -2032,8 +2095,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.6075643424180853,
-        "under": 0.3924356575819147
+        "over": 0.6075643424180779,
+        "under": 0.3924356575819221
       },
       "fairways": {
         "line": 8.5,
@@ -2082,14 +2145,14 @@
       "fairways": {
         "line": 8.5,
         "source": null,
-        "over": 0.8856657282546404,
-        "under": 0.1143342717453596
+        "over": 0.8856657282546403,
+        "under": 0.1143342717453597
       },
       "birdies": {
         "line": 3.5,
         "source": null,
-        "over": 0.677619684390235,
-        "under": 0.322380315609765
+        "over": 0.6776196843902349,
+        "under": 0.3223803156097651
       },
       "strokes": {
         "line": 70.5,
@@ -2220,8 +2283,8 @@
       "birdies": {
         "line": 3.5,
         "source": null,
-        "over": 0.6648035494942254,
-        "under": 0.3351964505057746
+        "over": 0.664803549494249,
+        "under": 0.335196450505751
       },
       "strokes": {
         "line": 70.5,
@@ -2242,8 +2305,8 @@
         "source": null,
         "experimental": true,
         "expected": 2.99,
-        "over": 0.5755472660511757,
-        "under": 0.4244527339488243
+        "over": 0.5755472660511838,
+        "under": 0.4244527339488162
       },
       "platform_lines": []
     },
@@ -2268,28 +2331,56 @@
         "under": 0.2961305435159469
       },
       "strokes": {
-        "line": 70.5,
-        "source": null,
-        "under": 0.6512764884753222,
-        "over": 0.34872351152467784
+        "line": 70.0,
+        "source": "prizepicks",
+        "odds_type": "standard",
+        "under": 0.5832432687242319,
+        "over": 0.41675673127576807
       },
       "pars": {
-        "line": 11.5,
-        "source": null,
+        "line": 11.0,
+        "source": "prizepicks",
+        "odds_type": "standard",
         "experimental": true,
         "expected": 10.92,
-        "over": 0.39695509702333026,
-        "under": 0.6030449029766698
+        "over": 0.4894059720912693,
+        "under": 0.5105940279087307
       },
       "bogeys": {
-        "line": 2.5,
-        "source": null,
+        "line": 2.0,
+        "source": "prizepicks",
+        "odds_type": "standard",
         "experimental": true,
         "expected": 2.73,
-        "over": 0.5153251087191165,
-        "under": 0.4846748912808835
+        "over": 0.6776135887767651,
+        "under": 0.32238641122323486
       },
-      "platform_lines": []
+      "platform_lines": [
+        {
+          "source": "prizepicks",
+          "category": "strokes",
+          "line": 70.0,
+          "odds_type": "standard"
+        },
+        {
+          "source": "prizepicks",
+          "category": "pars",
+          "line": 11.0,
+          "odds_type": "standard"
+        },
+        {
+          "source": "prizepicks",
+          "category": "birdies",
+          "line": 4.5,
+          "odds_type": "goblin"
+        },
+        {
+          "source": "prizepicks",
+          "category": "bogeys",
+          "line": 2.0,
+          "odds_type": "standard"
+        }
+      ]
     },
     {
       "player": "Hayden Buckley",
@@ -2346,8 +2437,8 @@
       "fairways": {
         "line": 8.5,
         "source": null,
-        "over": 0.8829221670079642,
-        "under": 0.11707783299203578
+        "over": 0.882922167007964,
+        "under": 0.117077832992036
       },
       "birdies": {
         "line": 3.5,
@@ -2438,25 +2529,27 @@
         "under": 0.11736737033427358
       },
       "birdies": {
-        "line": 3.5,
-        "source": null,
-        "over": 0.6669261740419975,
-        "under": 0.3330738259580025
-      },
-      "strokes": {
-        "line": 70.0,
+        "line": 4.5,
         "source": "prizepicks",
         "odds_type": "standard",
-        "under": 0.48138790339517495,
-        "over": 0.5186120966048251
+        "over": 0.4706686808865155,
+        "under": 0.5293313191134845
+      },
+      "strokes": {
+        "line": 70.5,
+        "source": "prizepicks",
+        "odds_type": "standard",
+        "under": 0.5524686553004226,
+        "over": 0.44753134469957745
       },
       "pars": {
-        "line": 11.5,
-        "source": null,
+        "line": 10.5,
+        "source": "prizepicks",
+        "odds_type": "standard",
         "experimental": true,
         "expected": 10.82,
-        "over": 0.3787019311587686,
-        "under": 0.6212980688412314
+        "over": 0.5670520991821589,
+        "under": 0.43294790081784107
       },
       "bogeys": {
         "line": 2.5,
@@ -2470,7 +2563,19 @@
         {
           "source": "prizepicks",
           "category": "strokes",
-          "line": 70.0,
+          "line": 70.5,
+          "odds_type": "standard"
+        },
+        {
+          "source": "prizepicks",
+          "category": "pars",
+          "line": 10.5,
+          "odds_type": "standard"
+        },
+        {
+          "source": "prizepicks",
+          "category": "birdies",
+          "line": 4.5,
           "odds_type": "standard"
         }
       ]
@@ -2480,8 +2585,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.7322613720818959,
-        "under": 0.2677386279181041
+        "over": 0.7322613720818957,
+        "under": 0.2677386279181043
       },
       "fairways": {
         "line": 8.5,
@@ -2496,33 +2601,53 @@
         "under": 0.19545281518266078
       },
       "strokes": {
-        "line": 67.5,
+        "line": 68.0,
         "source": "prizepicks",
         "odds_type": "standard",
-        "under": 0.39918324009221257,
-        "over": 0.6008167599077874
+        "under": 0.46935539723408554,
+        "over": 0.5306446027659144
       },
       "pars": {
-        "line": 11.5,
-        "source": null,
+        "line": 10.5,
+        "source": "prizepicks",
+        "odds_type": "standard",
         "experimental": true,
         "expected": 10.87,
-        "over": 0.3874633534073301,
-        "under": 0.6125366465926698
+        "over": 0.5761326443414008,
+        "under": 0.42386735565859923
       },
       "bogeys": {
-        "line": 2.5,
-        "source": null,
+        "line": 1.5,
+        "source": "prizepicks",
+        "odds_type": "standard",
         "experimental": true,
         "expected": 2.42,
-        "over": 0.43618033779592497,
-        "under": 0.563819662204075
+        "over": 0.6910354166645196,
+        "under": 0.3089645833354804
       },
       "platform_lines": [
         {
           "source": "prizepicks",
           "category": "strokes",
-          "line": 67.5,
+          "line": 68.0,
+          "odds_type": "standard"
+        },
+        {
+          "source": "prizepicks",
+          "category": "pars",
+          "line": 10.5,
+          "odds_type": "standard"
+        },
+        {
+          "source": "prizepicks",
+          "category": "birdies",
+          "line": 5.5,
+          "odds_type": "goblin"
+        },
+        {
+          "source": "prizepicks",
+          "category": "bogeys",
+          "line": 1.5,
           "odds_type": "standard"
         }
       ]
@@ -2532,8 +2657,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.6283974185543479,
-        "under": 0.37160258144565206
+        "over": 0.6283974185543436,
+        "under": 0.3716025814456564
       },
       "fairways": {
         "line": 8.5,
@@ -3016,8 +3141,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.5520710245131922,
-        "under": 0.44792897548680777
+        "over": 0.5520710245132314,
+        "under": 0.4479289754867686
       },
       "fairways": {
         "line": 8.5,
@@ -3086,8 +3211,8 @@
         "source": null,
         "experimental": true,
         "expected": 10.91,
-        "over": 0.39530135530080013,
-        "under": 0.6046986446991999
+        "over": 0.3953013553008001,
+        "under": 0.6046986446992
       },
       "bogeys": {
         "line": 2.5,
@@ -3192,8 +3317,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.6006599242290667,
-        "under": 0.39934007577093333
+        "over": 0.6006599242290666,
+        "under": 0.39934007577093344
       },
       "fairways": {
         "line": 8.5,
@@ -3202,34 +3327,63 @@
         "under": 0.13081879547871256
       },
       "birdies": {
-        "line": 3.5,
-        "source": null,
-        "over": 0.6904673247672878,
-        "under": 0.3095326752327122
+        "line": 4.5,
+        "source": "prizepicks",
+        "odds_type": "standard",
+        "over": 0.4973291585512767,
+        "under": 0.5026708414487233
       },
       "strokes": {
         "line": 70.5,
-        "source": null,
+        "source": "prizepicks",
+        "odds_type": "standard",
         "under": 0.6119378835964732,
         "over": 0.38806211640352684
       },
       "pars": {
-        "line": 11.5,
-        "source": null,
+        "line": 11.0,
+        "source": "prizepicks",
+        "odds_type": "standard",
         "experimental": true,
         "expected": 10.87,
-        "over": 0.38858379869082627,
-        "under": 0.6114162013091737
+        "over": 0.4789661397232105,
+        "under": 0.5210338602767894
       },
       "bogeys": {
         "line": 2.5,
-        "source": null,
+        "source": "prizepicks",
+        "odds_type": "standard",
         "experimental": true,
         "expected": 2.86,
         "over": 0.546505894568023,
         "under": 0.453494105431977
       },
-      "platform_lines": []
+      "platform_lines": [
+        {
+          "source": "prizepicks",
+          "category": "strokes",
+          "line": 70.5,
+          "odds_type": "standard"
+        },
+        {
+          "source": "prizepicks",
+          "category": "pars",
+          "line": 11.0,
+          "odds_type": "standard"
+        },
+        {
+          "source": "prizepicks",
+          "category": "birdies",
+          "line": 4.5,
+          "odds_type": "standard"
+        },
+        {
+          "source": "prizepicks",
+          "category": "bogeys",
+          "line": 2.5,
+          "odds_type": "standard"
+        }
+      ]
     },
     {
       "player": "Shane Lowry",
@@ -3242,8 +3396,8 @@
       "fairways": {
         "line": 8.5,
         "source": null,
-        "over": 0.8689022105705304,
-        "under": 0.1310977894294696
+        "over": 0.8689022105705303,
+        "under": 0.1310977894294697
       },
       "birdies": {
         "line": 3.5,
@@ -3324,8 +3478,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.6439596613175889,
-        "under": 0.35604033868241114
+        "over": 0.6439596613175911,
+        "under": 0.3560403386824089
       },
       "fairways": {
         "line": 8.5,
@@ -3368,8 +3522,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.5800976261161961,
-        "under": 0.4199023738838039
+        "over": 0.5800976261162364,
+        "under": 0.4199023738837636
       },
       "fairways": {
         "line": 8.5,
@@ -3456,8 +3610,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.6423369505689642,
-        "under": 0.3576630494310358
+        "over": 0.6423369505689641,
+        "under": 0.3576630494310359
       },
       "fairways": {
         "line": 8.5,
@@ -3500,8 +3654,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.6958208541219211,
-        "under": 0.3041791458780789
+        "over": 0.6958208541219238,
+        "under": 0.30417914587807615
       },
       "fairways": {
         "line": 8.5,
@@ -3560,36 +3714,64 @@
         "under": 0.2697574146583107
       },
       "strokes": {
-        "line": 70.5,
-        "source": null,
-        "under": 0.6515707259199975,
-        "over": 0.34842927408000246
+        "line": 70.0,
+        "source": "prizepicks",
+        "odds_type": "standard",
+        "under": 0.5835536921536965,
+        "over": 0.41644630784630354
       },
       "pars": {
-        "line": 11.5,
-        "source": null,
+        "line": 10.5,
+        "source": "prizepicks",
+        "odds_type": "standard",
         "experimental": true,
         "expected": 10.81,
-        "over": 0.37750899759012213,
-        "under": 0.6224910024098779
+        "over": 0.5658080290147098,
+        "under": 0.43419197098529017
       },
       "bogeys": {
         "line": 2.5,
-        "source": null,
+        "source": "prizepicks",
+        "odds_type": "standard",
         "experimental": true,
         "expected": 2.83,
         "over": 0.5383971805560764,
         "under": 0.46160281944392356
       },
-      "platform_lines": []
+      "platform_lines": [
+        {
+          "source": "prizepicks",
+          "category": "strokes",
+          "line": 70.0,
+          "odds_type": "standard"
+        },
+        {
+          "source": "prizepicks",
+          "category": "pars",
+          "line": 10.5,
+          "odds_type": "standard"
+        },
+        {
+          "source": "prizepicks",
+          "category": "birdies",
+          "line": 4.5,
+          "odds_type": "goblin"
+        },
+        {
+          "source": "prizepicks",
+          "category": "bogeys",
+          "line": 2.5,
+          "odds_type": "standard"
+        }
+      ]
     },
     {
       "player": "Kevin Kisner",
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.5560662067974059,
-        "under": 0.4439337932025941
+        "over": 0.5560662067974044,
+        "under": 0.44393379320259563
       },
       "fairways": {
         "line": 8.5,
@@ -3720,8 +3902,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.6018437926313268,
-        "under": 0.3981562073686732
+        "over": 0.6018437926313184,
+        "under": 0.3981562073686816
       },
       "fairways": {
         "line": 8.5,
@@ -3746,8 +3928,8 @@
         "source": null,
         "experimental": true,
         "expected": 10.8,
-        "over": 0.37444172496582734,
-        "under": 0.6255582750341726
+        "over": 0.3744417249658273,
+        "under": 0.6255582750341727
       },
       "bogeys": {
         "line": 2.5,
@@ -3764,8 +3946,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.5675051410469286,
-        "under": 0.4324948589530714
+        "over": 0.5675051410469268,
+        "under": 0.43249485895307316
       },
       "fairways": {
         "line": 8.5,
@@ -3852,8 +4034,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.5611530955289653,
-        "under": 0.4388469044710347
+        "over": 0.5611530955289652,
+        "under": 0.4388469044710348
       },
       "fairways": {
         "line": 8.5,
@@ -4040,22 +4222,24 @@
       "birdies": {
         "line": 3.5,
         "source": null,
-        "over": 0.6864288508048813,
-        "under": 0.31357114919511875
+        "over": 0.6864288508048794,
+        "under": 0.31357114919512064
       },
       "strokes": {
         "line": 70.5,
-        "source": null,
+        "source": "prizepicks",
+        "odds_type": "standard",
         "under": 0.5901981535810965,
         "over": 0.4098018464189035
       },
       "pars": {
-        "line": 11.5,
-        "source": null,
+        "line": 11.0,
+        "source": "prizepicks",
+        "odds_type": "standard",
         "experimental": true,
         "expected": 10.84,
-        "over": 0.38178171123796417,
-        "under": 0.6182182887620358
+        "over": 0.47044893347587147,
+        "under": 0.5295510665241285
       },
       "bogeys": {
         "line": 2.5,
@@ -4065,7 +4249,26 @@
         "over": 0.5655913939433266,
         "under": 0.4344086060566734
       },
-      "platform_lines": []
+      "platform_lines": [
+        {
+          "source": "prizepicks",
+          "category": "strokes",
+          "line": 70.5,
+          "odds_type": "standard"
+        },
+        {
+          "source": "prizepicks",
+          "category": "pars",
+          "line": 11.0,
+          "odds_type": "standard"
+        },
+        {
+          "source": "prizepicks",
+          "category": "birdies",
+          "line": 4.5,
+          "odds_type": "goblin"
+        }
+      ]
     },
     {
       "player": "Zach Bauchou",
@@ -4336,8 +4539,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.6273251800679551,
-        "under": 0.3726748199320449
+        "over": 0.627325180067955,
+        "under": 0.372674819932045
       },
       "fairways": {
         "line": 8.5,
@@ -4424,8 +4627,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.5621945539539764,
-        "under": 0.43780544604602356
+        "over": 0.5621945539540202,
+        "under": 0.4378054460459798
       },
       "fairways": {
         "line": 8.5,
@@ -4484,18 +4687,20 @@
         "under": 0.31487765328394013
       },
       "strokes": {
-        "line": 70.5,
-        "source": null,
-        "under": 0.6819884768938327,
-        "over": 0.3180115231061673
+        "line": 70.0,
+        "source": "prizepicks",
+        "odds_type": "standard",
+        "under": 0.6158865927022089,
+        "over": 0.3841134072977911
       },
       "pars": {
-        "line": 11.5,
-        "source": null,
+        "line": 11.0,
+        "source": "prizepicks",
+        "odds_type": "standard",
         "experimental": true,
         "expected": 11.07,
-        "over": 0.42525356373206047,
-        "under": 0.5747464362679395
+        "over": 0.5243183716889092,
+        "under": 0.47568162831109084
       },
       "bogeys": {
         "line": 2.5,
@@ -4505,7 +4710,26 @@
         "over": 0.46331761830895957,
         "under": 0.5366823816910404
       },
-      "platform_lines": []
+      "platform_lines": [
+        {
+          "source": "prizepicks",
+          "category": "strokes",
+          "line": 70.0,
+          "odds_type": "standard"
+        },
+        {
+          "source": "prizepicks",
+          "category": "pars",
+          "line": 11.0,
+          "odds_type": "standard"
+        },
+        {
+          "source": "prizepicks",
+          "category": "birdies",
+          "line": 4.5,
+          "odds_type": "goblin"
+        }
+      ]
     },
     {
       "player": "J.J. Spaun",
@@ -4524,8 +4748,8 @@
       "birdies": {
         "line": 3.5,
         "source": null,
-        "over": 0.6874419154994292,
-        "under": 0.31255808450057077
+        "over": 0.6874419154994538,
+        "under": 0.31255808450054623
       },
       "strokes": {
         "line": 69.5,
@@ -4535,12 +4759,13 @@
         "over": 0.5369247117677086
       },
       "pars": {
-        "line": 11.5,
-        "source": null,
+        "line": 11.0,
+        "source": "prizepicks",
+        "odds_type": "standard",
         "experimental": true,
         "expected": 10.87,
-        "over": 0.3872925204001271,
-        "under": 0.6127074795998728
+        "over": 0.4773515859372705,
+        "under": 0.5226484140627294
       },
       "bogeys": {
         "line": 2.5,
@@ -4556,6 +4781,18 @@
           "category": "strokes",
           "line": 69.5,
           "odds_type": "standard"
+        },
+        {
+          "source": "prizepicks",
+          "category": "pars",
+          "line": 11.0,
+          "odds_type": "standard"
+        },
+        {
+          "source": "prizepicks",
+          "category": "birdies",
+          "line": 4.5,
+          "odds_type": "goblin"
         }
       ]
     },
@@ -4590,8 +4827,8 @@
         "source": null,
         "experimental": true,
         "expected": 10.82,
-        "over": 0.37794746730494266,
-        "under": 0.6220525326950573
+        "over": 0.3779474673049426,
+        "under": 0.6220525326950574
       },
       "bogeys": {
         "line": 2.5,
@@ -4608,8 +4845,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.6131599140678884,
-        "under": 0.3868400859321116
+        "over": 0.6131599140678798,
+        "under": 0.38684008593212016
       },
       "fairways": {
         "line": 8.5,
@@ -4686,8 +4923,8 @@
         "source": null,
         "experimental": true,
         "expected": 2.99,
-        "over": 0.5753850783489985,
-        "under": 0.42461492165100145
+        "over": 0.5753850783489987,
+        "under": 0.42461492165100134
       },
       "platform_lines": []
     },
@@ -4696,8 +4933,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.6301716640184089,
-        "under": 0.36982833598159115
+        "over": 0.6301716640184108,
+        "under": 0.36982833598158915
       },
       "fairways": {
         "line": 8.5,
@@ -4730,8 +4967,8 @@
         "source": null,
         "experimental": true,
         "expected": 2.94,
-        "over": 0.5635251442759155,
-        "under": 0.4364748557240845
+        "over": 0.5635251442759154,
+        "under": 0.4364748557240846
       },
       "platform_lines": []
     },
@@ -4872,8 +5109,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.5881706228791281,
-        "under": 0.41182937712087186
+        "over": 0.5881706228791265,
+        "under": 0.41182937712087353
       },
       "fairways": {
         "line": 8.5,
@@ -5048,8 +5285,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.5703678155162089,
-        "under": 0.42963218448379115
+        "over": 0.5703678155162075,
+        "under": 0.4296321844837925
       },
       "fairways": {
         "line": 8.5,
@@ -5102,25 +5339,27 @@
         "under": 0.15650844447067314
       },
       "birdies": {
-        "line": 3.5,
-        "source": null,
-        "over": 0.7141328870151139,
-        "under": 0.2858671129848861
-      },
-      "strokes": {
-        "line": 69.0,
+        "line": 5.0,
         "source": "prizepicks",
         "odds_type": "standard",
-        "under": 0.4377955566301965,
-        "over": 0.5622044433698035
+        "over": 0.4172803238125332,
+        "under": 0.5827196761874668
+      },
+      "strokes": {
+        "line": 70.0,
+        "source": "prizepicks",
+        "odds_type": "standard",
+        "under": 0.5794873622812551,
+        "over": 0.4205126377187449
       },
       "pars": {
-        "line": 11.5,
-        "source": null,
+        "line": 11.0,
+        "source": "prizepicks",
+        "odds_type": "standard",
         "experimental": true,
         "expected": 10.87,
-        "over": 0.38777964665153963,
-        "under": 0.6122203533484604
+        "over": 0.47796079497893884,
+        "under": 0.5220392050210612
       },
       "bogeys": {
         "line": 2.5,
@@ -5133,9 +5372,27 @@
       "platform_lines": [
         {
           "source": "prizepicks",
-          "category": "strokes",
-          "line": 69.0,
+          "category": "birdies",
+          "line": 5.0,
           "odds_type": "standard"
+        },
+        {
+          "source": "prizepicks",
+          "category": "strokes",
+          "line": 70.0,
+          "odds_type": "standard"
+        },
+        {
+          "source": "prizepicks",
+          "category": "pars",
+          "line": 11.0,
+          "odds_type": "standard"
+        },
+        {
+          "source": "prizepicks",
+          "category": "birdies",
+          "line": 4.5,
+          "odds_type": "goblin"
         }
       ]
     },
@@ -5188,8 +5445,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.6034660020637621,
-        "under": 0.3965339979362379
+        "over": 0.6034660020638135,
+        "under": 0.3965339979361865
       },
       "fairways": {
         "line": 8.5,
@@ -5408,14 +5665,14 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.6411619085412047,
-        "under": 0.3588380914587953
+        "over": 0.6411619085412064,
+        "under": 0.35883809145879364
       },
       "fairways": {
         "line": 8.5,
         "source": null,
-        "over": 0.8402373716778113,
-        "under": 0.15976262832218868
+        "over": 0.8402373716778112,
+        "under": 0.1597626283221888
       },
       "birdies": {
         "line": 3.5,
@@ -5496,8 +5753,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.5982298779659787,
-        "under": 0.4017701220340213
+        "over": 0.5982298779659805,
+        "under": 0.4017701220340195
       },
       "fairways": {
         "line": 8.5,
@@ -5628,8 +5885,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.6103461016675629,
-        "under": 0.38965389833243713
+        "over": 0.6103461016675628,
+        "under": 0.38965389833243724
       },
       "fairways": {
         "line": 8.5,
@@ -5732,28 +5989,56 @@
         "under": 0.29443318018789555
       },
       "strokes": {
-        "line": 70.5,
-        "source": null,
-        "under": 0.6628896424751087,
-        "over": 0.33711035752489127
+        "line": 69.5,
+        "source": "prizepicks",
+        "odds_type": "standard",
+        "under": 0.5252041674689925,
+        "over": 0.47479583253100754
       },
       "pars": {
-        "line": 11.5,
-        "source": null,
+        "line": 11.0,
+        "source": "prizepicks",
+        "odds_type": "standard",
         "experimental": true,
         "expected": 10.94,
-        "over": 0.40118046846578026,
-        "under": 0.5988195315342197
+        "over": 0.4946569440437752,
+        "under": 0.5053430559562249
       },
       "bogeys": {
-        "line": 2.5,
-        "source": null,
+        "line": 2.0,
+        "source": "prizepicks",
+        "odds_type": "standard",
         "experimental": true,
         "expected": 2.69,
-        "over": 0.503687752547627,
-        "under": 0.496312247452373
+        "over": 0.6647142642093066,
+        "under": 0.33528573579069343
       },
-      "platform_lines": []
+      "platform_lines": [
+        {
+          "source": "prizepicks",
+          "category": "strokes",
+          "line": 69.5,
+          "odds_type": "standard"
+        },
+        {
+          "source": "prizepicks",
+          "category": "pars",
+          "line": 11.0,
+          "odds_type": "standard"
+        },
+        {
+          "source": "prizepicks",
+          "category": "bogeys",
+          "line": 2.0,
+          "odds_type": "standard"
+        },
+        {
+          "source": "prizepicks",
+          "category": "birdies",
+          "line": 5.5,
+          "odds_type": "demon"
+        }
+      ]
     },
     {
       "player": "Patrick Cantlay",
@@ -5860,8 +6145,8 @@
       "birdies": {
         "line": 3.5,
         "source": null,
-        "over": 0.685810570906177,
-        "under": 0.31418942909382297
+        "over": 0.6858105709061769,
+        "under": 0.3141894290938231
       },
       "strokes": {
         "line": 70.5,
@@ -5992,22 +6277,24 @@
       "birdies": {
         "line": 3.5,
         "source": null,
-        "over": 0.7330791035095909,
-        "under": 0.26692089649040907
+        "over": 0.7330791035095908,
+        "under": 0.2669208964904092
       },
       "strokes": {
-        "line": 70.5,
-        "source": null,
-        "under": 0.6682220447990443,
-        "over": 0.33177795520095565
+        "line": 70.0,
+        "source": "prizepicks",
+        "odds_type": "standard",
+        "under": 0.6011935018274007,
+        "over": 0.3988064981725993
       },
       "pars": {
-        "line": 11.5,
-        "source": null,
+        "line": 11.0,
+        "source": "prizepicks",
+        "odds_type": "standard",
         "experimental": true,
         "expected": 10.84,
-        "over": 0.38307589766613975,
-        "under": 0.6169241023338603
+        "over": 0.4720717398702219,
+        "under": 0.5279282601297781
       },
       "bogeys": {
         "line": 2.5,
@@ -6017,7 +6304,26 @@
         "over": 0.5224605240575511,
         "under": 0.47753947594244894
       },
-      "platform_lines": []
+      "platform_lines": [
+        {
+          "source": "prizepicks",
+          "category": "strokes",
+          "line": 70.0,
+          "odds_type": "standard"
+        },
+        {
+          "source": "prizepicks",
+          "category": "pars",
+          "line": 11.0,
+          "odds_type": "standard"
+        },
+        {
+          "source": "prizepicks",
+          "category": "birdies",
+          "line": 4.5,
+          "odds_type": "goblin"
+        }
+      ]
     },
     {
       "player": "Marco Penge",
@@ -6112,8 +6418,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.5948915610572074,
-        "under": 0.4051084389427926
+        "over": 0.5948915610571746,
+        "under": 0.40510843894282544
       },
       "fairways": {
         "line": 8.5,
@@ -6294,8 +6600,8 @@
       "fairways": {
         "line": 8.5,
         "source": null,
-        "over": 0.829541477267276,
-        "under": 0.170458522732724
+        "over": 0.8295414772672758,
+        "under": 0.17045852273272422
       },
       "birdies": {
         "line": 3.5,
@@ -6332,8 +6638,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.5680700416031782,
-        "under": 0.4319299583968218
+        "over": 0.5680700416031764,
+        "under": 0.4319299583968236
       },
       "fairways": {
         "line": 8.5,
@@ -6464,8 +6770,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.534185694392675,
-        "under": 0.46581430560732495
+        "over": 0.5341856943926819,
+        "under": 0.46581430560731807
       },
       "fairways": {
         "line": 8.5,
@@ -6508,8 +6814,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.6183780470910546,
-        "under": 0.3816219529089454
+        "over": 0.6183780470910566,
+        "under": 0.3816219529089434
       },
       "fairways": {
         "line": 8.5,
@@ -6520,8 +6826,8 @@
       "birdies": {
         "line": 3.5,
         "source": null,
-        "over": 0.6911349360661857,
-        "under": 0.3088650639338143
+        "over": 0.6911349360661856,
+        "under": 0.3088650639338144
       },
       "strokes": {
         "line": 70.5,
@@ -6596,8 +6902,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.6098112822991832,
-        "under": 0.39018871770081676
+        "over": 0.609811282299174,
+        "under": 0.39018871770082597
       },
       "fairways": {
         "line": 8.5,
@@ -6608,8 +6914,8 @@
       "birdies": {
         "line": 3.5,
         "source": null,
-        "over": 0.65686728478021,
-        "under": 0.34313271521979005
+        "over": 0.6568672847802098,
+        "under": 0.34313271521979016
       },
       "strokes": {
         "line": 70.5,
@@ -6788,28 +7094,56 @@
         "under": 0.27718641042700576
       },
       "strokes": {
-        "line": 70.5,
-        "source": null,
-        "under": 0.640033835555162,
-        "over": 0.359966164444838
+        "line": 69.5,
+        "source": "prizepicks",
+        "odds_type": "standard",
+        "under": 0.5005610636675584,
+        "over": 0.49943893633244163
       },
       "pars": {
-        "line": 11.5,
-        "source": null,
+        "line": 10.5,
+        "source": "prizepicks",
+        "odds_type": "standard",
         "experimental": true,
         "expected": 10.82,
-        "over": 0.3778296635493541,
-        "under": 0.6221703364506459
+        "over": 0.5661426228937185,
+        "under": 0.43385737710628147
       },
       "bogeys": {
-        "line": 2.5,
-        "source": null,
+        "line": 2.0,
+        "source": "prizepicks",
+        "odds_type": "standard",
         "experimental": true,
         "expected": 2.85,
-        "over": 0.5442715410749543,
-        "under": 0.45572845892504565
+        "over": 0.7086649521578801,
+        "under": 0.29133504784211994
       },
-      "platform_lines": []
+      "platform_lines": [
+        {
+          "source": "prizepicks",
+          "category": "strokes",
+          "line": 69.5,
+          "odds_type": "standard"
+        },
+        {
+          "source": "prizepicks",
+          "category": "pars",
+          "line": 10.5,
+          "odds_type": "standard"
+        },
+        {
+          "source": "prizepicks",
+          "category": "birdies",
+          "line": 5.5,
+          "odds_type": "demon"
+        },
+        {
+          "source": "prizepicks",
+          "category": "bogeys",
+          "line": 2.0,
+          "odds_type": "standard"
+        }
+      ]
     },
     {
       "player": "Jordan Spieth",
@@ -6914,34 +7248,69 @@
         "under": 0.18002678180370535
       },
       "birdies": {
-        "line": 3.5,
-        "source": null,
-        "over": 0.7379058313023246,
-        "under": 0.26209416869767543
+        "line": 5.0,
+        "source": "prizepicks",
+        "odds_type": "standard",
+        "over": 0.4516546970145293,
+        "under": 0.5483453029854707
       },
       "strokes": {
-        "line": 70.5,
-        "source": null,
-        "under": 0.6708785658869272,
-        "over": 0.3291214341130728
+        "line": 69.5,
+        "source": "prizepicks",
+        "odds_type": "standard",
+        "under": 0.5339478456707716,
+        "over": 0.4660521543292284
       },
       "pars": {
-        "line": 11.5,
-        "source": null,
+        "line": 11.0,
+        "source": "prizepicks",
+        "odds_type": "standard",
         "experimental": true,
         "expected": 10.83,
-        "over": 0.3806047558846055,
-        "under": 0.6193952441153945
+        "over": 0.4689722064624765,
+        "under": 0.5310277935375235
       },
       "bogeys": {
-        "line": 2.5,
-        "source": null,
+        "line": 2.0,
+        "source": "prizepicks",
+        "odds_type": "standard",
         "experimental": true,
         "expected": 2.77,
-        "over": 0.5239333065211108,
-        "under": 0.4760666934788892
+        "over": 0.6870026966131018,
+        "under": 0.31299730338689824
       },
-      "platform_lines": []
+      "platform_lines": [
+        {
+          "source": "prizepicks",
+          "category": "birdies",
+          "line": 5.0,
+          "odds_type": "standard"
+        },
+        {
+          "source": "prizepicks",
+          "category": "strokes",
+          "line": 69.5,
+          "odds_type": "standard"
+        },
+        {
+          "source": "prizepicks",
+          "category": "pars",
+          "line": 11.0,
+          "odds_type": "standard"
+        },
+        {
+          "source": "prizepicks",
+          "category": "birdies",
+          "line": 4.5,
+          "odds_type": "goblin"
+        },
+        {
+          "source": "prizepicks",
+          "category": "bogeys",
+          "line": 2.0,
+          "odds_type": "standard"
+        }
+      ]
     },
     {
       "player": "Justin Thomas",
@@ -6954,28 +7323,31 @@
       "fairways": {
         "line": 8.5,
         "source": null,
-        "over": 0.8197680202569413,
-        "under": 0.1802319797430587
+        "over": 0.8197680202569412,
+        "under": 0.18023197974305882
       },
       "birdies": {
-        "line": 3.5,
-        "source": null,
-        "over": 0.7080519939670454,
-        "under": 0.29194800603295457
+        "line": 5.0,
+        "source": "prizepicks",
+        "odds_type": "standard",
+        "over": 0.408807366456271,
+        "under": 0.591192633543729
       },
       "strokes": {
-        "line": 70.5,
-        "source": null,
-        "under": 0.6129900348746455,
-        "over": 0.38700996512535446
+        "line": 69.5,
+        "source": "prizepicks",
+        "odds_type": "standard",
+        "under": 0.4720879978004162,
+        "over": 0.5279120021995838
       },
       "pars": {
-        "line": 11.5,
-        "source": null,
+        "line": 11.0,
+        "source": "prizepicks",
+        "odds_type": "standard",
         "experimental": true,
         "expected": 10.81,
-        "over": 0.37653247316514,
-        "under": 0.62346752683486
+        "over": 0.4638560629913374,
+        "under": 0.5361439370086626
       },
       "bogeys": {
         "line": 2.5,
@@ -6985,7 +7357,32 @@
         "over": 0.5600399074042195,
         "under": 0.4399600925957805
       },
-      "platform_lines": []
+      "platform_lines": [
+        {
+          "source": "prizepicks",
+          "category": "birdies",
+          "line": 5.0,
+          "odds_type": "standard"
+        },
+        {
+          "source": "prizepicks",
+          "category": "strokes",
+          "line": 69.5,
+          "odds_type": "standard"
+        },
+        {
+          "source": "prizepicks",
+          "category": "pars",
+          "line": 11.0,
+          "odds_type": "standard"
+        },
+        {
+          "source": "prizepicks",
+          "category": "birdies",
+          "line": 4.5,
+          "odds_type": "goblin"
+        }
+      ]
     },
     {
       "player": "Greyson Sigg",
@@ -7168,8 +7565,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.5062562034565916,
-        "under": 0.4937437965434084
+        "over": 0.5062562034566305,
+        "under": 0.49374379654336953
       },
       "fairways": {
         "line": 8.5,
@@ -7246,8 +7643,8 @@
         "source": null,
         "experimental": true,
         "expected": 2.79,
-        "over": 0.528542702197512,
-        "under": 0.471457297802488
+        "over": 0.5285427021975119,
+        "under": 0.47145729780248813
       },
       "platform_lines": []
     },
@@ -7272,18 +7669,20 @@
         "under": 0.27059947713812327
       },
       "strokes": {
-        "line": 70.5,
-        "source": null,
-        "under": 0.67760132508408,
-        "over": 0.32239867491592
+        "line": 70.0,
+        "source": "prizepicks",
+        "odds_type": "standard",
+        "under": 0.6111932159541067,
+        "over": 0.3888067840458933
       },
       "pars": {
-        "line": 11.5,
-        "source": null,
+        "line": 11.0,
+        "source": "prizepicks",
+        "odds_type": "standard",
         "experimental": true,
         "expected": 10.88,
-        "over": 0.3903429073063948,
-        "under": 0.6096570926936051
+        "over": 0.4811638658820567,
+        "under": 0.5188361341179433
       },
       "bogeys": {
         "line": 2.5,
@@ -7293,7 +7692,26 @@
         "over": 0.5083105219454711,
         "under": 0.4916894780545289
       },
-      "platform_lines": []
+      "platform_lines": [
+        {
+          "source": "prizepicks",
+          "category": "strokes",
+          "line": 70.0,
+          "odds_type": "standard"
+        },
+        {
+          "source": "prizepicks",
+          "category": "pars",
+          "line": 11.0,
+          "odds_type": "standard"
+        },
+        {
+          "source": "prizepicks",
+          "category": "birdies",
+          "line": 4.5,
+          "odds_type": "goblin"
+        }
+      ]
     },
     {
       "player": "Ricky Castillo",
@@ -7388,14 +7806,14 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.6538385324475995,
-        "under": 0.3461614675524005
+        "over": 0.6538385324475942,
+        "under": 0.34616146755240584
       },
       "fairways": {
         "line": 8.5,
         "source": null,
-        "over": 0.8158090086798984,
-        "under": 0.18419099132010164
+        "over": 0.8158090086798983,
+        "under": 0.18419099132010175
       },
       "birdies": {
         "line": 3.5,
@@ -7476,8 +7894,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.6009305228107831,
-        "under": 0.3990694771892169
+        "over": 0.6009305228107514,
+        "under": 0.39906947718924857
       },
       "fairways": {
         "line": 8.5,
@@ -7608,14 +8026,14 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.5777568732045234,
-        "under": 0.4222431267954766
+        "over": 0.5777568732045251,
+        "under": 0.42224312679547493
       },
       "fairways": {
         "line": 8.5,
         "source": null,
-        "over": 0.8120801177632533,
-        "under": 0.18791988223674672
+        "over": 0.8120801177632532,
+        "under": 0.18791988223674683
       },
       "birdies": {
         "line": 3.5,
@@ -7774,8 +8192,8 @@
         "source": null,
         "experimental": true,
         "expected": 3.22,
-        "over": 0.6278388795509701,
-        "under": 0.37216112044902994
+        "over": 0.62783887955097,
+        "under": 0.37216112044903005
       },
       "platform_lines": []
     },
@@ -7878,8 +8296,8 @@
       "fairways": {
         "line": 8.5,
         "source": null,
-        "over": 0.8092115432165015,
-        "under": 0.19078845678349854
+        "over": 0.8092115432164799,
+        "under": 0.19078845678352008
       },
       "birdies": {
         "line": 3.5,
@@ -8048,8 +8466,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.5959054308029669,
-        "under": 0.4040945691970331
+        "over": 0.5959054308029708,
+        "under": 0.40409456919702924
       },
       "fairways": {
         "line": 8.5,
@@ -8092,8 +8510,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.5690729283759528,
-        "under": 0.4309270716240472
+        "over": 0.5690729283759511,
+        "under": 0.43092707162404886
       },
       "fairways": {
         "line": 8.5,
@@ -8268,8 +8686,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.5837052576539754,
-        "under": 0.4162947423460246
+        "over": 0.5837052576539711,
+        "under": 0.4162947423460289
       },
       "fairways": {
         "line": 8.5,
@@ -8312,8 +8730,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.5200672017292705,
-        "under": 0.47993279827072954
+        "over": 0.5200672017292666,
+        "under": 0.47993279827073343
       },
       "fairways": {
         "line": 8.5,
@@ -8444,8 +8862,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.6181833652729151,
-        "under": 0.38181663472708494
+        "over": 0.6181833652729171,
+        "under": 0.38181663472708294
       },
       "fairways": {
         "line": 8.5,
@@ -8566,8 +8984,8 @@
         "source": null,
         "experimental": true,
         "expected": 2.99,
-        "over": 0.576794564522032,
-        "under": 0.42320543547796796
+        "over": 0.5767945645220319,
+        "under": 0.4232054354779681
       },
       "platform_lines": []
     },
@@ -8610,8 +9028,8 @@
         "source": null,
         "experimental": true,
         "expected": 3.11,
-        "over": 0.6024734220506083,
-        "under": 0.3975265779493917
+        "over": 0.6024734220506082,
+        "under": 0.39752657794939183
       },
       "platform_lines": []
     },
@@ -8620,20 +9038,20 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.425786998613844,
-        "under": 0.5742130013861559
+        "over": 0.425786998613847,
+        "under": 0.574213001386153
       },
       "fairways": {
         "line": 8.5,
         "source": null,
-        "over": 0.7856972215626997,
-        "under": 0.21430277843730028
+        "over": 0.7856972215626996,
+        "under": 0.2143027784373004
       },
       "birdies": {
         "line": 3.5,
         "source": null,
-        "over": 0.6281403560919485,
-        "under": 0.3718596439080515
+        "over": 0.6281403560919451,
+        "under": 0.3718596439080549
       },
       "strokes": {
         "line": 70.5,
@@ -8734,7 +9152,7 @@
         "source": null,
         "experimental": true,
         "expected": 10.95,
-        "over": 0.4023731587059263,
+        "over": 0.40237315870592627,
         "under": 0.5976268412940737
       },
       "bogeys": {
@@ -8884,8 +9302,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.5542233122008188,
-        "under": 0.4457766877991812
+        "over": 0.5542233122008171,
+        "under": 0.4457766877991829
       },
       "fairways": {
         "line": 8.5,
@@ -9072,8 +9490,8 @@
       "birdies": {
         "line": 3.5,
         "source": null,
-        "over": 0.6636816230880522,
-        "under": 0.33631837691194777
+        "over": 0.6636816230880521,
+        "under": 0.3363183769119479
       },
       "strokes": {
         "line": 70.5,
@@ -9114,42 +9532,71 @@
         "under": 0.2217936122177243
       },
       "birdies": {
-        "line": 3.5,
-        "source": null,
-        "over": 0.7508273470847251,
-        "under": 0.2491726529152749
+        "line": 4.5,
+        "source": "prizepicks",
+        "odds_type": "standard",
+        "over": 0.5699999764488553,
+        "under": 0.43000002355114475
       },
       "strokes": {
         "line": 70.5,
-        "source": null,
+        "source": "prizepicks",
+        "odds_type": "standard",
         "under": 0.6930986441210436,
         "over": 0.3069013558789564
       },
       "pars": {
-        "line": 11.5,
-        "source": null,
+        "line": 11.0,
+        "source": "prizepicks",
+        "odds_type": "standard",
         "experimental": true,
         "expected": 10.83,
-        "over": 0.38103664024351697,
-        "under": 0.618963359756483
+        "over": 0.46951419335592387,
+        "under": 0.5304858066440761
       },
       "bogeys": {
         "line": 2.5,
-        "source": null,
+        "source": "prizepicks",
+        "odds_type": "standard",
         "experimental": true,
         "expected": 2.72,
         "over": 0.510551118531866,
         "under": 0.48944888146813403
       },
-      "platform_lines": []
+      "platform_lines": [
+        {
+          "source": "prizepicks",
+          "category": "strokes",
+          "line": 70.5,
+          "odds_type": "standard"
+        },
+        {
+          "source": "prizepicks",
+          "category": "pars",
+          "line": 11.0,
+          "odds_type": "standard"
+        },
+        {
+          "source": "prizepicks",
+          "category": "birdies",
+          "line": 4.5,
+          "odds_type": "standard"
+        },
+        {
+          "source": "prizepicks",
+          "category": "bogeys",
+          "line": 2.5,
+          "odds_type": "standard"
+        }
+      ]
     },
     {
       "player": "Carl Yuan",
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.5494142039656895,
-        "under": 0.4505857960343105
+        "over": 0.5494142039656856,
+        "under": 0.45058579603431437
       },
       "fairways": {
         "line": 8.5,
@@ -9236,8 +9683,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.6465492255966682,
-        "under": 0.35345077440333184
+        "over": 0.646549225596679,
+        "under": 0.35345077440332096
       },
       "fairways": {
         "line": 8.5,
@@ -9280,8 +9727,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.6157016146468817,
-        "under": 0.38429838535311833
+        "over": 0.6157016146468816,
+        "under": 0.38429838535311844
       },
       "fairways": {
         "line": 8.5,
@@ -9324,8 +9771,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.6550117396020038,
-        "under": 0.34498826039799624
+        "over": 0.6550117396020108,
+        "under": 0.34498826039798924
       },
       "fairways": {
         "line": 8.5,
@@ -9412,8 +9859,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.5698669083717122,
-        "under": 0.43013309162828783
+        "over": 0.5698669083717142,
+        "under": 0.43013309162828584
       },
       "fairways": {
         "line": 8.5,
@@ -9438,7 +9885,7 @@
         "source": null,
         "experimental": true,
         "expected": 10.8,
-        "over": 0.3744945586657964,
+        "over": 0.37449455866579634,
         "under": 0.6255054413342036
       },
       "bogeys": {
@@ -9544,8 +9991,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.6327205052883851,
-        "under": 0.3672794947116149
+        "over": 0.6327205052883743,
+        "under": 0.3672794947116257
       },
       "fairways": {
         "line": 8.5,
@@ -9720,14 +10167,14 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.5759253840526742,
-        "under": 0.42407461594732576
+        "over": 0.5759253840526727,
+        "under": 0.4240746159473273
       },
       "fairways": {
         "line": 8.5,
         "source": null,
-        "over": 0.7625403976351656,
-        "under": 0.23745960236483443
+        "over": 0.7625403976351424,
+        "under": 0.23745960236485764
       },
       "birdies": {
         "line": 3.5,
@@ -10010,7 +10457,7 @@
         "source": null,
         "experimental": true,
         "expected": 10.96,
-        "over": 0.4044987190949159,
+        "over": 0.40449871909491586,
         "under": 0.5955012809050841
       },
       "bogeys": {
@@ -10072,8 +10519,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.5001749506365227,
-        "under": 0.49982504936347727
+        "over": 0.5001749506365215,
+        "under": 0.4998250493634785
       },
       "fairways": {
         "line": 8.5,
@@ -10122,8 +10569,8 @@
       "fairways": {
         "line": 8.5,
         "source": null,
-        "over": 0.7568345365094042,
-        "under": 0.24316546349059576
+        "over": 0.7568345365093818,
+        "under": 0.24316546349061818
       },
       "birdies": {
         "line": 3.5,
@@ -10424,8 +10871,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.45982461133158226,
-        "under": 0.5401753886684177
+        "over": 0.4598246113315835,
+        "under": 0.5401753886684165
       },
       "fairways": {
         "line": 8.5,
@@ -10458,8 +10905,8 @@
         "source": null,
         "experimental": true,
         "expected": 3.44,
-        "over": 0.6737992257154141,
-        "under": 0.32620077428458594
+        "over": 0.673799225715414,
+        "under": 0.32620077428458605
       },
       "platform_lines": []
     },
@@ -10556,8 +11003,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.4939453587825483,
-        "under": 0.5060546412174517
+        "over": 0.49394535878251056,
+        "under": 0.5060546412174894
       },
       "fairways": {
         "line": 8.5,
@@ -10606,8 +11053,8 @@
       "fairways": {
         "line": 8.5,
         "source": null,
-        "over": 0.7412823817540077,
-        "under": 0.25871761824599226
+        "over": 0.7412823817540076,
+        "under": 0.2587176182459924
       },
       "birdies": {
         "line": 3.5,
@@ -10644,8 +11091,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.5444120141096569,
-        "under": 0.4555879858903431
+        "over": 0.544412014109666,
+        "under": 0.455587985890334
       },
       "fairways": {
         "line": 8.5,
@@ -10694,8 +11141,8 @@
       "fairways": {
         "line": 8.5,
         "source": null,
-        "over": 0.739899007959835,
-        "under": 0.260100992040165
+        "over": 0.7398990079598349,
+        "under": 0.2601009920401651
       },
       "birdies": {
         "line": 3.5,
@@ -11008,8 +11455,8 @@
       "birdies": {
         "line": 3.5,
         "source": null,
-        "over": 0.680999269947359,
-        "under": 0.31900073005264096
+        "over": 0.6809992699473589,
+        "under": 0.31900073005264107
       },
       "strokes": {
         "line": 70.5,
@@ -11172,8 +11619,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.5292793429670465,
-        "under": 0.4707206570329535
+        "over": 0.5292793429670765,
+        "under": 0.47072065703292354
       },
       "fairways": {
         "line": 8.5,
@@ -11300,56 +11747,12 @@
       "platform_lines": []
     },
     {
-      "player": "Chris Gotterup",
-      "gir": {
-        "line": 12.5,
-        "source": null,
-        "over": 0.6544843309730837,
-        "under": 0.34551566902691633
-      },
-      "fairways": {
-        "line": 8.5,
-        "source": null,
-        "over": 0.6834594681097791,
-        "under": 0.3165405318902209
-      },
-      "birdies": {
-        "line": 3.5,
-        "source": null,
-        "over": 0.6869250446640819,
-        "under": 0.3130749553359181
-      },
-      "strokes": {
-        "line": 70.5,
-        "source": null,
-        "under": 0.6621585637226681,
-        "over": 0.3378414362773319
-      },
-      "pars": {
-        "line": 11.5,
-        "source": null,
-        "experimental": true,
-        "expected": 11.01,
-        "over": 0.4143143382910087,
-        "under": 0.5856856617089913
-      },
-      "bogeys": {
-        "line": 2.5,
-        "source": null,
-        "experimental": true,
-        "expected": 2.63,
-        "over": 0.48827401099985895,
-        "under": 0.5117259890001411
-      },
-      "platform_lines": []
-    },
-    {
       "player": "Ben Taylor",
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.5511986778440083,
-        "under": 0.44880132215599167
+        "over": 0.5511986778440057,
+        "under": 0.44880132215599433
       },
       "fairways": {
         "line": 8.5,
@@ -11360,8 +11763,8 @@
       "birdies": {
         "line": 3.5,
         "source": null,
-        "over": 0.6860392953230611,
-        "under": 0.31396070467693893
+        "over": 0.686039295323061,
+        "under": 0.31396070467693904
       },
       "strokes": {
         "line": 70.5,
@@ -11386,6 +11789,84 @@
         "under": 0.4186082931088072
       },
       "platform_lines": []
+    },
+    {
+      "player": "Chris Gotterup",
+      "gir": {
+        "line": 12.5,
+        "source": null,
+        "over": 0.6544843309730837,
+        "under": 0.34551566902691633
+      },
+      "fairways": {
+        "line": 8.5,
+        "source": null,
+        "over": 0.6834594681097791,
+        "under": 0.3165405318902209
+      },
+      "birdies": {
+        "line": 5.0,
+        "source": "prizepicks",
+        "odds_type": "standard",
+        "over": 0.3803519149346628,
+        "under": 0.6196480850653372
+      },
+      "strokes": {
+        "line": 69.5,
+        "source": "prizepicks",
+        "odds_type": "standard",
+        "under": 0.5244074359429692,
+        "over": 0.47559256405703076
+      },
+      "pars": {
+        "line": 10.5,
+        "source": "prizepicks",
+        "odds_type": "standard",
+        "experimental": true,
+        "expected": 11.01,
+        "over": 0.6033568161516928,
+        "under": 0.3966431838483072
+      },
+      "bogeys": {
+        "line": 2.5,
+        "source": null,
+        "experimental": true,
+        "expected": 2.63,
+        "over": 0.48827401099985895,
+        "under": 0.5117259890001411
+      },
+      "platform_lines": [
+        {
+          "source": "prizepicks",
+          "category": "birdies",
+          "line": 5.0,
+          "odds_type": "standard"
+        },
+        {
+          "source": "prizepicks",
+          "category": "strokes",
+          "line": 69.5,
+          "odds_type": "standard"
+        },
+        {
+          "source": "prizepicks",
+          "category": "pars",
+          "line": 10.5,
+          "odds_type": "standard"
+        },
+        {
+          "source": "prizepicks",
+          "category": "birdies",
+          "line": 5.5,
+          "odds_type": "demon"
+        },
+        {
+          "source": "prizepicks",
+          "category": "birdies",
+          "line": 4.5,
+          "odds_type": "goblin"
+        }
+      ]
     },
     {
       "player": "Peter Malnati",
@@ -11436,8 +11917,8 @@
       "gir": {
         "line": 12.5,
         "source": null,
-        "over": 0.44416206762588667,
-        "under": 0.5558379323741134
+        "over": 0.44416206762589056,
+        "under": 0.5558379323741094
       },
       "fairways": {
         "line": 8.5,
