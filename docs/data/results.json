@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T17:17:23.154032+00:00",
+  "generated_at": "2026-12-06T17:14:16.941169+00:00",
   "picks": [
     {
       "t": "Bank of Utah Championship",
@@ -8124,26 +8124,248 @@
       "p": 0.5282,
       "x": "h",
       "ox": "h"
+    },
+    {
+      "t": "VidantaWorld Mexico Open",
+      "r": 3,
+      "c": "strokes",
+      "s": "over",
+      "p": 0.5364,
+      "x": "m",
+      "ox": "m",
+      "bs": "over",
+      "bp": 0.5182,
+      "bx": "m"
+    },
+    {
+      "t": "VidantaWorld Mexico Open",
+      "r": 3,
+      "c": "pars",
+      "s": "over",
+      "p": 0.5597,
+      "x": "h",
+      "ox": "h"
+    },
+    {
+      "t": "VidantaWorld Mexico Open",
+      "r": 3,
+      "c": "strokes",
+      "s": "over",
+      "p": 0.5603,
+      "x": "m",
+      "ox": "m",
+      "bs": "over",
+      "bp": 0.5302,
+      "bx": "m"
+    },
+    {
+      "t": "VidantaWorld Mexico Open",
+      "r": 3,
+      "c": "pars",
+      "s": "over",
+      "p": 0.5775,
+      "x": "m",
+      "ox": "m"
+    },
+    {
+      "t": "VidantaWorld Mexico Open",
+      "r": 3,
+      "c": "birdies",
+      "s": "under",
+      "p": 0.6479,
+      "x": "m",
+      "ox": "h"
+    },
+    {
+      "t": "VidantaWorld Mexico Open",
+      "r": 3,
+      "c": "strokes",
+      "s": "over",
+      "p": 0.6037,
+      "x": "h",
+      "ox": "h",
+      "bs": "over",
+      "bp": 0.5523,
+      "bx": "h"
+    },
+    {
+      "t": "VidantaWorld Mexico Open",
+      "r": 3,
+      "c": "birdies",
+      "s": "under",
+      "p": 0.6121,
+      "x": "p",
+      "ox": "p"
+    },
+    {
+      "t": "VidantaWorld Mexico Open",
+      "r": 3,
+      "c": "strokes",
+      "s": "over",
+      "p": 0.5397,
+      "x": "m",
+      "ox": "m",
+      "bs": "over",
+      "bp": 0.5199,
+      "bx": "m"
+    },
+    {
+      "t": "VidantaWorld Mexico Open",
+      "r": 3,
+      "c": "pars",
+      "s": "over",
+      "p": 0.571,
+      "x": "h",
+      "ox": "h"
+    },
+    {
+      "t": "VidantaWorld Mexico Open",
+      "r": 3,
+      "c": "bogeys",
+      "s": "over",
+      "p": 0.559,
+      "x": "m",
+      "ox": "m"
+    },
+    {
+      "t": "VidantaWorld Mexico Open",
+      "r": 3,
+      "c": "birdies",
+      "s": "under",
+      "p": 0.5753,
+      "x": "p",
+      "ox": "p"
+    },
+    {
+      "t": "VidantaWorld Mexico Open",
+      "r": 3,
+      "c": "strokes",
+      "s": "under",
+      "p": 0.5058,
+      "x": "m",
+      "ox": "h",
+      "bs": "under",
+      "bp": 0.5029,
+      "bx": "m"
+    },
+    {
+      "t": "VidantaWorld Mexico Open",
+      "r": 3,
+      "c": "pars",
+      "s": "over",
+      "p": 0.5711,
+      "x": "m",
+      "ox": "m"
+    },
+    {
+      "t": "VidantaWorld Mexico Open",
+      "r": 3,
+      "c": "bogeys",
+      "s": "over",
+      "p": 0.536,
+      "x": "h",
+      "ox": "h"
+    },
+    {
+      "t": "VidantaWorld Mexico Open",
+      "r": 3,
+      "c": "birdies",
+      "s": "under",
+      "p": 0.6635,
+      "x": "m",
+      "ox": "h"
+    },
+    {
+      "t": "VidantaWorld Mexico Open",
+      "r": 3,
+      "c": "strokes",
+      "s": "over",
+      "p": 0.6185,
+      "x": "m",
+      "ox": "m",
+      "bs": "over",
+      "bp": 0.5599,
+      "bx": "m"
+    },
+    {
+      "t": "VidantaWorld Mexico Open",
+      "r": 3,
+      "c": "birdies",
+      "s": "under",
+      "p": 0.5491,
+      "x": "m",
+      "ox": "h"
+    },
+    {
+      "t": "VidantaWorld Mexico Open",
+      "r": 3,
+      "c": "strokes",
+      "s": "under",
+      "p": 0.5285,
+      "x": "h",
+      "ox": "m",
+      "bs": "under",
+      "bp": 0.5143,
+      "bx": "h"
+    },
+    {
+      "t": "VidantaWorld Mexico Open",
+      "r": 3,
+      "c": "pars",
+      "s": "over",
+      "p": 0.567,
+      "x": "m",
+      "ox": "m"
+    },
+    {
+      "t": "VidantaWorld Mexico Open",
+      "r": 3,
+      "c": "bogeys",
+      "s": "over",
+      "p": 0.529,
+      "x": "h",
+      "ox": "h"
+    },
+    {
+      "t": "VidantaWorld Mexico Open",
+      "r": 3,
+      "c": "strokes",
+      "s": "under",
+      "p": 0.5309,
+      "x": "h",
+      "ox": "m",
+      "bs": "under",
+      "bp": 0.5155,
+      "bx": "h"
+    },
+    {
+      "t": "VidantaWorld Mexico Open",
+      "r": 3,
+      "c": "pars",
+      "s": "over",
+      "p": 0.5636,
+      "x": "m",
+      "ox": "m"
     }
   ],
   "overall": {
-    "n": 528,
-    "hits": 264,
-    "pushes": 44,
-    "hit_rate": 0.5
+    "n": 539,
+    "hits": 267,
+    "pushes": 46,
+    "hit_rate": 0.49536178107606677
   },
   "by_category": {
     "birdies": {
-      "n": 172,
+      "n": 175,
       "hits": 82,
-      "pushes": 24,
-      "hit_rate": 0.47674418604651164
+      "pushes": 26,
+      "hit_rate": 0.4685714285714286
     },
     "bogeys": {
-      "n": 66,
-      "hits": 23,
+      "n": 69,
+      "hits": 25,
       "pushes": 5,
-      "hit_rate": 0.3484848484848485
+      "hit_rate": 0.36231884057971014
     },
     "fairways": {
       "n": 5,
@@ -8158,30 +8380,30 @@
       "hit_rate": 0.3333333333333333
     },
     "pars": {
-      "n": 119,
-      "hits": 64,
+      "n": 125,
+      "hits": 66,
       "pushes": 20,
-      "hit_rate": 0.5378151260504201
+      "hit_rate": 0.528
     },
     "strokes": {
-      "n": 345,
-      "hits": 179,
+      "n": 353,
+      "hits": 182,
       "pushes": 17,
-      "hit_rate": 0.518840579710145
+      "hit_rate": 0.5155807365439093
     }
   },
   "by_side": {
     "over": {
-      "n": 405,
-      "hits": 193,
+      "n": 419,
+      "hits": 198,
       "pushes": 28,
-      "hit_rate": 0.4765432098765432
+      "hit_rate": 0.47255369928400953
     },
     "under": {
-      "n": 308,
-      "hits": 158,
-      "pushes": 41,
-      "hit_rate": 0.512987012987013
+      "n": 314,
+      "hits": 160,
+      "pushes": 43,
+      "hit_rate": 0.5095541401273885
     }
   },
   "by_category_side": {
@@ -8193,18 +8415,18 @@
         "hit_rate": 0.45454545454545453
       },
       "under": {
-        "n": 73,
+        "n": 76,
         "hits": 37,
-        "pushes": 14,
-        "hit_rate": 0.5068493150684932
+        "pushes": 16,
+        "hit_rate": 0.4868421052631579
       }
     },
     "bogeys": {
       "over": {
-        "n": 54,
-        "hits": 18,
+        "n": 57,
+        "hits": 20,
         "pushes": 4,
-        "hit_rate": 0.3333333333333333
+        "hit_rate": 0.3508771929824561
       },
       "under": {
         "n": 12,
@@ -8243,10 +8465,10 @@
     },
     "pars": {
       "over": {
-        "n": 41,
-        "hits": 24,
+        "n": 47,
+        "hits": 26,
         "pushes": 4,
-        "hit_rate": 0.5853658536585366
+        "hit_rate": 0.5531914893617021
       },
       "under": {
         "n": 78,
@@ -8257,16 +8479,16 @@
     },
     "strokes": {
       "over": {
-        "n": 210,
-        "hits": 105,
+        "n": 215,
+        "hits": 106,
         "pushes": 10,
-        "hit_rate": 0.5
+        "hit_rate": 0.4930232558139535
       },
       "under": {
-        "n": 135,
-        "hits": 74,
+        "n": 138,
+        "hits": 76,
         "pushes": 7,
-        "hit_rate": 0.5481481481481482
+        "hit_rate": 0.5507246376811594
       }
     }
   },
@@ -9227,23 +9449,23 @@
     },
     "VidantaWorld Mexico Open": {
       "overall": {
-        "n": 364,
-        "hits": 186,
-        "pushes": 33,
-        "hit_rate": 0.510989010989011
+        "n": 384,
+        "hits": 193,
+        "pushes": 35,
+        "hit_rate": 0.5026041666666666
       },
       "by_side": {
         "over": {
-          "n": 207,
-          "hits": 98,
+          "n": 221,
+          "hits": 103,
           "pushes": 13,
-          "hit_rate": 0.47342995169082125
+          "hit_rate": 0.4660633484162896
         },
         "under": {
-          "n": 157,
-          "hits": 88,
-          "pushes": 20,
-          "hit_rate": 0.5605095541401274
+          "n": 163,
+          "hits": 90,
+          "pushes": 22,
+          "hit_rate": 0.5521472392638037
         }
       },
       "by_category_side": {
@@ -9255,18 +9477,18 @@
             "hit_rate": 0.43333333333333335
           },
           "under": {
-            "n": 55,
+            "n": 58,
             "hits": 28,
-            "pushes": 13,
-            "hit_rate": 0.509090909090909
+            "pushes": 15,
+            "hit_rate": 0.4827586206896552
           }
         },
         "bogeys": {
           "over": {
-            "n": 43,
-            "hits": 13,
+            "n": 46,
+            "hits": 15,
             "pushes": 4,
-            "hit_rate": 0.3023255813953488
+            "hit_rate": 0.32608695652173914
           },
           "under": {
             "n": 6,
@@ -9277,10 +9499,10 @@
         },
         "pars": {
           "over": {
-            "n": 38,
-            "hits": 22,
+            "n": 44,
+            "hits": 24,
             "pushes": 4,
-            "hit_rate": 0.5789473684210527
+            "hit_rate": 0.5454545454545454
           },
           "under": {
             "n": 34,
@@ -9291,16 +9513,16 @@
         },
         "strokes": {
           "over": {
-            "n": 96,
-            "hits": 50,
+            "n": 101,
+            "hits": 51,
             "pushes": 3,
-            "hit_rate": 0.5208333333333334
+            "hit_rate": 0.504950495049505
           },
           "under": {
-            "n": 62,
-            "hits": 41,
+            "n": 65,
+            "hits": 43,
             "pushes": 1,
-            "hit_rate": 0.6612903225806451
+            "hit_rate": 0.6615384615384615
           }
         }
       },
@@ -9519,49 +9741,49 @@
         },
         "3": {
           "overall": {
-            "n": 96,
-            "hits": 50,
-            "pushes": 7,
-            "hit_rate": 0.5208333333333334
+            "n": 116,
+            "hits": 57,
+            "pushes": 9,
+            "hit_rate": 0.49137931034482757
           },
           "by_category": {
             "birdies": {
-              "n": 22,
+              "n": 25,
               "hits": 10,
-              "pushes": 5,
-              "hit_rate": 0.45454545454545453
-            },
-            "bogeys": {
-              "n": 10,
-              "hits": 4,
-              "pushes": 1,
+              "pushes": 7,
               "hit_rate": 0.4
             },
+            "bogeys": {
+              "n": 13,
+              "hits": 6,
+              "pushes": 1,
+              "hit_rate": 0.46153846153846156
+            },
             "pars": {
-              "n": 17,
-              "hits": 11,
+              "n": 23,
+              "hits": 13,
               "pushes": 0,
-              "hit_rate": 0.6470588235294118
+              "hit_rate": 0.5652173913043478
             },
             "strokes": {
-              "n": 47,
-              "hits": 25,
+              "n": 55,
+              "hits": 28,
               "pushes": 1,
-              "hit_rate": 0.5319148936170213
+              "hit_rate": 0.509090909090909
             }
           },
           "by_side": {
             "over": {
-              "n": 63,
-              "hits": 31,
+              "n": 77,
+              "hits": 36,
               "pushes": 2,
-              "hit_rate": 0.49206349206349204
+              "hit_rate": 0.4675324675324675
             },
             "under": {
-              "n": 33,
-              "hits": 19,
-              "pushes": 5,
-              "hit_rate": 0.5757575757575758
+              "n": 39,
+              "hits": 21,
+              "pushes": 7,
+              "hit_rate": 0.5384615384615384
             }
           },
           "by_category_side": {
@@ -9573,18 +9795,18 @@
                 "hit_rate": 0.4166666666666667
               },
               "under": {
-                "n": 10,
+                "n": 13,
                 "hits": 5,
-                "pushes": 4,
-                "hit_rate": 0.5
+                "pushes": 6,
+                "hit_rate": 0.38461538461538464
               }
             },
             "bogeys": {
               "over": {
-                "n": 9,
-                "hits": 3,
+                "n": 12,
+                "hits": 5,
                 "pushes": 1,
-                "hit_rate": 0.3333333333333333
+                "hit_rate": 0.4166666666666667
               },
               "under": {
                 "n": 1,
@@ -9595,10 +9817,10 @@
             },
             "pars": {
               "over": {
-                "n": 10,
-                "hits": 6,
+                "n": 16,
+                "hits": 8,
                 "pushes": 0,
-                "hit_rate": 0.6
+                "hit_rate": 0.5
               },
               "under": {
                 "n": 7,
@@ -9609,16 +9831,16 @@
             },
             "strokes": {
               "over": {
-                "n": 32,
-                "hits": 17,
+                "n": 37,
+                "hits": 18,
                 "pushes": 0,
-                "hit_rate": 0.53125
+                "hit_rate": 0.4864864864864865
               },
               "under": {
-                "n": 15,
-                "hits": 8,
+                "n": 18,
+                "hits": 10,
                 "pushes": 1,
-                "hit_rate": 0.5333333333333333
+                "hit_rate": 0.5555555555555556
               }
             }
           }
@@ -9947,49 +10169,49 @@
     },
     "3": {
       "overall": {
-        "n": 193,
-        "hits": 83,
-        "pushes": 23,
-        "hit_rate": 0.43005181347150256
+        "n": 213,
+        "hits": 90,
+        "pushes": 25,
+        "hit_rate": 0.4225352112676056
       },
       "by_category": {
         "birdies": {
-          "n": 47,
+          "n": 50,
           "hits": 18,
-          "pushes": 11,
-          "hit_rate": 0.3829787234042553
+          "pushes": 13,
+          "hit_rate": 0.36
         },
         "bogeys": {
-          "n": 11,
-          "hits": 4,
+          "n": 14,
+          "hits": 6,
           "pushes": 1,
-          "hit_rate": 0.36363636363636365
+          "hit_rate": 0.42857142857142855
         },
         "pars": {
-          "n": 34,
-          "hits": 19,
+          "n": 40,
+          "hits": 21,
           "pushes": 4,
-          "hit_rate": 0.5588235294117647
+          "hit_rate": 0.525
         },
         "strokes": {
-          "n": 101,
-          "hits": 42,
+          "n": 109,
+          "hits": 45,
           "pushes": 7,
-          "hit_rate": 0.4158415841584158
+          "hit_rate": 0.41284403669724773
         }
       },
       "by_side": {
         "over": {
-          "n": 102,
-          "hits": 43,
+          "n": 116,
+          "hits": 48,
           "pushes": 10,
-          "hit_rate": 0.4215686274509804
+          "hit_rate": 0.41379310344827586
         },
         "under": {
-          "n": 91,
-          "hits": 40,
-          "pushes": 13,
-          "hit_rate": 0.43956043956043955
+          "n": 97,
+          "hits": 42,
+          "pushes": 15,
+          "hit_rate": 0.4329896907216495
         }
       },
       "by_category_side": {
@@ -10001,18 +10223,18 @@
             "hit_rate": 0.34285714285714286
           },
           "under": {
-            "n": 12,
+            "n": 15,
             "hits": 6,
-            "pushes": 4,
-            "hit_rate": 0.5
+            "pushes": 6,
+            "hit_rate": 0.4
           }
         },
         "bogeys": {
           "over": {
-            "n": 9,
-            "hits": 3,
+            "n": 12,
+            "hits": 5,
             "pushes": 1,
-            "hit_rate": 0.3333333333333333
+            "hit_rate": 0.4166666666666667
           },
           "under": {
             "n": 2,
@@ -10023,10 +10245,10 @@
         },
         "pars": {
           "over": {
-            "n": 10,
-            "hits": 6,
+            "n": 16,
+            "hits": 8,
             "pushes": 0,
-            "hit_rate": 0.6
+            "hit_rate": 0.5
           },
           "under": {
             "n": 24,
@@ -10037,16 +10259,16 @@
         },
         "strokes": {
           "over": {
-            "n": 48,
-            "hits": 22,
+            "n": 53,
+            "hits": 23,
             "pushes": 2,
-            "hit_rate": 0.4583333333333333
+            "hit_rate": 0.4339622641509434
           },
           "under": {
-            "n": 53,
-            "hits": 20,
+            "n": 56,
+            "hits": 22,
             "pushes": 5,
-            "hit_rate": 0.37735849056603776
+            "hit_rate": 0.39285714285714285
           }
         }
       }
@@ -10200,16 +10422,16 @@
   },
   "by_confidence_bucket": {
     "50-60%": {
-      "n": 334,
-      "hits": 169,
-      "pushes": 29,
-      "hit_rate": 0.5059880239520959
+      "n": 341,
+      "hits": 171,
+      "pushes": 30,
+      "hit_rate": 0.501466275659824
     },
     "60-70%": {
-      "n": 143,
-      "hits": 73,
-      "pushes": 8,
-      "hit_rate": 0.5104895104895105
+      "n": 147,
+      "hits": 74,
+      "pushes": 9,
+      "hit_rate": 0.5034013605442177
     },
     "70-80%": {
       "n": 34,
@@ -10232,26 +10454,257 @@
   },
   "recent": [
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "tournament": "VidantaWorld Mexico Open",
       "player": "Sam Burns",
+      "category": "pars",
+      "line": 10.5,
+      "result": "miss",
+      "model_prob": 0.5635843446141737,
+      "picked_side": "over",
+      "actual_value": 10.0
+    },
+    {
+      "date": "2026-12-05",
+      "tournament": "VidantaWorld Mexico Open",
+      "player": "Hideki Matsuyama",
+      "category": "birdies",
+      "line": 5.0,
+      "result": "push",
+      "model_prob": 0.5752889633071188,
+      "picked_side": "under",
+      "actual_value": 5.0
+    },
+    {
+      "date": "2026-12-05",
+      "tournament": "VidantaWorld Mexico Open",
+      "player": "Si Woo Kim",
+      "category": "strokes",
+      "line": 69.0,
+      "result": "miss",
+      "model_prob": 0.5363771301544116,
+      "picked_side": "over",
+      "actual_value": 66.0
+    },
+    {
+      "date": "2026-12-05",
+      "tournament": "VidantaWorld Mexico Open",
+      "player": "Si Woo Kim",
+      "category": "pars",
+      "line": 10.5,
+      "result": "hit",
+      "model_prob": 0.5596667398260503,
+      "picked_side": "over",
+      "actual_value": 11.0
+    },
+    {
+      "date": "2026-12-05",
+      "tournament": "VidantaWorld Mexico Open",
+      "player": "Matt Fitzpatrick",
+      "category": "strokes",
+      "line": 69.0,
+      "result": "miss",
+      "model_prob": 0.5603080312683584,
+      "picked_side": "over",
+      "actual_value": 66.0
+    },
+    {
+      "date": "2026-12-05",
+      "tournament": "VidantaWorld Mexico Open",
+      "player": "Matt Fitzpatrick",
+      "category": "pars",
+      "line": 10.5,
+      "result": "miss",
+      "model_prob": 0.5775290826436393,
+      "picked_side": "over",
+      "actual_value": 10.0
+    },
+    {
+      "date": "2026-12-05",
+      "tournament": "VidantaWorld Mexico Open",
+      "player": "Scottie Scheffler",
+      "category": "birdies",
+      "line": 6.0,
+      "result": "miss",
+      "model_prob": 0.6479290131307773,
+      "picked_side": "under",
+      "actual_value": 7.0
+    },
+    {
+      "date": "2026-12-05",
+      "tournament": "VidantaWorld Mexico Open",
+      "player": "Scottie Scheffler",
+      "category": "strokes",
+      "line": 67.5,
+      "result": "hit",
+      "model_prob": 0.6037300930711158,
+      "picked_side": "over",
+      "actual_value": 68.0
+    },
+    {
+      "date": "2026-12-05",
+      "tournament": "VidantaWorld Mexico Open",
+      "player": "J.J. Spaun",
+      "category": "birdies",
+      "line": 5.0,
+      "result": "push",
+      "model_prob": 0.6121337961469089,
+      "picked_side": "under",
+      "actual_value": 5.0
+    },
+    {
+      "date": "2026-12-05",
+      "tournament": "VidantaWorld Mexico Open",
+      "player": "J.J. Spaun",
+      "category": "pars",
+      "line": 10.5,
+      "result": "hit",
+      "model_prob": 0.570958410516631,
+      "picked_side": "over",
+      "actual_value": 12.0
+    },
+    {
+      "date": "2026-12-05",
+      "tournament": "VidantaWorld Mexico Open",
+      "player": "J.J. Spaun",
+      "category": "bogeys",
+      "line": 2.5,
+      "result": "miss",
+      "model_prob": 0.5590263101813964,
+      "picked_side": "over",
+      "actual_value": 1.0
+    },
+    {
+      "date": "2026-12-05",
+      "tournament": "VidantaWorld Mexico Open",
+      "player": "J.J. Spaun",
+      "category": "strokes",
+      "line": 69.5,
+      "result": "miss",
+      "model_prob": 0.5397362495184315,
+      "picked_side": "over",
+      "actual_value": 68.0
+    },
+    {
+      "date": "2026-12-05",
+      "tournament": "VidantaWorld Mexico Open",
+      "player": "Hideki Matsuyama",
+      "category": "strokes",
+      "line": 69.5,
+      "result": "miss",
+      "model_prob": 0.5057679300972846,
+      "picked_side": "under",
+      "actual_value": 73.0
+    },
+    {
+      "date": "2026-12-05",
+      "tournament": "VidantaWorld Mexico Open",
+      "player": "Jacob Bridgeman",
+      "category": "birdies",
+      "line": 5.0,
+      "result": "miss",
+      "model_prob": 0.5490969488509914,
+      "picked_side": "under",
+      "actual_value": 7.0
+    },
+    {
+      "date": "2026-12-05",
+      "tournament": "VidantaWorld Mexico Open",
+      "player": "Sam Burns",
+      "category": "strokes",
+      "line": 69.5,
+      "result": "hit",
+      "model_prob": 0.5309449258046647,
+      "picked_side": "under",
+      "actual_value": 64.0
+    },
+    {
+      "date": "2026-12-05",
+      "tournament": "VidantaWorld Mexico Open",
+      "player": "Hideki Matsuyama",
+      "category": "pars",
+      "line": 10.5,
+      "result": "miss",
+      "model_prob": 0.5711001736836815,
+      "picked_side": "over",
+      "actual_value": 8.0
+    },
+    {
+      "date": "2026-12-05",
+      "tournament": "VidantaWorld Mexico Open",
+      "player": "Jacob Bridgeman",
+      "category": "pars",
+      "line": 10.5,
+      "result": "miss",
+      "model_prob": 0.5670285486640272,
+      "picked_side": "over",
+      "actual_value": 8.0
+    },
+    {
+      "date": "2026-12-05",
+      "tournament": "VidantaWorld Mexico Open",
+      "player": "Jacob Bridgeman",
+      "category": "strokes",
+      "line": 69.5,
+      "result": "hit",
+      "model_prob": 0.5285289808421917,
+      "picked_side": "under",
+      "actual_value": 69.0
+    },
+    {
+      "date": "2026-12-05",
+      "tournament": "VidantaWorld Mexico Open",
+      "player": "Jacob Bridgeman",
       "category": "bogeys",
       "line": 2.5,
       "result": "hit",
-      "model_prob": 0.5281733330773463,
+      "model_prob": 0.5290393963756702,
       "picked_side": "over",
       "actual_value": 3.0
+    },
+    {
+      "date": "2026-12-05",
+      "tournament": "VidantaWorld Mexico Open",
+      "player": "Xander Schauffele",
+      "category": "strokes",
+      "line": 68.5,
+      "result": "miss",
+      "model_prob": 0.6184740372819462,
+      "picked_side": "over",
+      "actual_value": 68.0
+    },
+    {
+      "date": "2026-12-05",
+      "tournament": "VidantaWorld Mexico Open",
+      "player": "Xander Schauffele",
+      "category": "birdies",
+      "line": 5.5,
+      "result": "miss",
+      "model_prob": 0.6634808058104298,
+      "picked_side": "under",
+      "actual_value": 8.0
+    },
+    {
+      "date": "2026-12-05",
+      "tournament": "VidantaWorld Mexico Open",
+      "player": "Hideki Matsuyama",
+      "category": "bogeys",
+      "line": 2.5,
+      "result": "hit",
+      "model_prob": 0.5359767132123705,
+      "picked_side": "over",
+      "actual_value": 5.0
     },
     {
       "date": "2026-12-04",
       "tournament": "VidantaWorld Mexico Open",
       "player": "Rickie Fowler",
-      "category": "strokes",
-      "line": 71.0,
+      "category": "pars",
+      "line": 10.5,
       "result": "miss",
-      "model_prob": 0.6757214953492391,
-      "picked_side": "under",
-      "actual_value": 74.0
+      "model_prob": 0.5749403621215596,
+      "picked_side": "over",
+      "actual_value": 9.0
     },
     {
       "date": "2026-12-04",
@@ -10290,6 +10743,17 @@
       "date": "2026-12-04",
       "tournament": "VidantaWorld Mexico Open",
       "player": "Matt Fitzpatrick",
+      "category": "strokes",
+      "line": 70.0,
+      "result": "miss",
+      "model_prob": 0.5815138265350792,
+      "picked_side": "under",
+      "actual_value": 72.0
+    },
+    {
+      "date": "2026-12-04",
+      "tournament": "VidantaWorld Mexico Open",
+      "player": "Matt Fitzpatrick",
       "category": "pars",
       "line": 11.0,
       "result": "miss",
@@ -10322,6 +10786,17 @@
     {
       "date": "2026-12-04",
       "tournament": "VidantaWorld Mexico Open",
+      "player": "Rickie Fowler",
+      "category": "strokes",
+      "line": 71.0,
+      "result": "miss",
+      "model_prob": 0.6757214953492391,
+      "picked_side": "under",
+      "actual_value": 74.0
+    },
+    {
+      "date": "2026-12-04",
+      "tournament": "VidantaWorld Mexico Open",
       "player": "Scottie Scheffler",
       "category": "pars",
       "line": 10.5,
@@ -10333,24 +10808,13 @@
     {
       "date": "2026-12-04",
       "tournament": "VidantaWorld Mexico Open",
-      "player": "Matt Fitzpatrick",
-      "category": "strokes",
-      "line": 70.0,
-      "result": "miss",
-      "model_prob": 0.5815138265350792,
-      "picked_side": "under",
-      "actual_value": 72.0
-    },
-    {
-      "date": "2026-12-04",
-      "tournament": "VidantaWorld Mexico Open",
       "player": "Rickie Fowler",
-      "category": "pars",
-      "line": 10.5,
+      "category": "bogeys",
+      "line": 3.0,
       "result": "miss",
-      "model_prob": 0.5749403621215596,
-      "picked_side": "over",
-      "actual_value": 9.0
+      "model_prob": 0.5777098429882227,
+      "picked_side": "under",
+      "actual_value": 4.0
     },
     {
       "date": "2026-12-04",
@@ -10421,13 +10885,13 @@
     {
       "date": "2026-12-04",
       "tournament": "VidantaWorld Mexico Open",
-      "player": "Rickie Fowler",
+      "player": "Sam Burns",
       "category": "bogeys",
-      "line": 3.0,
-      "result": "miss",
-      "model_prob": 0.5777098429882227,
-      "picked_side": "under",
-      "actual_value": 4.0
+      "line": 2.5,
+      "result": "hit",
+      "model_prob": 0.5281733330773463,
+      "picked_side": "over",
+      "actual_value": 3.0
     },
     {
       "date": "2026-12-02",
@@ -10538,248 +11002,6 @@
       "model_prob": 0.5210338602767894,
       "picked_side": "under",
       "actual_value": 14.0
-    },
-    {
-      "date": "2026-12-02",
-      "tournament": "VidantaWorld Mexico Open",
-      "player": "J.J. Spaun",
-      "category": "strokes",
-      "line": 69.5,
-      "result": "hit",
-      "model_prob": 0.5369247117677086,
-      "picked_side": "over",
-      "actual_value": 70.0
-    },
-    {
-      "date": "2026-12-02",
-      "tournament": "VidantaWorld Mexico Open",
-      "player": "Si Woo Kim",
-      "category": "bogeys",
-      "line": 2.0,
-      "result": "push",
-      "model_prob": 0.6897400894992861,
-      "picked_side": "over",
-      "actual_value": 2.0
-    },
-    {
-      "date": "2026-12-02",
-      "tournament": "VidantaWorld Mexico Open",
-      "player": "Matt Fitzpatrick",
-      "category": "birdies",
-      "line": 5.0,
-      "result": "miss",
-      "model_prob": 0.5905129586416336,
-      "picked_side": "under",
-      "actual_value": 8.0
-    },
-    {
-      "date": "2026-12-02",
-      "tournament": "VidantaWorld Mexico Open",
-      "player": "Michael Brennan",
-      "category": "strokes",
-      "line": 70.0,
-      "result": "hit",
-      "model_prob": 0.5835536921536965,
-      "picked_side": "under",
-      "actual_value": 69.0
-    },
-    {
-      "date": "2026-12-02",
-      "tournament": "VidantaWorld Mexico Open",
-      "player": "Si Woo Kim",
-      "category": "pars",
-      "line": 11.0,
-      "result": "miss",
-      "model_prob": 0.5357164916045896,
-      "picked_side": "under",
-      "actual_value": 12.0
-    },
-    {
-      "date": "2026-12-02",
-      "tournament": "VidantaWorld Mexico Open",
-      "player": "Si Woo Kim",
-      "category": "strokes",
-      "line": 69.5,
-      "result": "miss",
-      "model_prob": 0.5377683084067388,
-      "picked_side": "under",
-      "actual_value": 70.0
-    },
-    {
-      "date": "2026-12-02",
-      "tournament": "VidantaWorld Mexico Open",
-      "player": "Ryan Gerard",
-      "category": "pars",
-      "line": 11.0,
-      "result": "push",
-      "model_prob": 0.5243183716889092,
-      "picked_side": "over",
-      "actual_value": 11.0
-    },
-    {
-      "date": "2026-12-02",
-      "tournament": "VidantaWorld Mexico Open",
-      "player": "Ryan Gerard",
-      "category": "strokes",
-      "line": 70.0,
-      "result": "hit",
-      "model_prob": 0.6158865927022089,
-      "picked_side": "under",
-      "actual_value": 66.0
-    },
-    {
-      "date": "2026-12-02",
-      "tournament": "VidantaWorld Mexico Open",
-      "player": "Keegan Bradley",
-      "category": "pars",
-      "line": 11.0,
-      "result": "hit",
-      "model_prob": 0.5295510665241285,
-      "picked_side": "under",
-      "actual_value": 9.0
-    },
-    {
-      "date": "2026-12-02",
-      "tournament": "VidantaWorld Mexico Open",
-      "player": "Keegan Bradley",
-      "category": "strokes",
-      "line": 70.5,
-      "result": "hit",
-      "model_prob": 0.5901981535810965,
-      "picked_side": "under",
-      "actual_value": 69.0
-    },
-    {
-      "date": "2026-12-02",
-      "tournament": "VidantaWorld Mexico Open",
-      "player": "Michael Brennan",
-      "category": "bogeys",
-      "line": 2.5,
-      "result": "miss",
-      "model_prob": 0.5383971805560764,
-      "picked_side": "over",
-      "actual_value": 2.0
-    },
-    {
-      "date": "2026-12-02",
-      "tournament": "VidantaWorld Mexico Open",
-      "player": "Michael Brennan",
-      "category": "pars",
-      "line": 10.5,
-      "result": "hit",
-      "model_prob": 0.5658080290147098,
-      "picked_side": "over",
-      "actual_value": 13.0
-    },
-    {
-      "date": "2026-12-02",
-      "tournament": "VidantaWorld Mexico Open",
-      "player": "Hideki Matsuyama",
-      "category": "birdies",
-      "line": 5.0,
-      "result": "hit",
-      "model_prob": 0.5827196761874668,
-      "picked_side": "under",
-      "actual_value": 4.0
-    },
-    {
-      "date": "2026-12-02",
-      "tournament": "VidantaWorld Mexico Open",
-      "player": "Sepp Straka",
-      "category": "pars",
-      "line": 10.5,
-      "result": "miss",
-      "model_prob": 0.5670520991821589,
-      "picked_side": "over",
-      "actual_value": 10.0
-    },
-    {
-      "date": "2026-12-02",
-      "tournament": "VidantaWorld Mexico Open",
-      "player": "Sepp Straka",
-      "category": "strokes",
-      "line": 70.5,
-      "result": "hit",
-      "model_prob": 0.5524686553004226,
-      "picked_side": "under",
-      "actual_value": 66.0
-    },
-    {
-      "date": "2026-12-02",
-      "tournament": "VidantaWorld Mexico Open",
-      "player": "Sepp Straka",
-      "category": "birdies",
-      "line": 4.5,
-      "result": "miss",
-      "model_prob": 0.5293313191134845,
-      "picked_side": "under",
-      "actual_value": 6.0
-    },
-    {
-      "date": "2026-12-02",
-      "tournament": "VidantaWorld Mexico Open",
-      "player": "J.J. Spaun",
-      "category": "pars",
-      "line": 11.0,
-      "result": "push",
-      "model_prob": 0.5226484140627294,
-      "picked_side": "under",
-      "actual_value": 11.0
-    },
-    {
-      "date": "2026-12-02",
-      "tournament": "VidantaWorld Mexico Open",
-      "player": "Xander Schauffele",
-      "category": "strokes",
-      "line": 69.5,
-      "result": "hit",
-      "model_prob": 0.5252041674689925,
-      "picked_side": "under",
-      "actual_value": 66.0
-    },
-    {
-      "date": "2026-12-02",
-      "tournament": "VidantaWorld Mexico Open",
-      "player": "Hideki Matsuyama",
-      "category": "strokes",
-      "line": 70.0,
-      "result": "hit",
-      "model_prob": 0.5794873622812551,
-      "picked_side": "under",
-      "actual_value": 69.0
-    },
-    {
-      "date": "2026-12-02",
-      "tournament": "VidantaWorld Mexico Open",
-      "player": "Justin Thomas",
-      "category": "birdies",
-      "line": 5.0,
-      "result": "hit",
-      "model_prob": 0.591192633543729,
-      "picked_side": "under",
-      "actual_value": 4.0
-    },
-    {
-      "date": "2026-12-02",
-      "tournament": "VidantaWorld Mexico Open",
-      "player": "Chris Gotterup",
-      "category": "pars",
-      "line": 10.5,
-      "result": "miss",
-      "model_prob": 0.6033568161516928,
-      "picked_side": "over",
-      "actual_value": 10.0
-    },
-    {
-      "date": "2026-12-02",
-      "tournament": "VidantaWorld Mexico Open",
-      "player": "Chris Gotterup",
-      "category": "strokes",
-      "line": 69.5,
-      "result": "miss",
-      "model_prob": 0.5244074359429692,
-      "picked_side": "under",
-      "actual_value": 73.0
     }
   ]
 }

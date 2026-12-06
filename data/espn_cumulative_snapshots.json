@@ -22498,15 +22498,15 @@
           "fairways_estimated": true
         },
         "3": {
-          "strokes": 65.0,
-          "birdies_or_better": 6,
+          "strokes": 66.0,
+          "birdies_or_better": 7,
           "fairways_possible": 13,
           "holes_played": 18,
-          "pars": 12,
-          "bogeys_or_worse": 0,
-          "par_total": 71,
-          "gir": 12,
-          "fairways_hit_est": 10,
+          "pars": 9,
+          "bogeys_or_worse": 2,
+          "par_total": 72,
+          "gir": 13,
+          "fairways_hit_est": 12,
           "fairways_estimated": true
         },
         "4": {
@@ -22517,8 +22517,8 @@
           "pars": 11,
           "bogeys_or_worse": 1,
           "par_total": 71,
-          "gir": 14,
-          "fairways_hit_est": 11,
+          "gir": 13,
+          "fairways_hit_est": 9,
           "fairways_estimated": true
         }
       },
@@ -22532,8 +22532,8 @@
           "fairways_hit_est": 24
         },
         "3": {
-          "gir_count": 41,
-          "fairways_hit_est": 34
+          "gir_count": 42,
+          "fairways_hit_est": 36
         },
         "4": {
           "gir_count": 55,
@@ -27429,15 +27429,15 @@
           "fairways_estimated": true
         },
         "3": {
-          "strokes": 65.0,
-          "birdies_or_better": 7,
-          "fairways_possible": 14,
+          "strokes": 68.0,
+          "birdies_or_better": 5,
+          "fairways_possible": 13,
           "holes_played": 18,
-          "pars": 11,
-          "bogeys_or_worse": 0,
+          "pars": 12,
+          "bogeys_or_worse": 1,
           "par_total": 72,
-          "gir": 19,
-          "fairways_hit_est": 18,
+          "gir": 13,
+          "fairways_hit_est": 9,
           "fairways_estimated": true
         },
         "4": {
@@ -27448,8 +27448,8 @@
           "pars": 11,
           "bogeys_or_worse": 3,
           "par_total": 72,
-          "gir": 11,
-          "fairways_hit_est": 12,
+          "gir": 17,
+          "fairways_hit_est": 21,
           "fairways_estimated": true
         }
       },
@@ -27459,8 +27459,8 @@
           "fairways_hit_est": 21
         },
         "3": {
-          "gir_count": 42,
-          "fairways_hit_est": 39
+          "gir_count": 36,
+          "fairways_hit_est": 30
         },
         "4": {
           "gir_count": 53,
@@ -30025,15 +30025,16 @@
           "fairways_estimated": true
         },
         "3": {
-          "strokes": 71.0,
-          "birdies_or_better": 4,
-          "fairways_possible": 14,
+          "strokes": 69.0,
+          "birdies_or_better": 5,
+          "fairways_possible": 13,
           "holes_played": 18,
-          "pars": 10,
-          "bogeys_or_worse": 4,
-          "par_total": 70,
-          "gir": null,
-          "fairways_hit_est": null
+          "pars": 11,
+          "bogeys_or_worse": 2,
+          "par_total": 72,
+          "gir": 12,
+          "fairways_hit_est": 9,
+          "fairways_estimated": true
         },
         "4": {
           "strokes": 69.0,
@@ -30043,8 +30044,9 @@
           "pars": 13,
           "bogeys_or_worse": 2,
           "par_total": 70,
-          "gir": null,
-          "fairways_hit_est": null
+          "gir": 8,
+          "fairways_hit_est": 9,
+          "fairways_estimated": true
         }
       },
       "cumulative_checkpoints": {
@@ -30059,6 +30061,10 @@
         "1": {
           "gir_count": 16,
           "fairways_hit_est": 11
+        },
+        "3": {
+          "gir_count": 42,
+          "fairways_hit_est": 29
         }
       }
     },
@@ -30182,15 +30188,16 @@
           "fairways_estimated": true
         },
         "3": {
-          "strokes": 66.0,
-          "birdies_or_better": 5,
-          "fairways_possible": 14,
+          "strokes": 69.0,
+          "birdies_or_better": 6,
+          "fairways_possible": 13,
           "holes_played": 18,
-          "pars": 12,
-          "bogeys_or_worse": 1,
-          "par_total": 70,
-          "gir": null,
-          "fairways_hit_est": null
+          "pars": 9,
+          "bogeys_or_worse": 3,
+          "par_total": 72,
+          "gir": 9,
+          "fairways_hit_est": 11,
+          "fairways_estimated": true
         },
         "4": {
           "strokes": 68.0,
@@ -30200,8 +30207,9 @@
           "pars": 9,
           "bogeys_or_worse": 3,
           "par_total": 70,
-          "gir": null,
-          "fairways_hit_est": null
+          "gir": 17,
+          "fairways_hit_est": 11,
+          "fairways_estimated": true
         }
       },
       "cumulative_checkpoints": {
@@ -30216,6 +30224,10 @@
         "1": {
           "gir_count": 12,
           "fairways_hit_est": 9
+        },
+        "3": {
+          "gir_count": 31,
+          "fairways_hit_est": 28
         }
       }
     },
@@ -30627,6 +30639,18 @@
           "gir": 12,
           "fairways_hit_est": 10,
           "fairways_estimated": true
+        },
+        "3": {
+          "strokes": 73.0,
+          "birdies_or_better": 4,
+          "fairways_possible": 13,
+          "holes_played": 18,
+          "pars": 10,
+          "bogeys_or_worse": 4,
+          "par_total": 72,
+          "gir": 12,
+          "fairways_hit_est": 11,
+          "fairways_estimated": true
         }
       },
       "cumulative_checkpoints": {
@@ -30637,6 +30661,10 @@
         "1": {
           "gir_count": 12,
           "fairways_hit_est": 10
+        },
+        "3": {
+          "gir_count": 36,
+          "fairways_hit_est": 31
         }
       }
     },
@@ -30824,6 +30852,18 @@
           "gir": 10,
           "fairways_hit_est": 10,
           "fairways_estimated": true
+        },
+        "3": {
+          "strokes": 68.0,
+          "birdies_or_better": 8,
+          "fairways_possible": 13,
+          "holes_played": 18,
+          "pars": 7,
+          "bogeys_or_worse": 3,
+          "par_total": 72,
+          "gir": 12,
+          "fairways_hit_est": 11,
+          "fairways_estimated": true
         }
       },
       "cumulative_checkpoints": {
@@ -30834,6 +30874,10 @@
         "2": {
           "gir_count": 21,
           "fairways_hit_est": 21
+        },
+        "3": {
+          "gir_count": 33,
+          "fairways_hit_est": 32
         }
       }
     },
@@ -30863,6 +30907,18 @@
           "gir": 10,
           "fairways_hit_est": 13,
           "fairways_estimated": true
+        },
+        "3": {
+          "strokes": 68.0,
+          "birdies_or_better": 5,
+          "fairways_possible": 13,
+          "holes_played": 18,
+          "pars": 12,
+          "bogeys_or_worse": 1,
+          "par_total": 72,
+          "gir": 14,
+          "fairways_hit_est": 12,
+          "fairways_estimated": true
         }
       },
       "cumulative_checkpoints": {
@@ -30873,6 +30929,10 @@
         "2": {
           "gir_count": 24,
           "fairways_hit_est": 26
+        },
+        "3": {
+          "gir_count": 38,
+          "fairways_hit_est": 38
         }
       }
     },
@@ -30902,6 +30962,18 @@
           "gir": 10,
           "fairways_hit_est": 11,
           "fairways_estimated": true
+        },
+        "3": {
+          "strokes": 73.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 13,
+          "holes_played": 18,
+          "pars": 10,
+          "bogeys_or_worse": 5,
+          "par_total": 72,
+          "gir": 13,
+          "fairways_hit_est": 7,
+          "fairways_estimated": true
         }
       },
       "cumulative_checkpoints": {
@@ -30912,6 +30984,10 @@
         "2": {
           "gir_count": 23,
           "fairways_hit_est": 22
+        },
+        "3": {
+          "gir_count": 36,
+          "fairways_hit_est": 29
         }
       }
     },
@@ -30941,6 +31017,18 @@
           "gir": 14,
           "fairways_hit_est": 9,
           "fairways_estimated": true
+        },
+        "3": {
+          "strokes": 70.0,
+          "birdies_or_better": 4,
+          "fairways_possible": 13,
+          "holes_played": 18,
+          "pars": 11,
+          "bogeys_or_worse": 3,
+          "par_total": 72,
+          "gir": 9,
+          "fairways_hit_est": 12,
+          "fairways_estimated": true
         }
       },
       "cumulative_checkpoints": {
@@ -30951,6 +31039,10 @@
         "2": {
           "gir_count": 23,
           "fairways_hit_est": 20
+        },
+        "3": {
+          "gir_count": 32,
+          "fairways_hit_est": 32
         }
       }
     },
@@ -30980,6 +31072,18 @@
           "gir": 7,
           "fairways_hit_est": 10,
           "fairways_estimated": true
+        },
+        "3": {
+          "strokes": 73.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 13,
+          "holes_played": 18,
+          "pars": 10,
+          "bogeys_or_worse": 5,
+          "par_total": 72,
+          "gir": 8,
+          "fairways_hit_est": 7,
+          "fairways_estimated": true
         }
       },
       "cumulative_checkpoints": {
@@ -30990,6 +31094,10 @@
         "2": {
           "gir_count": 25,
           "fairways_hit_est": 21
+        },
+        "3": {
+          "gir_count": 33,
+          "fairways_hit_est": 28
         }
       }
     },
@@ -31019,6 +31127,18 @@
           "gir": 10,
           "fairways_hit_est": 12,
           "fairways_estimated": true
+        },
+        "3": {
+          "strokes": 64.0,
+          "birdies_or_better": 10,
+          "fairways_possible": 13,
+          "holes_played": 18,
+          "pars": 6,
+          "bogeys_or_worse": 2,
+          "par_total": 72,
+          "gir": 14,
+          "fairways_hit_est": 10,
+          "fairways_estimated": true
         }
       },
       "cumulative_checkpoints": {
@@ -31029,6 +31149,10 @@
         "2": {
           "gir_count": 23,
           "fairways_hit_est": 22
+        },
+        "3": {
+          "gir_count": 37,
+          "fairways_hit_est": 32
         }
       }
     },
@@ -31058,6 +31182,18 @@
           "gir": 7,
           "fairways_hit_est": 8,
           "fairways_estimated": true
+        },
+        "3": {
+          "strokes": 73.0,
+          "birdies_or_better": 4,
+          "fairways_possible": 13,
+          "holes_played": 18,
+          "pars": 10,
+          "bogeys_or_worse": 4,
+          "par_total": 72,
+          "gir": 11,
+          "fairways_hit_est": 12,
+          "fairways_estimated": true
         }
       },
       "cumulative_checkpoints": {
@@ -31068,6 +31204,10 @@
         "2": {
           "gir_count": 19,
           "fairways_hit_est": 18
+        },
+        "3": {
+          "gir_count": 30,
+          "fairways_hit_est": 30
         }
       }
     },
@@ -31097,6 +31237,18 @@
           "gir": 11,
           "fairways_hit_est": 11,
           "fairways_estimated": true
+        },
+        "3": {
+          "strokes": 73.0,
+          "birdies_or_better": 4,
+          "fairways_possible": 13,
+          "holes_played": 18,
+          "pars": 9,
+          "bogeys_or_worse": 5,
+          "par_total": 72,
+          "gir": 10,
+          "fairways_hit_est": 7,
+          "fairways_estimated": true
         }
       },
       "cumulative_checkpoints": {
@@ -31107,6 +31259,10 @@
         "2": {
           "gir_count": 25,
           "fairways_hit_est": 21
+        },
+        "3": {
+          "gir_count": 35,
+          "fairways_hit_est": 28
         }
       }
     },
@@ -31175,6 +31331,18 @@
           "gir": 10,
           "fairways_hit_est": 10,
           "fairways_estimated": true
+        },
+        "3": {
+          "strokes": 69.0,
+          "birdies_or_better": 7,
+          "fairways_possible": 13,
+          "holes_played": 18,
+          "pars": 8,
+          "bogeys_or_worse": 3,
+          "par_total": 72,
+          "gir": 13,
+          "fairways_hit_est": 11,
+          "fairways_estimated": true
         }
       },
       "cumulative_checkpoints": {
@@ -31185,6 +31353,10 @@
         "2": {
           "gir_count": 24,
           "fairways_hit_est": 21
+        },
+        "3": {
+          "gir_count": 37,
+          "fairways_hit_est": 32
         }
       }
     },
@@ -31214,6 +31386,18 @@
           "gir": 7,
           "fairways_hit_est": 9,
           "fairways_estimated": true
+        },
+        "3": {
+          "strokes": 73.0,
+          "birdies_or_better": 5,
+          "fairways_possible": 13,
+          "holes_played": 18,
+          "pars": 8,
+          "bogeys_or_worse": 5,
+          "par_total": 72,
+          "gir": 15,
+          "fairways_hit_est": 13,
+          "fairways_estimated": true
         }
       },
       "cumulative_checkpoints": {
@@ -31224,6 +31408,10 @@
         "2": {
           "gir_count": 18,
           "fairways_hit_est": 18
+        },
+        "3": {
+          "gir_count": 33,
+          "fairways_hit_est": 31
         }
       }
     },
@@ -31253,6 +31441,18 @@
           "gir": 9,
           "fairways_hit_est": 11,
           "fairways_estimated": true
+        },
+        "3": {
+          "strokes": 66.0,
+          "birdies_or_better": 6,
+          "fairways_possible": 13,
+          "holes_played": 18,
+          "pars": 11,
+          "bogeys_or_worse": 1,
+          "par_total": 72,
+          "gir": 12,
+          "fairways_hit_est": 10,
+          "fairways_estimated": true
         }
       },
       "cumulative_checkpoints": {
@@ -31263,6 +31463,10 @@
         "2": {
           "gir_count": 22,
           "fairways_hit_est": 23
+        },
+        "3": {
+          "gir_count": 34,
+          "fairways_hit_est": 33
         }
       }
     },
@@ -31292,6 +31496,18 @@
           "gir": 7,
           "fairways_hit_est": 10,
           "fairways_estimated": true
+        },
+        "3": {
+          "strokes": 66.0,
+          "birdies_or_better": 7,
+          "fairways_possible": 13,
+          "holes_played": 18,
+          "pars": 10,
+          "bogeys_or_worse": 1,
+          "par_total": 72,
+          "gir": 11,
+          "fairways_hit_est": 10,
+          "fairways_estimated": true
         }
       },
       "cumulative_checkpoints": {
@@ -31302,6 +31518,10 @@
         "2": {
           "gir_count": 20,
           "fairways_hit_est": 20
+        },
+        "3": {
+          "gir_count": 31,
+          "fairways_hit_est": 30
         }
       }
     },
@@ -31331,6 +31551,18 @@
           "gir": 12,
           "fairways_hit_est": 9,
           "fairways_estimated": true
+        },
+        "3": {
+          "strokes": 68.0,
+          "birdies_or_better": 7,
+          "fairways_possible": 13,
+          "holes_played": 18,
+          "pars": 8,
+          "bogeys_or_worse": 3,
+          "par_total": 72,
+          "gir": 12,
+          "fairways_hit_est": 11,
+          "fairways_estimated": true
         }
       },
       "cumulative_checkpoints": {
@@ -31341,6 +31573,10 @@
         "2": {
           "gir_count": 25,
           "fairways_hit_est": 21
+        },
+        "3": {
+          "gir_count": 37,
+          "fairways_hit_est": 32
         }
       }
     },
@@ -31370,6 +31606,18 @@
           "gir": 10,
           "fairways_hit_est": 9,
           "fairways_estimated": true
+        },
+        "3": {
+          "strokes": 64.0,
+          "birdies_or_better": 8,
+          "fairways_possible": 13,
+          "holes_played": 18,
+          "pars": 10,
+          "bogeys_or_worse": 0,
+          "par_total": 72,
+          "gir": 13,
+          "fairways_hit_est": 10,
+          "fairways_estimated": true
         }
       },
       "cumulative_checkpoints": {
@@ -31380,6 +31628,10 @@
         "2": {
           "gir_count": 22,
           "fairways_hit_est": 20
+        },
+        "3": {
+          "gir_count": 35,
+          "fairways_hit_est": 30
         }
       }
     }
