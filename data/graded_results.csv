@@ -817,3 +817,24 @@ date,tournament,round,player,category,line,source,model_prob,picked_side,actual_
 2026-12-05,VidantaWorld Mexico Open,3,Jacob Bridgeman,bogeys,2.5,prizepicks,0.5290393963756702,over,3,hit,False
 2026-12-05,VidantaWorld Mexico Open,3,Sam Burns,strokes,69.5,prizepicks,0.5309449258046647,under,64.0,hit,False
 2026-12-05,VidantaWorld Mexico Open,3,Sam Burns,pars,10.5,prizepicks,0.5635843446141737,over,10,miss,False
+2026-12-06,VidantaWorld Mexico Open,4,Si Woo Kim,birdies,5.5,prizepicks,0.6113402939334184,under,5,hit,False
+2026-12-06,VidantaWorld Mexico Open,4,Si Woo Kim,strokes,69.0,prizepicks,0.5328771672398354,over,70.0,hit,False
+2026-12-06,VidantaWorld Mexico Open,4,Si Woo Kim,pars,10.0,prizepicks,0.6736519482425969,over,10,push,False
+2026-12-06,VidantaWorld Mexico Open,4,Matt Fitzpatrick,birdies,5.5,prizepicks,0.6537367504578865,under,5,hit,False
+2026-12-06,VidantaWorld Mexico Open,4,Matt Fitzpatrick,strokes,68.5,prizepicks,0.6260900520635964,over,72.0,hit,False
+2026-12-06,VidantaWorld Mexico Open,4,Matt Fitzpatrick,pars,10.0,prizepicks,0.6928883809227334,over,8,miss,False
+2026-12-06,VidantaWorld Mexico Open,4,Matt Fitzpatrick,bogeys,2.0,prizepicks,0.690929605936413,over,5,hit,False
+2026-12-06,VidantaWorld Mexico Open,4,Scottie Scheffler,birdies,6.5,prizepicks,0.701623669833046,under,8,miss,False
+2026-12-06,VidantaWorld Mexico Open,4,Scottie Scheffler,strokes,67.5,prizepicks,0.6003324252954476,over,64.0,miss,False
+2026-12-06,VidantaWorld Mexico Open,4,Scottie Scheffler,pars,10.0,prizepicks,0.6850570914177108,over,10,push,False
+2026-12-06,VidantaWorld Mexico Open,4,Scottie Scheffler,bogeys,2.0,prizepicks,0.5983171708307485,over,0,miss,False
+2026-12-06,VidantaWorld Mexico Open,4,Xander Schauffele,birdies,6.0,prizepicks,0.77115634031768,under,4,hit,False
+2026-12-06,VidantaWorld Mexico Open,4,Xander Schauffele,strokes,68.5,prizepicks,0.6151124841707117,over,71.0,hit,False
+2026-12-06,VidantaWorld Mexico Open,4,Xander Schauffele,pars,10.0,prizepicks,0.7006151213190528,over,11,hit,False
+2026-12-06,VidantaWorld Mexico Open,4,Cameron Young,strokes,68.5,prizepicks,0.638511290779075,over,65.0,miss,False
+2026-12-06,VidantaWorld Mexico Open,4,Cameron Young,pars,10.0,prizepicks,0.6748844986106903,over,9,miss,False
+2026-12-06,VidantaWorld Mexico Open,4,Cameron Young,bogeys,2.5,prizepicks,0.5534295246133346,over,2,miss,False
+2026-12-06,VidantaWorld Mexico Open,4,Sam Burns,birdies,5.5,prizepicks,0.619734291897546,under,4,hit,False
+2026-12-06,VidantaWorld Mexico Open,4,Sam Burns,strokes,69.0,prizepicks,0.5366985423258495,over,72.0,hit,False
+2026-12-06,VidantaWorld Mexico Open,4,Sam Burns,pars,10.0,prizepicks,0.6779019295879437,over,10,push,False
+2026-12-06,VidantaWorld Mexico Open,4,Sam Burns,bogeys,2.5,prizepicks,0.5333891296307643,over,4,hit,False
