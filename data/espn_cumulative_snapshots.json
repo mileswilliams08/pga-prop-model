@@ -19211,27 +19211,27 @@
       "player_name": "Davis Riley",
       "rounds": {
         "1": {
-          "strokes": 66.0,
-          "birdies_or_better": 6,
+          "strokes": 67.0,
+          "birdies_or_better": 4,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 12,
-          "bogeys_or_worse": 0,
-          "par_total": 72,
+          "pars": 13,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
           "gir": 10,
           "fairways_hit_est": 11,
           "fairways_estimated": true
         },
         "2": {
-          "strokes": 69.0,
-          "birdies_or_better": 2,
+          "strokes": 65.0,
+          "birdies_or_better": 8,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 15,
-          "bogeys_or_worse": 1,
+          "pars": 7,
+          "bogeys_or_worse": 3,
           "par_total": 70,
-          "gir": 17,
-          "fairways_hit_est": 6,
+          "gir": 13,
+          "fairways_hit_est": 7,
           "fairways_estimated": true
         },
         "3": {
@@ -19263,8 +19263,8 @@
           "fairways_hit_est": 11
         },
         "2": {
-          "gir_count": 27,
-          "fairways_hit_est": 17
+          "gir_count": 23,
+          "fairways_hit_est": 18
         },
         "4": {
           "gir_count": 53,
@@ -19347,27 +19347,27 @@
       "player_name": "Hayden Springer",
       "rounds": {
         "1": {
-          "strokes": 69.0,
-          "birdies_or_better": 5,
+          "strokes": 70.0,
+          "birdies_or_better": 3,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 11,
-          "bogeys_or_worse": 2,
-          "par_total": 72,
+          "pars": 12,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
           "gir": 14,
           "fairways_hit_est": 9,
           "fairways_estimated": true
         },
         "2": {
-          "strokes": 71.0,
-          "birdies_or_better": 1,
+          "strokes": 70.0,
+          "birdies_or_better": 3,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 15,
-          "bogeys_or_worse": 2,
+          "pars": 11,
+          "bogeys_or_worse": 4,
           "par_total": 70,
-          "gir": 7,
-          "fairways_hit_est": 12,
+          "gir": 9,
+          "fairways_hit_est": 7,
           "fairways_estimated": true
         },
         "3": {
@@ -19378,8 +19378,8 @@
           "pars": 13,
           "bogeys_or_worse": 1,
           "par_total": 70,
-          "gir": 28,
-          "fairways_hit_est": 4,
+          "gir": 26,
+          "fairways_hit_est": 9,
           "fairways_estimated": true
         },
         "4": {
@@ -19401,8 +19401,8 @@
           "fairways_hit_est": 9
         },
         "2": {
-          "gir_count": 21,
-          "fairways_hit_est": 21
+          "gir_count": 23,
+          "fairways_hit_est": 16
         },
         "3": {
           "gir_count": 49,
@@ -19489,11 +19489,11 @@
       "player_name": "Jeremy Paul",
       "rounds": {
         "1": {
-          "strokes": 68.0,
-          "birdies_or_better": 4,
+          "strokes": 69.0,
+          "birdies_or_better": 3,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 12,
+          "pars": 13,
           "bogeys_or_worse": 2,
           "par_total": 70,
           "gir": 11,
@@ -19501,15 +19501,15 @@
           "fairways_estimated": true
         },
         "2": {
-          "strokes": 69.0,
+          "strokes": 68.0,
           "birdies_or_better": 5,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 11,
-          "bogeys_or_worse": 2,
-          "par_total": 72,
-          "gir": 19,
-          "fairways_hit_est": 12,
+          "pars": 10,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": 14,
+          "fairways_hit_est": 10,
           "fairways_estimated": true
         },
         "3": {
@@ -19520,8 +19520,8 @@
           "pars": 13,
           "bogeys_or_worse": 3,
           "par_total": 70,
-          "gir": 5,
-          "fairways_hit_est": 2,
+          "gir": 10,
+          "fairways_hit_est": 4,
           "fairways_estimated": true
         },
         "4": {
@@ -19543,8 +19543,8 @@
           "fairways_hit_est": 9
         },
         "2": {
-          "gir_count": 30,
-          "fairways_hit_est": 21
+          "gir_count": 25,
+          "fairways_hit_est": 19
         },
         "3": {
           "gir_count": 35,
@@ -19560,11 +19560,11 @@
       "player_name": "Matthieu Pavon",
       "rounds": {
         "1": {
-          "strokes": 68.0,
-          "birdies_or_better": 4,
+          "strokes": 67.0,
+          "birdies_or_better": 5,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 12,
+          "pars": 11,
           "bogeys_or_worse": 2,
           "par_total": 70,
           "gir": 15,
@@ -19573,14 +19573,14 @@
         },
         "2": {
           "strokes": 71.0,
-          "birdies_or_better": 5,
+          "birdies_or_better": 3,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 8,
-          "bogeys_or_worse": 5,
-          "par_total": 72,
-          "gir": 13,
-          "fairways_hit_est": 11,
+          "pars": 12,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": 7,
+          "fairways_hit_est": 6,
           "fairways_estimated": true
         },
         "3": {
@@ -19591,8 +19591,8 @@
           "pars": 13,
           "bogeys_or_worse": 2,
           "par_total": 70,
-          "gir": 18,
-          "fairways_hit_est": 18,
+          "gir": 24,
+          "fairways_hit_est": 23,
           "fairways_estimated": true
         },
         "4": {
@@ -19614,8 +19614,8 @@
           "fairways_hit_est": 11
         },
         "2": {
-          "gir_count": 28,
-          "fairways_hit_est": 22
+          "gir_count": 22,
+          "fairways_hit_est": 17
         },
         "3": {
           "gir_count": 46,
@@ -19702,27 +19702,27 @@
       "player_name": "Cam Davis",
       "rounds": {
         "1": {
-          "strokes": 72.0,
-          "birdies_or_better": 4,
+          "strokes": 74.0,
+          "birdies_or_better": 1,
           "fairways_possible": 14,
           "holes_played": 18,
           "pars": 12,
-          "bogeys_or_worse": 2,
-          "par_total": 72,
+          "bogeys_or_worse": 5,
+          "par_total": 70,
           "gir": 10,
           "fairways_hit_est": 6,
           "fairways_estimated": true
         },
         "2": {
-          "strokes": 72.0,
-          "birdies_or_better": 3,
+          "strokes": 66.0,
+          "birdies_or_better": 5,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 10,
-          "bogeys_or_worse": 5,
+          "pars": 12,
+          "bogeys_or_worse": 1,
           "par_total": 70,
-          "gir": 9,
-          "fairways_hit_est": 10,
+          "gir": 10,
+          "fairways_hit_est": 8,
           "fairways_estimated": true
         },
         "3": {
@@ -19733,8 +19733,8 @@
           "pars": 14,
           "bogeys_or_worse": 0,
           "par_total": 72,
-          "gir": 27,
-          "fairways_hit_est": 22,
+          "gir": 26,
+          "fairways_hit_est": 24,
           "fairways_estimated": true
         },
         "4": {
@@ -19756,8 +19756,8 @@
           "fairways_hit_est": 6
         },
         "2": {
-          "gir_count": 19,
-          "fairways_hit_est": 16
+          "gir_count": 20,
+          "fairways_hit_est": 14
         },
         "3": {
           "gir_count": 46,
@@ -19773,27 +19773,27 @@
       "player_name": "Jimmy Stanger",
       "rounds": {
         "1": {
-          "strokes": 72.0,
+          "strokes": 69.0,
           "birdies_or_better": 4,
           "fairways_possible": 14,
           "holes_played": 18,
           "pars": 11,
           "bogeys_or_worse": 3,
-          "par_total": 72,
+          "par_total": 70,
           "gir": 12,
           "fairways_hit_est": 9,
           "fairways_estimated": true
         },
         "2": {
-          "strokes": 77.0,
-          "birdies_or_better": 2,
+          "strokes": 71.0,
+          "birdies_or_better": 6,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 11,
+          "pars": 7,
           "bogeys_or_worse": 5,
           "par_total": 70,
-          "gir": 6,
-          "fairways_hit_est": 14,
+          "gir": 13,
+          "fairways_hit_est": 6,
           "fairways_estimated": true
         }
       },
@@ -19803,8 +19803,8 @@
           "fairways_hit_est": 9
         },
         "2": {
-          "gir_count": 18,
-          "fairways_hit_est": 23
+          "gir_count": 25,
+          "fairways_hit_est": 15
         }
       }
     },
@@ -20174,26 +20174,26 @@
       "player_name": "Max McGreevy",
       "rounds": {
         "1": {
-          "strokes": 69.0,
-          "birdies_or_better": 8,
+          "strokes": 67.0,
+          "birdies_or_better": 4,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 7,
-          "bogeys_or_worse": 3,
-          "par_total": 72,
+          "pars": 13,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
           "gir": 19,
           "fairways_hit_est": 10,
           "fairways_estimated": true
         },
         "2": {
-          "strokes": 65.0,
-          "birdies_or_better": 5,
+          "strokes": 71.0,
+          "birdies_or_better": 1,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 13,
-          "bogeys_or_worse": 0,
+          "pars": 15,
+          "bogeys_or_worse": 2,
           "par_total": 70,
-          "gir": 8,
+          "gir": 2,
           "fairways_hit_est": 11,
           "fairways_estimated": true
         },
@@ -20205,7 +20205,7 @@
           "pars": 13,
           "bogeys_or_worse": 1,
           "par_total": 70,
-          "gir": 16,
+          "gir": 22,
           "fairways_hit_est": 4,
           "fairways_estimated": true
         },
@@ -20228,7 +20228,7 @@
           "fairways_hit_est": 10
         },
         "2": {
-          "gir_count": 27,
+          "gir_count": 21,
           "fairways_hit_est": 21
         },
         "3": {
@@ -20245,27 +20245,27 @@
       "player_name": "Rico Hoey",
       "rounds": {
         "1": {
-          "strokes": 71.0,
-          "birdies_or_better": 2,
+          "strokes": 68.0,
+          "birdies_or_better": 4,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 15,
-          "bogeys_or_worse": 1,
-          "par_total": 72,
+          "pars": 12,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
           "gir": 12,
           "fairways_hit_est": 8,
           "fairways_estimated": true
         },
         "2": {
-          "strokes": 72.0,
-          "birdies_or_better": 2,
+          "strokes": 65.0,
+          "birdies_or_better": 7,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 12,
-          "bogeys_or_worse": 4,
+          "pars": 9,
+          "bogeys_or_worse": 2,
           "par_total": 70,
-          "gir": 12,
-          "fairways_hit_est": 14,
+          "gir": 15,
+          "fairways_hit_est": 10,
           "fairways_estimated": true
         },
         "3": {
@@ -20276,8 +20276,8 @@
           "pars": 9,
           "bogeys_or_worse": 2,
           "par_total": 72,
-          "gir": 18,
-          "fairways_hit_est": 20,
+          "gir": 15,
+          "fairways_hit_est": 24,
           "fairways_estimated": true
         },
         "4": {
@@ -20299,8 +20299,8 @@
           "fairways_hit_est": 8
         },
         "2": {
-          "gir_count": 24,
-          "fairways_hit_est": 22
+          "gir_count": 27,
+          "fairways_hit_est": 18
         },
         "3": {
           "gir_count": 42,
@@ -20316,27 +20316,27 @@
       "player_name": "Hank Lebioda",
       "rounds": {
         "1": {
-          "strokes": 66.0,
-          "birdies_or_better": 7,
+          "strokes": 72.0,
+          "birdies_or_better": 3,
           "fairways_possible": 14,
           "holes_played": 18,
           "pars": 10,
-          "bogeys_or_worse": 1,
-          "par_total": 72,
+          "bogeys_or_worse": 5,
+          "par_total": 70,
           "gir": 9,
           "fairways_hit_est": 9,
           "fairways_estimated": true
         },
         "2": {
-          "strokes": 69.0,
-          "birdies_or_better": 2,
+          "strokes": 66.0,
+          "birdies_or_better": 5,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 15,
+          "pars": 12,
           "bogeys_or_worse": 1,
           "par_total": 70,
-          "gir": 14,
-          "fairways_hit_est": 14,
+          "gir": 15,
+          "fairways_hit_est": 11,
           "fairways_estimated": true
         },
         "3": {
@@ -20347,8 +20347,8 @@
           "pars": 9,
           "bogeys_or_worse": 5,
           "par_total": 70,
-          "gir": 25,
-          "fairways_hit_est": 4,
+          "gir": 24,
+          "fairways_hit_est": 7,
           "fairways_estimated": true
         },
         "4": {
@@ -20370,8 +20370,8 @@
           "fairways_hit_est": 9
         },
         "2": {
-          "gir_count": 23,
-          "fairways_hit_est": 23
+          "gir_count": 24,
+          "fairways_hit_est": 20
         },
         "3": {
           "gir_count": 48,
@@ -20775,13 +20775,13 @@
       "player_name": "Brice Garnett",
       "rounds": {
         "1": {
-          "strokes": 71.0,
+          "strokes": 69.0,
           "birdies_or_better": 3,
           "fairways_possible": 14,
           "holes_played": 18,
           "pars": 13,
           "bogeys_or_worse": 2,
-          "par_total": 72,
+          "par_total": 70,
           "gir": 19,
           "fairways_hit_est": 11,
           "fairways_estimated": true
@@ -20794,8 +20794,8 @@
           "pars": 11,
           "bogeys_or_worse": 3,
           "par_total": 70,
-          "gir": 6,
-          "fairways_hit_est": 13,
+          "gir": 4,
+          "fairways_hit_est": 6,
           "fairways_estimated": true
         },
         "3": {
@@ -20806,8 +20806,8 @@
           "pars": 14,
           "bogeys_or_worse": 3,
           "par_total": 70,
-          "gir": 14,
-          "fairways_hit_est": 6,
+          "gir": 16,
+          "fairways_hit_est": 13,
           "fairways_estimated": true
         },
         "4": {
@@ -20829,8 +20829,8 @@
           "fairways_hit_est": 11
         },
         "2": {
-          "gir_count": 25,
-          "fairways_hit_est": 24
+          "gir_count": 23,
+          "fairways_hit_est": 17
         },
         "3": {
           "gir_count": 39,
@@ -20917,12 +20917,12 @@
       "player_name": "Rafael Campos",
       "rounds": {
         "1": {
-          "strokes": 74.0,
+          "strokes": 70.0,
           "birdies_or_better": 1,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 13,
-          "bogeys_or_worse": 4,
+          "pars": 16,
+          "bogeys_or_worse": 1,
           "par_total": 70,
           "gir": 18,
           "fairways_hit_est": 9,
@@ -20930,14 +20930,14 @@
         },
         "2": {
           "strokes": 73.0,
-          "birdies_or_better": 4,
+          "birdies_or_better": 1,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 9,
-          "bogeys_or_worse": 5,
-          "par_total": 72,
-          "gir": 5,
-          "fairways_hit_est": 13,
+          "pars": 13,
+          "bogeys_or_worse": 4,
+          "par_total": 70,
+          "gir": 9,
+          "fairways_hit_est": 5,
           "fairways_estimated": true
         },
         "3": {
@@ -20948,8 +20948,8 @@
           "pars": 14,
           "bogeys_or_worse": 1,
           "par_total": 72,
-          "gir": 30,
-          "fairways_hit_est": 11,
+          "gir": 26,
+          "fairways_hit_est": 19,
           "fairways_estimated": true
         },
         "4": {
@@ -20971,8 +20971,8 @@
           "fairways_hit_est": 9
         },
         "2": {
-          "gir_count": 23,
-          "fairways_hit_est": 22
+          "gir_count": 27,
+          "fairways_hit_est": 14
         },
         "3": {
           "gir_count": 53,
@@ -20988,11 +20988,11 @@
       "player_name": "Patton Kizzire",
       "rounds": {
         "1": {
-          "strokes": 66.0,
-          "birdies_or_better": 4,
+          "strokes": 67.0,
+          "birdies_or_better": 3,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 14,
+          "pars": 15,
           "bogeys_or_worse": 0,
           "par_total": 70,
           "gir": 13,
@@ -21000,15 +21000,15 @@
           "fairways_estimated": true
         },
         "2": {
-          "strokes": 69.0,
-          "birdies_or_better": 4,
+          "strokes": 74.0,
+          "birdies_or_better": 2,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 13,
-          "bogeys_or_worse": 1,
-          "par_total": 72,
-          "gir": 16,
-          "fairways_hit_est": 14,
+          "pars": 12,
+          "bogeys_or_worse": 4,
+          "par_total": 70,
+          "gir": 7,
+          "fairways_hit_est": 9,
           "fairways_estimated": true
         },
         "3": {
@@ -21019,8 +21019,8 @@
           "pars": 11,
           "bogeys_or_worse": 4,
           "par_total": 70,
-          "gir": 15,
-          "fairways_hit_est": 3,
+          "gir": 24,
+          "fairways_hit_est": 8,
           "fairways_estimated": true
         },
         "4": {
@@ -21042,8 +21042,8 @@
           "fairways_hit_est": 9
         },
         "2": {
-          "gir_count": 29,
-          "fairways_hit_est": 23
+          "gir_count": 20,
+          "fairways_hit_est": 18
         },
         "3": {
           "gir_count": 44,
@@ -21201,13 +21201,13 @@
       "player_name": "Alejandro Tosti",
       "rounds": {
         "1": {
-          "strokes": 69.0,
-          "birdies_or_better": 6,
+          "strokes": 71.0,
+          "birdies_or_better": 1,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 10,
+          "pars": 15,
           "bogeys_or_worse": 2,
-          "par_total": 72,
+          "par_total": 70,
           "gir": 14,
           "fairways_hit_est": 7,
           "fairways_estimated": true
@@ -21217,11 +21217,11 @@
           "birdies_or_better": 1,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 10,
-          "bogeys_or_worse": 7,
+          "pars": 13,
+          "bogeys_or_worse": 4,
           "par_total": 70,
-          "gir": 8,
-          "fairways_hit_est": 14,
+          "gir": 6,
+          "fairways_hit_est": 4,
           "fairways_estimated": true
         },
         "3": {
@@ -21232,8 +21232,8 @@
           "pars": 12,
           "bogeys_or_worse": 2,
           "par_total": 72,
-          "gir": 15,
-          "fairways_hit_est": 15,
+          "gir": 17,
+          "fairways_hit_est": 25,
           "fairways_estimated": true
         },
         "4": {
@@ -21255,8 +21255,8 @@
           "fairways_hit_est": 7
         },
         "2": {
-          "gir_count": 22,
-          "fairways_hit_est": 21
+          "gir_count": 20,
+          "fairways_hit_est": 11
         },
         "3": {
           "gir_count": 37,
@@ -21272,11 +21272,11 @@
       "player_name": "Patrick Fishburn",
       "rounds": {
         "1": {
-          "strokes": 68.0,
-          "birdies_or_better": 6,
+          "strokes": 71.0,
+          "birdies_or_better": 3,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 9,
+          "pars": 12,
           "bogeys_or_worse": 3,
           "par_total": 70,
           "gir": 15,
@@ -21284,15 +21284,15 @@
           "fairways_estimated": true
         },
         "2": {
-          "strokes": 75.0,
-          "birdies_or_better": 1,
+          "strokes": 70.0,
+          "birdies_or_better": 4,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 13,
+          "pars": 10,
           "bogeys_or_worse": 4,
-          "par_total": 72,
-          "gir": 10,
-          "fairways_hit_est": 13,
+          "par_total": 70,
+          "gir": 8,
+          "fairways_hit_est": 10,
           "fairways_estimated": true
         },
         "3": {
@@ -21303,8 +21303,8 @@
           "pars": 14,
           "bogeys_or_worse": 3,
           "par_total": 71,
-          "gir": 13,
-          "fairways_hit_est": 4,
+          "gir": 15,
+          "fairways_hit_est": 7,
           "fairways_estimated": true
         },
         "4": {
@@ -21326,8 +21326,8 @@
           "fairways_hit_est": 7
         },
         "2": {
-          "gir_count": 25,
-          "fairways_hit_est": 20
+          "gir_count": 23,
+          "fairways_hit_est": 17
         },
         "3": {
           "gir_count": 38,
@@ -21343,27 +21343,27 @@
       "player_name": "John VanDerLaan",
       "rounds": {
         "1": {
-          "strokes": 67.0,
-          "birdies_or_better": 7,
+          "strokes": 68.0,
+          "birdies_or_better": 3,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 9,
-          "bogeys_or_worse": 2,
-          "par_total": 72,
+          "pars": 14,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
           "gir": 11,
           "fairways_hit_est": 11,
           "fairways_estimated": true
         },
         "2": {
-          "strokes": 71.0,
-          "birdies_or_better": 2,
+          "strokes": 68.0,
+          "birdies_or_better": 6,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 13,
-          "bogeys_or_worse": 3,
+          "pars": 8,
+          "bogeys_or_worse": 4,
           "par_total": 70,
-          "gir": 14,
-          "fairways_hit_est": 13,
+          "gir": 9,
+          "fairways_hit_est": 3,
           "fairways_estimated": true
         },
         "3": {
@@ -21374,8 +21374,8 @@
           "pars": 12,
           "bogeys_or_worse": 1,
           "par_total": 70,
-          "gir": 21,
-          "fairways_hit_est": 3,
+          "gir": 26,
+          "fairways_hit_est": 13,
           "fairways_estimated": true
         },
         "4": {
@@ -21397,8 +21397,8 @@
           "fairways_hit_est": 11
         },
         "2": {
-          "gir_count": 25,
-          "fairways_hit_est": 24
+          "gir_count": 20,
+          "fairways_hit_est": 14
         },
         "3": {
           "gir_count": 46,
@@ -21414,27 +21414,27 @@
       "player_name": "Pontus Nyholm",
       "rounds": {
         "1": {
-          "strokes": 71.0,
-          "birdies_or_better": 4,
+          "strokes": 66.0,
+          "birdies_or_better": 5,
           "fairways_possible": 14,
           "holes_played": 18,
           "pars": 12,
-          "bogeys_or_worse": 2,
-          "par_total": 72,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
           "gir": 11,
           "fairways_hit_est": 10,
           "fairways_estimated": true
         },
         "2": {
-          "strokes": 68.0,
-          "birdies_or_better": 5,
+          "strokes": 69.0,
+          "birdies_or_better": 3,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 11,
+          "pars": 13,
           "bogeys_or_worse": 2,
           "par_total": 70,
-          "gir": 18,
-          "fairways_hit_est": 12,
+          "gir": 9,
+          "fairways_hit_est": 7,
           "fairways_estimated": true
         },
         "3": {
@@ -21466,8 +21466,8 @@
           "fairways_hit_est": 10
         },
         "2": {
-          "gir_count": 29,
-          "fairways_hit_est": 22
+          "gir_count": 20,
+          "fairways_hit_est": 17
         },
         "4": {
           "gir_count": 48,
@@ -21622,26 +21622,26 @@
       "rounds": {
         "1": {
           "strokes": 69.0,
-          "birdies_or_better": 3,
+          "birdies_or_better": 2,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 13,
-          "bogeys_or_worse": 2,
+          "pars": 15,
+          "bogeys_or_worse": 1,
           "par_total": 70,
           "gir": 16,
           "fairways_hit_est": 7,
           "fairways_estimated": true
         },
         "2": {
-          "strokes": 70.0,
-          "birdies_or_better": 5,
+          "strokes": 72.0,
+          "birdies_or_better": 2,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 9,
+          "pars": 12,
           "bogeys_or_worse": 4,
-          "par_total": 72,
-          "gir": 8,
-          "fairways_hit_est": 15,
+          "par_total": 70,
+          "gir": 3,
+          "fairways_hit_est": 10,
           "fairways_estimated": true
         },
         "3": {
@@ -21652,8 +21652,8 @@
           "pars": 12,
           "bogeys_or_worse": 2,
           "par_total": 70,
-          "gir": 13,
-          "fairways_hit_est": 7,
+          "gir": 18,
+          "fairways_hit_est": 12,
           "fairways_estimated": true
         },
         "4": {
@@ -21675,8 +21675,8 @@
           "fairways_hit_est": 7
         },
         "2": {
-          "gir_count": 24,
-          "fairways_hit_est": 22
+          "gir_count": 19,
+          "fairways_hit_est": 17
         },
         "3": {
           "gir_count": 37,
@@ -21692,27 +21692,27 @@
       "player_name": "Jeffrey Kang",
       "rounds": {
         "1": {
-          "strokes": 75.0,
-          "birdies_or_better": 0,
+          "strokes": 70.0,
+          "birdies_or_better": 3,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 13,
-          "bogeys_or_worse": 5,
+          "pars": 12,
+          "bogeys_or_worse": 3,
           "par_total": 70,
           "gir": 14,
           "fairways_hit_est": 10,
           "fairways_estimated": true
         },
         "2": {
-          "strokes": 76.0,
+          "strokes": 73.0,
           "birdies_or_better": 2,
           "fairways_possible": 14,
           "holes_played": 18,
           "pars": 11,
           "bogeys_or_worse": 5,
-          "par_total": 72,
-          "gir": 2,
-          "fairways_hit_est": 11,
+          "par_total": 70,
+          "gir": 9,
+          "fairways_hit_est": 6,
           "fairways_estimated": true
         },
         "3": {
@@ -21723,8 +21723,8 @@
           "pars": 7,
           "bogeys_or_worse": 5,
           "par_total": 72,
-          "gir": 39,
-          "fairways_hit_est": 4,
+          "gir": 32,
+          "fairways_hit_est": 9,
           "fairways_estimated": true
         },
         "4": {
@@ -21746,8 +21746,8 @@
           "fairways_hit_est": 10
         },
         "2": {
-          "gir_count": 16,
-          "fairways_hit_est": 21
+          "gir_count": 23,
+          "fairways_hit_est": 16
         },
         "3": {
           "gir_count": 55,
@@ -21764,26 +21764,26 @@
       "rounds": {
         "1": {
           "strokes": 70.0,
-          "birdies_or_better": 2,
+          "birdies_or_better": 3,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 14,
-          "bogeys_or_worse": 2,
+          "pars": 12,
+          "bogeys_or_worse": 3,
           "par_total": 70,
           "gir": 12,
           "fairways_hit_est": 5,
           "fairways_estimated": true
         },
         "2": {
-          "strokes": 68.0,
+          "strokes": 67.0,
           "birdies_or_better": 6,
           "fairways_possible": 14,
           "holes_played": 18,
           "pars": 10,
           "bogeys_or_worse": 2,
-          "par_total": 72,
-          "gir": 14,
-          "fairways_hit_est": 15,
+          "par_total": 70,
+          "gir": 8,
+          "fairways_hit_est": 12,
           "fairways_estimated": true
         },
         "3": {
@@ -21815,8 +21815,8 @@
           "fairways_hit_est": 5
         },
         "2": {
-          "gir_count": 26,
-          "fairways_hit_est": 20
+          "gir_count": 20,
+          "fairways_hit_est": 17
         },
         "4": {
           "gir_count": 47,
@@ -21867,27 +21867,27 @@
       "player_name": "Takumi Kanaya",
       "rounds": {
         "1": {
-          "strokes": 72.0,
-          "birdies_or_better": 3,
+          "strokes": 70.0,
+          "birdies_or_better": 2,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 11,
-          "bogeys_or_worse": 4,
+          "pars": 14,
+          "bogeys_or_worse": 2,
           "par_total": 70,
           "gir": 16,
           "fairways_hit_est": 10,
           "fairways_estimated": true
         },
         "2": {
-          "strokes": 76.0,
+          "strokes": 70.0,
           "birdies_or_better": 4,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 9,
-          "bogeys_or_worse": 5,
-          "par_total": 72,
-          "gir": 6,
-          "fairways_hit_est": 14,
+          "pars": 10,
+          "bogeys_or_worse": 4,
+          "par_total": 70,
+          "gir": 8,
+          "fairways_hit_est": 9,
           "fairways_estimated": true
         }
       },
@@ -21897,8 +21897,8 @@
           "fairways_hit_est": 10
         },
         "2": {
-          "gir_count": 22,
-          "fairways_hit_est": 24
+          "gir_count": 24,
+          "fairways_hit_est": 19
         }
       }
     },
@@ -21906,27 +21906,27 @@
       "player_name": "Dylan Wu",
       "rounds": {
         "1": {
-          "strokes": 70.0,
-          "birdies_or_better": 3,
+          "strokes": 66.0,
+          "birdies_or_better": 5,
           "fairways_possible": 14,
           "holes_played": 18,
           "pars": 12,
-          "bogeys_or_worse": 3,
+          "bogeys_or_worse": 1,
           "par_total": 70,
           "gir": 18,
           "fairways_hit_est": 9,
           "fairways_estimated": true
         },
         "2": {
-          "strokes": 73.0,
+          "strokes": 70.0,
           "birdies_or_better": 3,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 12,
-          "bogeys_or_worse": 3,
-          "par_total": 72,
-          "gir": 9,
-          "fairways_hit_est": 14,
+          "pars": 13,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
+          "gir": 4,
+          "fairways_hit_est": 7,
           "fairways_estimated": true
         },
         "3": {
@@ -21937,8 +21937,8 @@
           "pars": 14,
           "bogeys_or_worse": 1,
           "par_total": 72,
-          "gir": 21,
-          "fairways_hit_est": 5,
+          "gir": 26,
+          "fairways_hit_est": 12,
           "fairways_estimated": true
         },
         "4": {
@@ -21960,8 +21960,8 @@
           "fairways_hit_est": 9
         },
         "2": {
-          "gir_count": 27,
-          "fairways_hit_est": 23
+          "gir_count": 22,
+          "fairways_hit_est": 16
         },
         "3": {
           "gir_count": 48,
@@ -22119,27 +22119,27 @@
       "player_name": "Will Gordon",
       "rounds": {
         "1": {
-          "strokes": 69.0,
-          "birdies_or_better": 5,
+          "strokes": 68.0,
+          "birdies_or_better": 4,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 11,
+          "pars": 12,
           "bogeys_or_worse": 2,
-          "par_total": 72,
+          "par_total": 70,
           "gir": 16,
           "fairways_hit_est": 9,
           "fairways_estimated": true
         },
         "2": {
-          "strokes": 75.0,
-          "birdies_or_better": 2,
+          "strokes": 70.0,
+          "birdies_or_better": 0,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 11,
-          "bogeys_or_worse": 5,
+          "pars": 18,
+          "bogeys_or_worse": 0,
           "par_total": 70,
           "gir": 9,
-          "fairways_hit_est": 11,
+          "fairways_hit_est": 6,
           "fairways_estimated": true
         },
         "3": {
@@ -22151,7 +22151,7 @@
           "bogeys_or_worse": 1,
           "par_total": 72,
           "gir": 26,
-          "fairways_hit_est": 12,
+          "fairways_hit_est": 17,
           "fairways_estimated": true
         },
         "4": {
@@ -22174,7 +22174,7 @@
         },
         "2": {
           "gir_count": 25,
-          "fairways_hit_est": 20
+          "fairways_hit_est": 15
         },
         "3": {
           "gir_count": 51,
@@ -22545,27 +22545,27 @@
       "player_name": "Chandler Blanchet",
       "rounds": {
         "1": {
-          "strokes": 69.0,
+          "strokes": 71.0,
           "birdies_or_better": 4,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 11,
-          "bogeys_or_worse": 3,
+          "pars": 10,
+          "bogeys_or_worse": 4,
           "par_total": 70,
           "gir": 12,
           "fairways_hit_est": 11,
           "fairways_estimated": true
         },
         "2": {
-          "strokes": 72.0,
+          "strokes": 69.0,
           "birdies_or_better": 3,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 12,
-          "bogeys_or_worse": 3,
-          "par_total": 72,
-          "gir": 16,
-          "fairways_hit_est": 12,
+          "pars": 13,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
+          "gir": 13,
+          "fairways_hit_est": 9,
           "fairways_estimated": true
         },
         "3": {
@@ -22576,8 +22576,8 @@
           "pars": 12,
           "bogeys_or_worse": 3,
           "par_total": 72,
-          "gir": 26,
-          "fairways_hit_est": 8,
+          "gir": 29,
+          "fairways_hit_est": 11,
           "fairways_estimated": true
         },
         "4": {
@@ -22599,8 +22599,8 @@
           "fairways_hit_est": 11
         },
         "2": {
-          "gir_count": 28,
-          "fairways_hit_est": 23
+          "gir_count": 25,
+          "fairways_hit_est": 20
         },
         "3": {
           "gir_count": 54,
@@ -22616,27 +22616,27 @@
       "player_name": "Ben Martin",
       "rounds": {
         "1": {
-          "strokes": 68.0,
-          "birdies_or_better": 3,
+          "strokes": 67.0,
+          "birdies_or_better": 4,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 15,
-          "bogeys_or_worse": 0,
-          "par_total": 72,
+          "pars": 13,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
           "gir": 10,
           "fairways_hit_est": 7,
           "fairways_estimated": true
         },
         "2": {
-          "strokes": 75.0,
-          "birdies_or_better": 0,
+          "strokes": 69.0,
+          "birdies_or_better": 3,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 15,
-          "bogeys_or_worse": 3,
+          "pars": 13,
+          "bogeys_or_worse": 2,
           "par_total": 70,
-          "gir": 17,
-          "fairways_hit_est": 13,
+          "gir": 14,
+          "fairways_hit_est": 11,
           "fairways_estimated": true
         },
         "3": {
@@ -22647,8 +22647,8 @@
           "pars": 13,
           "bogeys_or_worse": 2,
           "par_total": 72,
-          "gir": 26,
-          "fairways_hit_est": 11,
+          "gir": 29,
+          "fairways_hit_est": 13,
           "fairways_estimated": true
         },
         "4": {
@@ -22670,8 +22670,8 @@
           "fairways_hit_est": 7
         },
         "2": {
-          "gir_count": 27,
-          "fairways_hit_est": 20
+          "gir_count": 24,
+          "fairways_hit_est": 18
         },
         "3": {
           "gir_count": 53,
@@ -22758,27 +22758,27 @@
       "player_name": "Jesper Svensson",
       "rounds": {
         "1": {
-          "strokes": 64.0,
-          "birdies_or_better": 10,
+          "strokes": 70.0,
+          "birdies_or_better": 4,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 7,
-          "bogeys_or_worse": 1,
-          "par_total": 72,
+          "pars": 10,
+          "bogeys_or_worse": 4,
+          "par_total": 70,
           "gir": 15,
           "fairways_hit_est": 10,
           "fairways_estimated": true
         },
         "2": {
-          "strokes": 71.0,
-          "birdies_or_better": 1,
+          "strokes": 72.0,
+          "birdies_or_better": 4,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 15,
-          "bogeys_or_worse": 2,
+          "pars": 8,
+          "bogeys_or_worse": 6,
           "par_total": 70,
-          "gir": 9,
-          "fairways_hit_est": 11,
+          "gir": 6,
+          "fairways_hit_est": 7,
           "fairways_estimated": true
         },
         "3": {
@@ -22789,8 +22789,8 @@
           "pars": 14,
           "bogeys_or_worse": 3,
           "par_total": 70,
-          "gir": 18,
-          "fairways_hit_est": 4,
+          "gir": 21,
+          "fairways_hit_est": 8,
           "fairways_estimated": true
         },
         "4": {
@@ -22812,8 +22812,8 @@
           "fairways_hit_est": 10
         },
         "2": {
-          "gir_count": 24,
-          "fairways_hit_est": 21
+          "gir_count": 21,
+          "fairways_hit_est": 17
         },
         "3": {
           "gir_count": 42,
@@ -22971,27 +22971,27 @@
       "player_name": "Cameron Tankersley",
       "rounds": {
         "1": {
-          "strokes": 71.0,
-          "birdies_or_better": 4,
-          "fairways_possible": 13,
+          "strokes": 70.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 10,
-          "bogeys_or_worse": 4,
-          "par_total": 71,
+          "pars": 14,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
           "gir": 14,
           "fairways_hit_est": 9,
           "fairways_estimated": true
         },
         "2": {
-          "strokes": 66.0,
-          "birdies_or_better": 6,
-          "fairways_possible": 13,
+          "strokes": 71.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 11,
-          "bogeys_or_worse": 1,
-          "par_total": 71,
-          "gir": 17,
-          "fairways_hit_est": 9,
+          "pars": 12,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": 6,
+          "fairways_hit_est": 10,
           "fairways_estimated": true
         },
         "3": {
@@ -23002,8 +23002,8 @@
           "pars": 12,
           "bogeys_or_worse": 1,
           "par_total": 71,
-          "gir": 13,
-          "fairways_hit_est": 12,
+          "gir": 24,
+          "fairways_hit_est": 11,
           "fairways_estimated": true
         },
         "4": {
@@ -23025,8 +23025,8 @@
           "fairways_hit_est": 9
         },
         "2": {
-          "gir_count": 31,
-          "fairways_hit_est": 18
+          "gir_count": 20,
+          "fairways_hit_est": 19
         },
         "3": {
           "gir_count": 44,
@@ -23185,26 +23185,26 @@
       "rounds": {
         "1": {
           "strokes": 70.0,
-          "birdies_or_better": 4,
+          "birdies_or_better": 2,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 12,
+          "pars": 14,
           "bogeys_or_worse": 2,
-          "par_total": 72,
+          "par_total": 70,
           "gir": 9,
           "fairways_hit_est": 9,
           "fairways_estimated": true
         },
         "2": {
-          "strokes": 76.0,
-          "birdies_or_better": 1,
+          "strokes": 74.0,
+          "birdies_or_better": 2,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 11,
+          "pars": 10,
           "bogeys_or_worse": 6,
           "par_total": 70,
-          "gir": 14,
-          "fairways_hit_est": 14,
+          "gir": 13,
+          "fairways_hit_est": 7,
           "fairways_estimated": true
         }
       },
@@ -23214,8 +23214,8 @@
           "fairways_hit_est": 9
         },
         "2": {
-          "gir_count": 23,
-          "fairways_hit_est": 23
+          "gir_count": 22,
+          "fairways_hit_est": 16
         }
       }
     },
@@ -23404,27 +23404,27 @@
       "player_name": "Santiago de la Fuente",
       "rounds": {
         "1": {
-          "strokes": 71.0,
-          "birdies_or_better": 5,
-          "fairways_possible": 13,
+          "strokes": 72.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 9,
-          "bogeys_or_worse": 4,
-          "par_total": 71,
+          "pars": 10,
+          "bogeys_or_worse": 5,
+          "par_total": 70,
           "gir": 13,
           "fairways_hit_est": 8,
           "fairways_estimated": true
         },
         "2": {
           "strokes": 70.0,
-          "birdies_or_better": 3,
-          "fairways_possible": 13,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 13,
+          "pars": 14,
           "bogeys_or_worse": 2,
-          "par_total": 71,
-          "gir": 13,
-          "fairways_hit_est": 6,
+          "par_total": 70,
+          "gir": 9,
+          "fairways_hit_est": 12,
           "fairways_estimated": true
         }
       },
@@ -23434,8 +23434,8 @@
           "fairways_hit_est": 8
         },
         "2": {
-          "gir_count": 26,
-          "fairways_hit_est": 14
+          "gir_count": 22,
+          "fairways_hit_est": 20
         }
       }
     },
@@ -23443,27 +23443,27 @@
       "player_name": "Trent Phillips",
       "rounds": {
         "1": {
-          "strokes": 66.0,
-          "birdies_or_better": 6,
-          "fairways_possible": 13,
+          "strokes": 68.0,
+          "birdies_or_better": 4,
+          "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 11,
+          "pars": 13,
           "bogeys_or_worse": 1,
-          "par_total": 71,
+          "par_total": 70,
           "gir": 15,
           "fairways_hit_est": 9,
           "fairways_estimated": true
         },
         "2": {
-          "strokes": 73.0,
-          "birdies_or_better": 4,
-          "fairways_possible": 13,
+          "strokes": 69.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 11,
-          "bogeys_or_worse": 3,
-          "par_total": 71,
-          "gir": 9,
-          "fairways_hit_est": 3,
+          "pars": 15,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
+          "gir": 13,
+          "fairways_hit_est": 13,
           "fairways_estimated": true
         }
       },
@@ -23473,8 +23473,8 @@
           "fairways_hit_est": 9
         },
         "2": {
-          "gir_count": 24,
-          "fairways_hit_est": 12
+          "gir_count": 28,
+          "fairways_hit_est": 22
         }
       }
     },
@@ -23482,26 +23482,26 @@
       "player_name": "Kensei Hirata",
       "rounds": {
         "1": {
-          "strokes": 68.0,
-          "birdies_or_better": 5,
+          "strokes": 66.0,
+          "birdies_or_better": 6,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 12,
-          "bogeys_or_worse": 1,
-          "par_total": 72,
+          "pars": 10,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
           "gir": 18,
           "fairways_hit_est": 13,
           "fairways_estimated": true
         },
         "2": {
-          "strokes": 71.0,
-          "birdies_or_better": 1,
+          "strokes": 73.0,
+          "birdies_or_better": 3,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 15,
-          "bogeys_or_worse": 2,
+          "pars": 10,
+          "bogeys_or_worse": 5,
           "par_total": 70,
-          "gir": 12,
+          "gir": 8,
           "fairways_hit_est": 8,
           "fairways_estimated": true
         },
@@ -23513,7 +23513,7 @@
           "pars": 11,
           "bogeys_or_worse": 5,
           "par_total": 70,
-          "gir": 14,
+          "gir": 18,
           "fairways_hit_est": 19,
           "fairways_estimated": true
         },
@@ -23536,7 +23536,7 @@
           "fairways_hit_est": 13
         },
         "2": {
-          "gir_count": 30,
+          "gir_count": 26,
           "fairways_hit_est": 21
         },
         "3": {
@@ -23553,27 +23553,27 @@
       "player_name": "A.J. Ewart",
       "rounds": {
         "1": {
-          "strokes": 72.0,
-          "birdies_or_better": 1,
+          "strokes": 73.0,
+          "birdies_or_better": 3,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 14,
-          "bogeys_or_worse": 3,
+          "pars": 11,
+          "bogeys_or_worse": 4,
           "par_total": 70,
           "gir": 13,
           "fairways_hit_est": 7,
           "fairways_estimated": true
         },
         "2": {
-          "strokes": 71.0,
+          "strokes": 65.0,
           "birdies_or_better": 5,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 9,
-          "bogeys_or_worse": 4,
-          "par_total": 72,
-          "gir": 10,
-          "fairways_hit_est": 15,
+          "pars": 12,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
+          "gir": 13,
+          "fairways_hit_est": 9,
           "fairways_estimated": true
         },
         "3": {
@@ -23584,8 +23584,8 @@
           "pars": 11,
           "bogeys_or_worse": 3,
           "par_total": 72,
-          "gir": 28,
-          "fairways_hit_est": 3,
+          "gir": 25,
+          "fairways_hit_est": 9,
           "fairways_estimated": true
         },
         "4": {
@@ -23607,8 +23607,8 @@
           "fairways_hit_est": 7
         },
         "2": {
-          "gir_count": 23,
-          "fairways_hit_est": 22
+          "gir_count": 26,
+          "fairways_hit_est": 16
         },
         "3": {
           "gir_count": 51,
@@ -23624,27 +23624,27 @@
       "player_name": "Adrien Dumont de Chassart",
       "rounds": {
         "1": {
-          "strokes": 68.0,
-          "birdies_or_better": 2,
+          "strokes": 64.0,
+          "birdies_or_better": 7,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 16,
-          "bogeys_or_worse": 0,
+          "pars": 10,
+          "bogeys_or_worse": 1,
           "par_total": 70,
           "gir": 14,
           "fairways_hit_est": 6,
           "fairways_estimated": true
         },
         "2": {
-          "strokes": 66.0,
-          "birdies_or_better": 8,
+          "strokes": 70.0,
+          "birdies_or_better": 2,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 8,
+          "pars": 14,
           "bogeys_or_worse": 2,
-          "par_total": 72,
-          "gir": 15,
-          "fairways_hit_est": 9,
+          "par_total": 70,
+          "gir": 13,
+          "fairways_hit_est": 11,
           "fairways_estimated": true
         },
         "3": {
@@ -23655,8 +23655,8 @@
           "pars": 14,
           "bogeys_or_worse": 1,
           "par_total": 70,
-          "gir": 11,
-          "fairways_hit_est": 23,
+          "gir": 13,
+          "fairways_hit_est": 21,
           "fairways_estimated": true
         },
         "4": {
@@ -23678,8 +23678,8 @@
           "fairways_hit_est": 6
         },
         "2": {
-          "gir_count": 29,
-          "fairways_hit_est": 15
+          "gir_count": 27,
+          "fairways_hit_est": 17
         },
         "3": {
           "gir_count": 40,
@@ -23860,27 +23860,27 @@
       "player_name": "Davis Chatfield",
       "rounds": {
         "1": {
-          "strokes": 68.0,
-          "birdies_or_better": 5,
+          "strokes": 73.0,
+          "birdies_or_better": 2,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 12,
-          "bogeys_or_worse": 1,
-          "par_total": 72,
+          "pars": 11,
+          "bogeys_or_worse": 5,
+          "par_total": 70,
           "gir": 9,
           "fairways_hit_est": 11,
           "fairways_estimated": true
         },
         "2": {
-          "strokes": 69.0,
-          "birdies_or_better": 3,
+          "strokes": 73.0,
+          "birdies_or_better": 1,
           "fairways_possible": 14,
           "holes_played": 18,
           "pars": 13,
-          "bogeys_or_worse": 2,
+          "bogeys_or_worse": 4,
           "par_total": 70,
-          "gir": 17,
-          "fairways_hit_est": 13,
+          "gir": 14,
+          "fairways_hit_est": 11,
           "fairways_estimated": true
         },
         "3": {
@@ -23891,8 +23891,8 @@
           "pars": 15,
           "bogeys_or_worse": 3,
           "par_total": 70,
-          "gir": 21,
-          "fairways_hit_est": 6,
+          "gir": 24,
+          "fairways_hit_est": 8,
           "fairways_estimated": true
         },
         "4": {
@@ -23914,8 +23914,8 @@
           "fairways_hit_est": 11
         },
         "2": {
-          "gir_count": 26,
-          "fairways_hit_est": 24
+          "gir_count": 23,
+          "fairways_hit_est": 22
         },
         "3": {
           "gir_count": 47,
@@ -23931,13 +23931,13 @@
       "player_name": "Gordon Sargent",
       "rounds": {
         "1": {
-          "strokes": 72.0,
+          "strokes": 71.0,
           "birdies_or_better": 2,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 14,
-          "bogeys_or_worse": 2,
-          "par_total": 72,
+          "pars": 13,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
           "gir": 14,
           "fairways_hit_est": 10,
           "fairways_estimated": true
@@ -23950,8 +23950,8 @@
           "pars": 12,
           "bogeys_or_worse": 4,
           "par_total": 70,
-          "gir": 10,
-          "fairways_hit_est": 4,
+          "gir": 6,
+          "fairways_hit_est": 5,
           "fairways_estimated": true
         },
         "3": {
@@ -23962,8 +23962,8 @@
           "pars": 10,
           "bogeys_or_worse": 4,
           "par_total": 72,
-          "gir": 18,
-          "fairways_hit_est": 15,
+          "gir": 22,
+          "fairways_hit_est": 14,
           "fairways_estimated": true
         },
         "4": {
@@ -23985,8 +23985,8 @@
           "fairways_hit_est": 10
         },
         "2": {
-          "gir_count": 24,
-          "fairways_hit_est": 14
+          "gir_count": 20,
+          "fairways_hit_est": 15
         },
         "3": {
           "gir_count": 42,
@@ -24254,12 +24254,12 @@
       "player_name": "Neal Shipley",
       "rounds": {
         "1": {
-          "strokes": 66.0,
-          "birdies_or_better": 5,
+          "strokes": 76.0,
+          "birdies_or_better": 2,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 12,
-          "bogeys_or_worse": 1,
+          "pars": 9,
+          "bogeys_or_worse": 7,
           "par_total": 70,
           "gir": 13,
           "fairways_hit_est": 9,
@@ -24270,11 +24270,11 @@
           "birdies_or_better": 5,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 10,
-          "bogeys_or_worse": 3,
-          "par_total": 72,
-          "gir": 20,
-          "fairways_hit_est": 11,
+          "pars": 8,
+          "bogeys_or_worse": 5,
+          "par_total": 70,
+          "gir": 11,
+          "fairways_hit_est": 9,
           "fairways_estimated": true
         },
         "3": {
@@ -24285,8 +24285,8 @@
           "pars": 12,
           "bogeys_or_worse": 3,
           "par_total": 70,
-          "gir": 20,
-          "fairways_hit_est": 8,
+          "gir": 29,
+          "fairways_hit_est": 10,
           "fairways_estimated": true
         },
         "4": {
@@ -24308,8 +24308,8 @@
           "fairways_hit_est": 9
         },
         "2": {
-          "gir_count": 33,
-          "fairways_hit_est": 20
+          "gir_count": 24,
+          "fairways_hit_est": 18
         },
         "3": {
           "gir_count": 53,
@@ -24396,27 +24396,27 @@
       "player_name": "Luke Clanton",
       "rounds": {
         "1": {
-          "strokes": 73.0,
-          "birdies_or_better": 2,
+          "strokes": 70.0,
+          "birdies_or_better": 3,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 11,
-          "bogeys_or_worse": 5,
+          "pars": 13,
+          "bogeys_or_worse": 2,
           "par_total": 70,
           "gir": 16,
           "fairways_hit_est": 11,
           "fairways_estimated": true
         },
         "2": {
-          "strokes": 72.0,
-          "birdies_or_better": 3,
+          "strokes": 71.0,
+          "birdies_or_better": 4,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 12,
-          "bogeys_or_worse": 3,
-          "par_total": 72,
-          "gir": 7,
-          "fairways_hit_est": 9,
+          "pars": 9,
+          "bogeys_or_worse": 5,
+          "par_total": 70,
+          "gir": 3,
+          "fairways_hit_est": 8,
           "fairways_estimated": true
         },
         "3": {
@@ -24427,8 +24427,8 @@
           "pars": 8,
           "bogeys_or_worse": 2,
           "par_total": 72,
-          "gir": 18,
-          "fairways_hit_est": 21,
+          "gir": 22,
+          "fairways_hit_est": 22,
           "fairways_estimated": true
         },
         "4": {
@@ -24450,8 +24450,8 @@
           "fairways_hit_est": 11
         },
         "2": {
-          "gir_count": 23,
-          "fairways_hit_est": 20
+          "gir_count": 19,
+          "fairways_hit_est": 19
         },
         "3": {
           "gir_count": 41,
@@ -25017,27 +25017,27 @@
       "player_name": "Adam Hadwin",
       "rounds": {
         "1": {
-          "strokes": 74.0,
-          "birdies_or_better": 2,
-          "fairways_possible": 14,
-          "holes_played": 18,
-          "pars": 13,
-          "bogeys_or_worse": 3,
-          "par_total": 72,
-          "gir": 18,
-          "fairways_hit_est": 10,
-          "fairways_estimated": true
-        },
-        "2": {
-          "strokes": 73.0,
+          "strokes": 71.0,
           "birdies_or_better": 2,
           "fairways_possible": 14,
           "holes_played": 18,
           "pars": 13,
           "bogeys_or_worse": 3,
           "par_total": 70,
-          "gir": 8,
-          "fairways_hit_est": 8,
+          "gir": 18,
+          "fairways_hit_est": 10,
+          "fairways_estimated": true
+        },
+        "2": {
+          "strokes": 69.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 13,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
+          "gir": 5,
+          "fairways_hit_est": 4,
           "fairways_estimated": true
         },
         "3": {
@@ -25048,8 +25048,8 @@
           "pars": 13,
           "bogeys_or_worse": 2,
           "par_total": 71,
-          "gir": 15,
-          "fairways_hit_est": 11,
+          "gir": 18,
+          "fairways_hit_est": 15,
           "fairways_estimated": true
         },
         "4": {
@@ -25071,8 +25071,8 @@
           "fairways_hit_est": 10
         },
         "2": {
-          "gir_count": 26,
-          "fairways_hit_est": 18
+          "gir_count": 23,
+          "fairways_hit_est": 14
         },
         "3": {
           "gir_count": 41,
@@ -25088,27 +25088,27 @@
       "player_name": "Peter Malnati",
       "rounds": {
         "1": {
-          "strokes": 74.0,
+          "strokes": 66.0,
           "birdies_or_better": 4,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 8,
-          "bogeys_or_worse": 6,
+          "pars": 13,
+          "bogeys_or_worse": 1,
           "par_total": 70,
           "gir": 11,
           "fairways_hit_est": 7,
           "fairways_estimated": true
         },
         "2": {
-          "strokes": 76.0,
-          "birdies_or_better": 4,
+          "strokes": 70.0,
+          "birdies_or_better": 3,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 8,
-          "bogeys_or_worse": 6,
-          "par_total": 72,
-          "gir": 5,
-          "fairways_hit_est": 13,
+          "pars": 12,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": 12,
+          "fairways_hit_est": 7,
           "fairways_estimated": true
         },
         "3": {
@@ -25119,8 +25119,8 @@
           "pars": 13,
           "bogeys_or_worse": 2,
           "par_total": 72,
-          "gir": 31,
-          "fairways_hit_est": 20,
+          "gir": 24,
+          "fairways_hit_est": 26,
           "fairways_estimated": true
         },
         "4": {
@@ -25142,8 +25142,8 @@
           "fairways_hit_est": 7
         },
         "2": {
-          "gir_count": 16,
-          "fairways_hit_est": 20
+          "gir_count": 23,
+          "fairways_hit_est": 14
         },
         "3": {
           "gir_count": 47,
@@ -25159,27 +25159,27 @@
       "player_name": "Chan Kim",
       "rounds": {
         "1": {
-          "strokes": 72.0,
-          "birdies_or_better": 2,
-          "fairways_possible": 13,
+          "strokes": 66.0,
+          "birdies_or_better": 5,
+          "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 13,
-          "bogeys_or_worse": 3,
-          "par_total": 71,
+          "pars": 12,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
           "gir": 18,
           "fairways_hit_est": 10,
           "fairways_estimated": true
         },
         "2": {
-          "strokes": 68.0,
-          "birdies_or_better": 5,
-          "fairways_possible": 13,
+          "strokes": 70.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 10,
-          "bogeys_or_worse": 3,
-          "par_total": 71,
-          "gir": 8,
-          "fairways_hit_est": 10,
+          "pars": 14,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
+          "gir": 6,
+          "fairways_hit_est": 13,
           "fairways_estimated": true
         }
       },
@@ -25189,8 +25189,8 @@
           "fairways_hit_est": 10
         },
         "2": {
-          "gir_count": 26,
-          "fairways_hit_est": 20
+          "gir_count": 24,
+          "fairways_hit_est": 23
         }
       }
     },
@@ -26050,27 +26050,27 @@
       "player_name": "Adam Svensson",
       "rounds": {
         "1": {
-          "strokes": 71.0,
-          "birdies_or_better": 3,
+          "strokes": 67.0,
+          "birdies_or_better": 4,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 11,
-          "bogeys_or_worse": 4,
+          "pars": 13,
+          "bogeys_or_worse": 1,
           "par_total": 70,
           "gir": 20,
           "fairways_hit_est": 9,
           "fairways_estimated": true
         },
         "2": {
-          "strokes": 71.0,
-          "birdies_or_better": 4,
+          "strokes": 69.0,
+          "birdies_or_better": 3,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 11,
-          "bogeys_or_worse": 3,
-          "par_total": 72,
-          "gir": -2,
-          "fairways_hit_est": 10,
+          "pars": 13,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
+          "gir": 8,
+          "fairways_hit_est": 15,
           "fairways_estimated": true
         },
         "3": {
@@ -26081,8 +26081,8 @@
           "pars": 10,
           "bogeys_or_worse": 3,
           "par_total": 72,
-          "gir": 21,
-          "fairways_hit_est": 20,
+          "gir": 11,
+          "fairways_hit_est": 15,
           "fairways_estimated": true
         },
         "4": {
@@ -26104,8 +26104,8 @@
           "fairways_hit_est": 9
         },
         "2": {
-          "gir_count": 18,
-          "fairways_hit_est": 19
+          "gir_count": 28,
+          "fairways_hit_est": 24
         },
         "3": {
           "gir_count": 39,
@@ -26192,27 +26192,27 @@
       "player_name": "Justin Lower",
       "rounds": {
         "1": {
-          "strokes": 69.0,
-          "birdies_or_better": 3,
+          "strokes": 67.0,
+          "birdies_or_better": 6,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 15,
-          "bogeys_or_worse": 0,
-          "par_total": 72,
+          "pars": 10,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
           "gir": 14,
           "fairways_hit_est": 9,
           "fairways_estimated": true
         },
         "2": {
-          "strokes": 73.0,
-          "birdies_or_better": 1,
+          "strokes": 70.0,
+          "birdies_or_better": 3,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 14,
+          "pars": 12,
           "bogeys_or_worse": 3,
           "par_total": 70,
-          "gir": 8,
-          "fairways_hit_est": 14,
+          "gir": 9,
+          "fairways_hit_est": 9,
           "fairways_estimated": true
         },
         "3": {
@@ -26223,8 +26223,8 @@
           "pars": 7,
           "bogeys_or_worse": 6,
           "par_total": 72,
-          "gir": 25,
-          "fairways_hit_est": 7,
+          "gir": 24,
+          "fairways_hit_est": 12,
           "fairways_estimated": true
         },
         "4": {
@@ -26246,8 +26246,8 @@
           "fairways_hit_est": 9
         },
         "2": {
-          "gir_count": 22,
-          "fairways_hit_est": 23
+          "gir_count": 23,
+          "fairways_hit_est": 18
         },
         "3": {
           "gir_count": 47,
@@ -26619,26 +26619,26 @@
       "rounds": {
         "1": {
           "strokes": 71.0,
-          "birdies_or_better": 1,
+          "birdies_or_better": 2,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 15,
-          "bogeys_or_worse": 2,
+          "pars": 13,
+          "bogeys_or_worse": 3,
           "par_total": 70,
           "gir": 10,
           "fairways_hit_est": 12,
           "fairways_estimated": true
         },
         "2": {
-          "strokes": 70.0,
-          "birdies_or_better": 4,
+          "strokes": 71.0,
+          "birdies_or_better": 2,
           "fairways_possible": 14,
           "holes_played": 18,
           "pars": 13,
-          "bogeys_or_worse": 1,
-          "par_total": 72,
-          "gir": 14,
-          "fairways_hit_est": 10,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": 13,
+          "fairways_hit_est": 12,
           "fairways_estimated": true
         },
         "3": {
@@ -26649,8 +26649,8 @@
           "pars": 11,
           "bogeys_or_worse": 3,
           "par_total": 72,
-          "gir": 30,
-          "fairways_hit_est": 4,
+          "gir": 31,
+          "fairways_hit_est": 2,
           "fairways_estimated": true
         },
         "4": {
@@ -26672,8 +26672,8 @@
           "fairways_hit_est": 12
         },
         "2": {
-          "gir_count": 24,
-          "fairways_hit_est": 22
+          "gir_count": 23,
+          "fairways_hit_est": 24
         },
         "3": {
           "gir_count": 54,
@@ -26690,26 +26690,26 @@
       "rounds": {
         "1": {
           "strokes": 71.0,
-          "birdies_or_better": 3,
+          "birdies_or_better": 2,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 12,
-          "bogeys_or_worse": 3,
+          "pars": 14,
+          "bogeys_or_worse": 2,
           "par_total": 70,
           "gir": 10,
           "fairways_hit_est": 9,
           "fairways_estimated": true
         },
         "2": {
-          "strokes": 70.0,
-          "birdies_or_better": 3,
+          "strokes": 69.0,
+          "birdies_or_better": 4,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 14,
-          "bogeys_or_worse": 1,
-          "par_total": 72,
-          "gir": 12,
-          "fairways_hit_est": 16,
+          "pars": 11,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": 13,
+          "fairways_hit_est": 13,
           "fairways_estimated": true
         },
         "3": {
@@ -26720,8 +26720,8 @@
           "pars": 10,
           "bogeys_or_worse": 1,
           "par_total": 72,
-          "gir": 22,
-          "fairways_hit_est": 15,
+          "gir": 21,
+          "fairways_hit_est": 18,
           "fairways_estimated": true
         },
         "4": {
@@ -26743,8 +26743,8 @@
           "fairways_hit_est": 9
         },
         "2": {
-          "gir_count": 22,
-          "fairways_hit_est": 25
+          "gir_count": 23,
+          "fairways_hit_est": 22
         },
         "3": {
           "gir_count": 44,
@@ -26917,13 +26917,13 @@
       "player_name": "Chris Kirk",
       "rounds": {
         "1": {
-          "strokes": 67.0,
-          "birdies_or_better": 5,
+          "strokes": 74.0,
+          "birdies_or_better": 2,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 13,
-          "bogeys_or_worse": 0,
-          "par_total": 72,
+          "pars": 10,
+          "bogeys_or_worse": 6,
+          "par_total": 70,
           "gir": null,
           "fairways_hit_est": null
         },
@@ -26946,8 +26946,8 @@
           "pars": 12,
           "bogeys_or_worse": 3,
           "par_total": 70,
-          "gir": 16,
-          "fairways_hit_est": 19,
+          "gir": 23,
+          "fairways_hit_est": 20,
           "fairways_estimated": true
         },
         "4": {
@@ -26965,8 +26965,8 @@
       },
       "cumulative_checkpoints": {
         "2": {
-          "gir_count": 30,
-          "fairways_hit_est": 19
+          "gir_count": 23,
+          "fairways_hit_est": 18
         },
         "3": {
           "gir_count": 46,
@@ -27112,24 +27112,24 @@
       "player_name": "Taylor Montgomery",
       "rounds": {
         "1": {
-          "strokes": 65.0,
-          "birdies_or_better": 8,
+          "strokes": 67.0,
+          "birdies_or_better": 4,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 9,
+          "pars": 13,
           "bogeys_or_worse": 1,
-          "par_total": 72,
+          "par_total": 70,
           "gir": null,
           "fairways_hit_est": null
         },
         "2": {
-          "strokes": 71.0,
-          "birdies_or_better": 3,
+          "strokes": 68.0,
+          "birdies_or_better": 4,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 14,
+          "pars": 13,
           "bogeys_or_worse": 1,
-          "par_total": 72,
+          "par_total": 70,
           "gir": null,
           "fairways_hit_est": null
         },
@@ -27141,8 +27141,8 @@
           "pars": 10,
           "bogeys_or_worse": 4,
           "par_total": 72,
-          "gir": 14,
-          "fairways_hit_est": 11,
+          "gir": 20,
+          "fairways_hit_est": 17,
           "fairways_estimated": true
         },
         "4": {
@@ -27160,8 +27160,8 @@
       },
       "cumulative_checkpoints": {
         "2": {
-          "gir_count": 27,
-          "fairways_hit_est": 26
+          "gir_count": 21,
+          "fairways_hit_est": 20
         },
         "3": {
           "gir_count": 41,
@@ -28374,24 +28374,24 @@
       "player_name": "Thomas Rosenmueller",
       "rounds": {
         "1": {
-          "strokes": 74.0,
-          "birdies_or_better": 4,
+          "strokes": 67.0,
+          "birdies_or_better": 5,
           "fairways_possible": 14,
           "holes_played": 18,
           "pars": 10,
-          "bogeys_or_worse": 4,
-          "par_total": 72,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
           "gir": null,
           "fairways_hit_est": null
         },
         "2": {
-          "strokes": 70.0,
-          "birdies_or_better": 5,
+          "strokes": 71.0,
+          "birdies_or_better": 4,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 11,
-          "bogeys_or_worse": 2,
-          "par_total": 72,
+          "pars": 9,
+          "bogeys_or_worse": 5,
+          "par_total": 70,
           "gir": null,
           "fairways_hit_est": null
         }
@@ -28399,7 +28399,7 @@
       "cumulative_checkpoints": {
         "2": {
           "gir_count": 25,
-          "fairways_hit_est": 19
+          "fairways_hit_est": 14
         }
       }
     },
@@ -28950,23 +28950,23 @@
       "rounds": {
         "1": {
           "strokes": 69.0,
-          "birdies_or_better": 7,
+          "birdies_or_better": 1,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 7,
-          "bogeys_or_worse": 4,
-          "par_total": 72,
+          "pars": 17,
+          "bogeys_or_worse": 0,
+          "par_total": 70,
           "gir": null,
           "fairways_hit_est": null
         },
         "2": {
-          "strokes": 69.0,
-          "birdies_or_better": 5,
+          "strokes": 76.0,
+          "birdies_or_better": 2,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 11,
-          "bogeys_or_worse": 2,
-          "par_total": 72,
+          "pars": 10,
+          "bogeys_or_worse": 6,
+          "par_total": 70,
           "gir": null,
           "fairways_hit_est": null
         },
@@ -28978,8 +28978,8 @@
           "pars": 13,
           "bogeys_or_worse": 2,
           "par_total": 72,
-          "gir": 20,
-          "fairways_hit_est": 8,
+          "gir": 21,
+          "fairways_hit_est": 12,
           "fairways_estimated": true
         },
         "4": {
@@ -28997,8 +28997,8 @@
       },
       "cumulative_checkpoints": {
         "2": {
-          "gir_count": 23,
-          "fairways_hit_est": 20
+          "gir_count": 22,
+          "fairways_hit_est": 16
         },
         "3": {
           "gir_count": 43,
@@ -29246,28 +29246,28 @@
           "birdies_or_better": 3,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 10,
-          "bogeys_or_worse": 5,
-          "par_total": 72,
+          "pars": 7,
+          "bogeys_or_worse": 8,
+          "par_total": 70,
           "gir": null,
           "fairways_hit_est": null
         },
         "2": {
-          "strokes": 72.0,
-          "birdies_or_better": 3,
+          "strokes": 67.0,
+          "birdies_or_better": 4,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 12,
-          "bogeys_or_worse": 3,
-          "par_total": 72,
+          "pars": 13,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
           "gir": null,
           "fairways_hit_est": null
         }
       },
       "cumulative_checkpoints": {
         "2": {
-          "gir_count": 25,
-          "fairways_hit_est": 22
+          "gir_count": 21,
+          "fairways_hit_est": 23
         }
       }
     },
@@ -29275,32 +29275,32 @@
       "player_name": "William Sides",
       "rounds": {
         "1": {
-          "strokes": 76.0,
-          "birdies_or_better": 1,
+          "strokes": 67.0,
+          "birdies_or_better": 4,
           "fairways_possible": 14,
           "holes_played": 18,
           "pars": 13,
-          "bogeys_or_worse": 4,
-          "par_total": 72,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
           "gir": null,
           "fairways_hit_est": null
         },
         "2": {
-          "strokes": 69.0,
-          "birdies_or_better": 5,
+          "strokes": 71.0,
+          "birdies_or_better": 2,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 11,
-          "bogeys_or_worse": 2,
-          "par_total": 72,
+          "pars": 13,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
           "gir": null,
           "fairways_hit_est": null
         }
       },
       "cumulative_checkpoints": {
         "2": {
-          "gir_count": 27,
-          "fairways_hit_est": 19
+          "gir_count": 29,
+          "fairways_hit_est": 17
         }
       }
     },
@@ -29619,23 +29619,23 @@
       "player_name": "Greyson Sigg",
       "rounds": {
         "1": {
-          "strokes": 72.0,
-          "birdies_or_better": 5,
+          "strokes": 71.0,
+          "birdies_or_better": 2,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 8,
-          "bogeys_or_worse": 5,
-          "par_total": 72,
+          "pars": 13,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
           "gir": null,
           "fairways_hit_est": null
         },
         "2": {
-          "strokes": 70.0,
-          "birdies_or_better": 4,
+          "strokes": 66.0,
+          "birdies_or_better": 6,
           "fairways_possible": 14,
           "holes_played": 18,
           "pars": 10,
-          "bogeys_or_worse": 4,
+          "bogeys_or_worse": 2,
           "par_total": 70,
           "gir": null,
           "fairways_hit_est": null
@@ -29643,8 +29643,8 @@
       },
       "cumulative_checkpoints": {
         "2": {
-          "gir_count": 24,
-          "fairways_hit_est": 21
+          "gir_count": 25,
+          "fairways_hit_est": 20
         }
       }
     },
@@ -29883,24 +29883,24 @@
       "player_name": "S.Y. Noh",
       "rounds": {
         "1": {
-          "strokes": 67.0,
-          "birdies_or_better": 4,
+          "strokes": 70.0,
+          "birdies_or_better": 1,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 13,
+          "pars": 16,
           "bogeys_or_worse": 1,
           "par_total": 70,
           "gir": null,
           "fairways_hit_est": null
         },
         "2": {
-          "strokes": 70.0,
-          "birdies_or_better": 3,
+          "strokes": 77.0,
+          "birdies_or_better": 1,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 14,
-          "bogeys_or_worse": 1,
-          "par_total": 72,
+          "pars": 12,
+          "bogeys_or_worse": 5,
+          "par_total": 70,
           "gir": null,
           "fairways_hit_est": null
         },
@@ -29929,8 +29929,8 @@
       },
       "cumulative_checkpoints": {
         "2": {
-          "gir_count": 33,
-          "fairways_hit_est": 20
+          "gir_count": 22,
+          "fairways_hit_est": 15
         },
         "4": {
           "gir_count": 52,
@@ -30393,32 +30393,32 @@
       "player_name": "Henrik Norlander",
       "rounds": {
         "1": {
-          "strokes": 71.0,
-          "birdies_or_better": 2,
+          "strokes": 74.0,
+          "birdies_or_better": 0,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 13,
+          "pars": 15,
           "bogeys_or_worse": 3,
           "par_total": 70,
           "gir": null,
           "fairways_hit_est": null
         },
         "2": {
-          "strokes": 72.0,
+          "strokes": 73.0,
           "birdies_or_better": 2,
           "fairways_possible": 14,
           "holes_played": 18,
-          "pars": 13,
-          "bogeys_or_worse": 3,
-          "par_total": 72,
+          "pars": 12,
+          "bogeys_or_worse": 4,
+          "par_total": 70,
           "gir": null,
           "fairways_hit_est": null
         }
       },
       "cumulative_checkpoints": {
         "2": {
-          "gir_count": 24,
-          "fairways_hit_est": 24
+          "gir_count": 23,
+          "fairways_hit_est": 17
         }
       }
     },
@@ -31872,6 +31872,3542 @@
         "4": {
           "gir_count": 47,
           "fairways_hit_est": 38
+        }
+      }
+    },
+    "cole hammer": {
+      "player_name": "Cole Hammer",
+      "rounds": {
+        "1": {
+          "strokes": 67.0,
+          "birdies_or_better": 4,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 13,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 71.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 12,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 21,
+          "fairways_hit_est": 16
+        }
+      }
+    },
+    "corey pereira": {
+      "player_name": "Corey Pereira",
+      "rounds": {
+        "1": {
+          "strokes": 73.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 13,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 69.0,
+          "birdies_or_better": 4,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 11,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 23,
+          "fairways_hit_est": 17
+        }
+      }
+    },
+    "julian suri": {
+      "player_name": "Julian Suri",
+      "rounds": {
+        "1": {
+          "strokes": 68.0,
+          "birdies_or_better": 4,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 12,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 74.0,
+          "birdies_or_better": 0,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 15,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 20,
+          "fairways_hit_est": 18
+        }
+      }
+    },
+    "esteban jaramillo": {
+      "player_name": "Esteban Jaramillo",
+      "rounds": {
+        "1": {
+          "strokes": 74.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 12,
+          "bogeys_or_worse": 4,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 74.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 10,
+          "bogeys_or_worse": 6,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 23,
+          "fairways_hit_est": 15
+        }
+      }
+    },
+    "frankie capan iii": {
+      "player_name": "Frankie Capan III",
+      "rounds": {},
+      "cumulative_checkpoints": {}
+    },
+    "trevor cone": {
+      "player_name": "Trevor Cone",
+      "rounds": {
+        "1": {
+          "strokes": 71.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 11,
+          "bogeys_or_worse": 4,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 68.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 14,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 21,
+          "fairways_hit_est": 18
+        }
+      }
+    },
+    "will cannon": {
+      "player_name": "Will Cannon",
+      "rounds": {
+        "1": {
+          "strokes": 69.0,
+          "birdies_or_better": 4,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 11,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 72.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 13,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 25,
+          "fairways_hit_est": 21
+        }
+      }
+    },
+    "mason andersen": {
+      "player_name": "Mason Andersen",
+      "rounds": {
+        "1": {
+          "strokes": 72.0,
+          "birdies_or_better": 1,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 15,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 72.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 11,
+          "bogeys_or_worse": 4,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 16,
+          "fairways_hit_est": 18
+        }
+      }
+    },
+    "kyle westmoreland": {
+      "player_name": "Kyle Westmoreland",
+      "rounds": {
+        "1": {
+          "strokes": 71.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 12,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 68.0,
+          "birdies_or_better": 6,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 9,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 25,
+          "fairways_hit_est": 13
+        }
+      }
+    },
+    "drew nesbitt": {
+      "player_name": "Drew Nesbitt",
+      "rounds": {
+        "1": {
+          "strokes": 72.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 12,
+          "bogeys_or_worse": 4,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 68.0,
+          "birdies_or_better": 7,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 6,
+          "bogeys_or_worse": 5,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 21,
+          "fairways_hit_est": 14
+        }
+      }
+    },
+    "harrison endycott": {
+      "player_name": "Harrison Endycott",
+      "rounds": {
+        "1": {
+          "strokes": 70.0,
+          "birdies_or_better": 4,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 10,
+          "bogeys_or_worse": 4,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 70.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 12,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 21,
+          "fairways_hit_est": 19
+        }
+      }
+    },
+    "aaron baddeley": {
+      "player_name": "Aaron Baddeley",
+      "rounds": {
+        "1": {
+          "strokes": 72.0,
+          "birdies_or_better": 1,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 14,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 73.0,
+          "birdies_or_better": 1,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 13,
+          "bogeys_or_worse": 4,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 18,
+          "fairways_hit_est": 15
+        }
+      }
+    },
+    "bronson burgoon": {
+      "player_name": "Bronson Burgoon",
+      "rounds": {
+        "1": {
+          "strokes": 69.0,
+          "birdies_or_better": 4,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 12,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 66.0,
+          "birdies_or_better": 6,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 9,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 23,
+          "fairways_hit_est": 14
+        }
+      }
+    },
+    "kevin tway": {
+      "player_name": "Kevin Tway",
+      "rounds": {
+        "1": {
+          "strokes": 71.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 11,
+          "bogeys_or_worse": 4,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 69.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 12,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 19,
+          "fairways_hit_est": 14
+        }
+      }
+    },
+    "ryo ishikawa": {
+      "player_name": "Ryo Ishikawa",
+      "rounds": {
+        "1": {
+          "strokes": 71.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 11,
+          "bogeys_or_worse": 4,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 69.0,
+          "birdies_or_better": 4,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 11,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 24,
+          "fairways_hit_est": 18
+        }
+      }
+    },
+    "noah goodwin": {
+      "player_name": "Noah Goodwin",
+      "rounds": {
+        "1": {
+          "strokes": 65.0,
+          "birdies_or_better": 8,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 8,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 70.0,
+          "birdies_or_better": 5,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 9,
+          "bogeys_or_worse": 4,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 26,
+          "fairways_hit_est": 18
+        }
+      }
+    },
+    "joey savoie": {
+      "player_name": "Joey Savoie",
+      "rounds": {
+        "1": {
+          "strokes": 68.0,
+          "birdies_or_better": 4,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 13,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 73.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 11,
+          "bogeys_or_worse": 5,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 22,
+          "fairways_hit_est": 18
+        }
+      }
+    },
+    "tim widing": {
+      "player_name": "Tim Widing",
+      "rounds": {
+        "1": {
+          "strokes": 68.0,
+          "birdies_or_better": 5,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 12,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 69.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 14,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 25,
+          "fairways_hit_est": 20
+        }
+      }
+    },
+    "michael feagles": {
+      "player_name": "Michael Feagles",
+      "rounds": {
+        "1": {
+          "strokes": 73.0,
+          "birdies_or_better": 0,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 15,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 72.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 11,
+          "bogeys_or_worse": 4,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 20,
+          "fairways_hit_est": 22
+        }
+      }
+    },
+    "patrick flavin": {
+      "player_name": "Patrick Flavin",
+      "rounds": {
+        "1": {
+          "strokes": 71.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 11,
+          "bogeys_or_worse": 4,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 73.0,
+          "birdies_or_better": 1,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 14,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 24,
+          "fairways_hit_est": 17
+        }
+      }
+    },
+    "nicolo galletti": {
+      "player_name": "Nicolo Galletti",
+      "rounds": {
+        "1": {
+          "strokes": 72.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 11,
+          "bogeys_or_worse": 4,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 66.0,
+          "birdies_or_better": 5,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 12,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 28,
+          "fairways_hit_est": 24
+        }
+      }
+    },
+    "jinichiro kozuma": {
+      "player_name": "Jinichiro Kozuma",
+      "rounds": {
+        "1": {
+          "strokes": 71.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 13,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 69.0,
+          "birdies_or_better": 6,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 8,
+          "bogeys_or_worse": 4,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 23,
+          "fairways_hit_est": 14
+        }
+      }
+    },
+    "tyson alexander": {
+      "player_name": "Tyson Alexander",
+      "rounds": {
+        "1": {
+          "strokes": 71.0,
+          "birdies_or_better": 1,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 15,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 70.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 14,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 23,
+          "fairways_hit_est": 16
+        }
+      }
+    },
+    "daniel wetterich": {
+      "player_name": "Daniel Wetterich",
+      "rounds": {
+        "1": {
+          "strokes": 73.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 11,
+          "bogeys_or_worse": 5,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 72.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 10,
+          "bogeys_or_worse": 5,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 21,
+          "fairways_hit_est": 16
+        }
+      }
+    },
+    "james nicholas": {
+      "player_name": "James Nicholas",
+      "rounds": {
+        "1": {
+          "strokes": 76.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 9,
+          "bogeys_or_worse": 7,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 71.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 14,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 18,
+          "fairways_hit_est": 12
+        }
+      }
+    },
+    "travis trace": {
+      "player_name": "Travis Trace",
+      "rounds": {
+        "1": {
+          "strokes": 64.0,
+          "birdies_or_better": 7,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 10,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 68.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 14,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 28,
+          "fairways_hit_est": 18
+        }
+      }
+    },
+    "john pak": {
+      "player_name": "John Pak",
+      "rounds": {
+        "1": {
+          "strokes": 64.0,
+          "birdies_or_better": 6,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 12,
+          "bogeys_or_worse": 0,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 70.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 12,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 29,
+          "fairways_hit_est": 21
+        }
+      }
+    },
+    "parker coody": {
+      "player_name": "Parker Coody",
+      "rounds": {
+        "1": {
+          "strokes": 72.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 12,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 74.0,
+          "birdies_or_better": 1,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 12,
+          "bogeys_or_worse": 5,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 19,
+          "fairways_hit_est": 15
+        }
+      }
+    },
+    "sanghun shin": {
+      "player_name": "Sanghun Shin",
+      "rounds": {
+        "1": {
+          "strokes": 67.0,
+          "birdies_or_better": 5,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 11,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 74.0,
+          "birdies_or_better": 1,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 12,
+          "bogeys_or_worse": 5,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 22,
+          "fairways_hit_est": 16
+        }
+      }
+    },
+    "abel gallegos": {
+      "player_name": "Abel Gallegos",
+      "rounds": {
+        "1": {
+          "strokes": 71.0,
+          "birdies_or_better": 4,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 11,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 70.0,
+          "birdies_or_better": 4,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 10,
+          "bogeys_or_worse": 4,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 20,
+          "fairways_hit_est": 18
+        }
+      }
+    },
+    "quade cummins": {
+      "player_name": "Quade Cummins",
+      "rounds": {
+        "1": {
+          "strokes": 69.0,
+          "birdies_or_better": 4,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 11,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 73.0,
+          "birdies_or_better": 4,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 9,
+          "bogeys_or_worse": 5,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 22,
+          "fairways_hit_est": 15
+        }
+      }
+    },
+    "chris korte": {
+      "player_name": "Chris Korte",
+      "rounds": {
+        "1": {
+          "strokes": 66.0,
+          "birdies_or_better": 7,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 8,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 80.0,
+          "birdies_or_better": 1,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 10,
+          "bogeys_or_worse": 7,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 22,
+          "fairways_hit_est": 12
+        }
+      }
+    },
+    "brandon hoelzer": {
+      "player_name": "Brandon Hoelzer",
+      "rounds": {
+        "1": {
+          "strokes": 69.0,
+          "birdies_or_better": 1,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 17,
+          "bogeys_or_worse": 0,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 68.0,
+          "birdies_or_better": 4,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 12,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 28,
+          "fairways_hit_est": 19
+        }
+      }
+    },
+    "jay card iii": {
+      "player_name": "Jay Card III",
+      "rounds": {
+        "1": {
+          "strokes": 71.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 11,
+          "bogeys_or_worse": 4,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 74.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 9,
+          "bogeys_or_worse": 6,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 21,
+          "fairways_hit_est": 12
+        }
+      }
+    },
+    "tienne papineau": {
+      "player_name": "\u00c9tienne Papineau",
+      "rounds": {
+        "1": {
+          "strokes": 71.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 13,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 69.0,
+          "birdies_or_better": 4,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 11,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 19,
+          "fairways_hit_est": 18
+        }
+      }
+    },
+    "mitchell meissner": {
+      "player_name": "Mitchell Meissner",
+      "rounds": {
+        "1": {
+          "strokes": 70.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 14,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 71.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 11,
+          "bogeys_or_worse": 4,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 18,
+          "fairways_hit_est": 18
+        }
+      }
+    },
+    "kevin velo": {
+      "player_name": "Kevin Velo",
+      "rounds": {
+        "1": {
+          "strokes": 69.0,
+          "birdies_or_better": 5,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 9,
+          "bogeys_or_worse": 4,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 70.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 12,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 27,
+          "fairways_hit_est": 20
+        }
+      }
+    },
+    "logan mcallister": {
+      "player_name": "Logan McAllister",
+      "rounds": {
+        "1": {
+          "strokes": 66.0,
+          "birdies_or_better": 5,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 12,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 72.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 10,
+          "bogeys_or_worse": 5,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 28,
+          "fairways_hit_est": 23
+        }
+      }
+    },
+    "blaine hale jr": {
+      "player_name": "Blaine Hale Jr.",
+      "rounds": {
+        "1": {
+          "strokes": 76.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 10,
+          "bogeys_or_worse": 6,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 75.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 11,
+          "bogeys_or_worse": 5,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 17,
+          "fairways_hit_est": 11
+        }
+      }
+    },
+    "andrew beckler": {
+      "player_name": "Andrew Beckler",
+      "rounds": {
+        "1": {
+          "strokes": 72.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 12,
+          "bogeys_or_worse": 4,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 72.0,
+          "birdies_or_better": 1,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 14,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 23,
+          "fairways_hit_est": 20
+        }
+      }
+    },
+    "nathan petronzio": {
+      "player_name": "Nathan Petronzio",
+      "rounds": {
+        "1": {
+          "strokes": 77.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 9,
+          "bogeys_or_worse": 7,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 69.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 15,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 21,
+          "fairways_hit_est": 14
+        }
+      }
+    },
+    "yuta sugiura": {
+      "player_name": "Yuta Sugiura",
+      "rounds": {
+        "1": {
+          "strokes": 73.0,
+          "birdies_or_better": 4,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 8,
+          "bogeys_or_worse": 6,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 78.0,
+          "birdies_or_better": 1,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 10,
+          "bogeys_or_worse": 7,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 19,
+          "fairways_hit_est": 14
+        }
+      }
+    },
+    "brendon jelley": {
+      "player_name": "Brendon Jelley",
+      "rounds": {
+        "1": {
+          "strokes": 67.0,
+          "birdies_or_better": 4,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 13,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 70.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 12,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 28,
+          "fairways_hit_est": 19
+        }
+      }
+    },
+    "joey vrzich": {
+      "player_name": "Joey Vrzich",
+      "rounds": {
+        "1": {
+          "strokes": 68.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 14,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 76.0,
+          "birdies_or_better": 0,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 13,
+          "bogeys_or_worse": 5,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 24,
+          "fairways_hit_est": 16
+        }
+      }
+    },
+    "ben carr": {
+      "player_name": "Ben Carr",
+      "rounds": {
+        "1": {
+          "strokes": 70.0,
+          "birdies_or_better": 1,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 16,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 69.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 14,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 23,
+          "fairways_hit_est": 19
+        }
+      }
+    },
+    "nick gabrelcik": {
+      "player_name": "Nick Gabrelcik",
+      "rounds": {
+        "1": {
+          "strokes": 68.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 16,
+          "bogeys_or_worse": 0,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 73.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 11,
+          "bogeys_or_worse": 5,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 23,
+          "fairways_hit_est": 19
+        }
+      }
+    },
+    "ryan cole": {
+      "player_name": "Ryan Cole",
+      "rounds": {
+        "1": {
+          "strokes": 69.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 13,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 72.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 13,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 27,
+          "fairways_hit_est": 20
+        }
+      }
+    },
+    "yusaku hosono": {
+      "player_name": "Yusaku Hosono",
+      "rounds": {
+        "1": {
+          "strokes": 72.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 13,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 71.0,
+          "birdies_or_better": 5,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 8,
+          "bogeys_or_worse": 5,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 24,
+          "fairways_hit_est": 20
+        }
+      }
+    },
+    "chad sewell": {
+      "player_name": "Chad Sewell",
+      "rounds": {
+        "1": {
+          "strokes": 72.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 12,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 69.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 15,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 21,
+          "fairways_hit_est": 23
+        }
+      }
+    },
+    "caleb vanarragon": {
+      "player_name": "Caleb VanArragon",
+      "rounds": {
+        "1": {
+          "strokes": 68.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 14,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 71.0,
+          "birdies_or_better": 1,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 15,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 26,
+          "fairways_hit_est": 17
+        }
+      }
+    },
+    "derek hitchner": {
+      "player_name": "Derek Hitchner",
+      "rounds": {
+        "1": {
+          "strokes": 73.0,
+          "birdies_or_better": 4,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 8,
+          "bogeys_or_worse": 6,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 71.0,
+          "birdies_or_better": 1,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 15,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 20,
+          "fairways_hit_est": 20
+        }
+      }
+    },
+    "ford clegg": {
+      "player_name": "Ford Clegg",
+      "rounds": {
+        "1": {
+          "strokes": 69.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 15,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 79.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 8,
+          "bogeys_or_worse": 8,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 17,
+          "fairways_hit_est": 17
+        }
+      }
+    },
+    "mark goetz": {
+      "player_name": "Mark Goetz",
+      "rounds": {
+        "1": {
+          "strokes": 78.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 8,
+          "bogeys_or_worse": 8,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 76.0,
+          "birdies_or_better": 1,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 12,
+          "bogeys_or_worse": 5,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 18,
+          "fairways_hit_est": 12
+        }
+      }
+    },
+    "brandon berry": {
+      "player_name": "Brandon Berry",
+      "rounds": {
+        "1": {
+          "strokes": 72.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 12,
+          "bogeys_or_worse": 4,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 78.0,
+          "birdies_or_better": 1,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 11,
+          "bogeys_or_worse": 6,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 20,
+          "fairways_hit_est": 15
+        }
+      }
+    },
+    "felipe alvarez": {
+      "player_name": "Felipe Alvarez",
+      "rounds": {
+        "1": {
+          "strokes": 69.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 13,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 75.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 11,
+          "bogeys_or_worse": 5,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 25,
+          "fairways_hit_est": 14
+        }
+      }
+    },
+    "jackson van paris": {
+      "player_name": "Jackson Van Paris",
+      "rounds": {
+        "1": {
+          "strokes": 67.0,
+          "birdies_or_better": 4,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 13,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 69.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 15,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 19,
+          "fairways_hit_est": 21
+        }
+      }
+    },
+    "jackson buchanan": {
+      "player_name": "Jackson Buchanan",
+      "rounds": {
+        "1": {
+          "strokes": 69.0,
+          "birdies_or_better": 5,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 10,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 73.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 12,
+          "bogeys_or_worse": 4,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 21,
+          "fairways_hit_est": 16
+        }
+      }
+    },
+    "wells williams": {
+      "player_name": "Wells Williams",
+      "rounds": {
+        "1": {
+          "strokes": 71.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 11,
+          "bogeys_or_worse": 4,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 71.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 11,
+          "bogeys_or_worse": 4,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 26,
+          "fairways_hit_est": 17
+        }
+      }
+    },
+    "jake holbrook": {
+      "player_name": "Jake Holbrook",
+      "rounds": {
+        "1": {
+          "strokes": 73.0,
+          "birdies_or_better": 1,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 13,
+          "bogeys_or_worse": 4,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 73.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 9,
+          "bogeys_or_worse": 6,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 23,
+          "fairways_hit_est": 19
+        }
+      }
+    },
+    "john marshall butler": {
+      "player_name": "John Marshall Butler",
+      "rounds": {
+        "1": {
+          "strokes": 69.0,
+          "birdies_or_better": 1,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 17,
+          "bogeys_or_worse": 0,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 65.0,
+          "birdies_or_better": 6,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 11,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 26,
+          "fairways_hit_est": 23
+        }
+      }
+    },
+    "barend botha": {
+      "player_name": "Barend Botha",
+      "rounds": {
+        "1": {
+          "strokes": 72.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 10,
+          "bogeys_or_worse": 5,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 71.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 11,
+          "bogeys_or_worse": 4,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 23,
+          "fairways_hit_est": 15
+        }
+      }
+    },
+    "jack lundin": {
+      "player_name": "Jack Lundin",
+      "rounds": {
+        "1": {
+          "strokes": 68.0,
+          "birdies_or_better": 6,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 8,
+          "bogeys_or_worse": 4,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 77.0,
+          "birdies_or_better": 0,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 13,
+          "bogeys_or_worse": 5,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 25,
+          "fairways_hit_est": 16
+        }
+      }
+    },
+    "thomas ponder": {
+      "player_name": "Thomas Ponder",
+      "rounds": {
+        "1": {
+          "strokes": 68.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 16,
+          "bogeys_or_worse": 0,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 66.0,
+          "birdies_or_better": 6,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 10,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 24,
+          "fairways_hit_est": 24
+        }
+      }
+    },
+    "owen stamper": {
+      "player_name": "Owen Stamper",
+      "rounds": {
+        "1": {
+          "strokes": 72.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 11,
+          "bogeys_or_worse": 4,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 70.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 14,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 27,
+          "fairways_hit_est": 15
+        }
+      }
+    },
+    "matthew watkins": {
+      "player_name": "Matthew Watkins",
+      "rounds": {
+        "1": {
+          "strokes": 69.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 15,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 66.0,
+          "birdies_or_better": 6,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 10,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 25,
+          "fairways_hit_est": 17
+        }
+      }
+    },
+    "patrick sheehan": {
+      "player_name": "Patrick Sheehan",
+      "rounds": {
+        "1": {
+          "strokes": 68.0,
+          "birdies_or_better": 4,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 13,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 72.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 12,
+          "bogeys_or_worse": 4,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 24,
+          "fairways_hit_est": 15
+        }
+      }
+    },
+    "robbie higgins": {
+      "player_name": "Robbie Higgins",
+      "rounds": {
+        "1": {
+          "strokes": 73.0,
+          "birdies_or_better": 4,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 9,
+          "bogeys_or_worse": 5,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 74.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 12,
+          "bogeys_or_worse": 4,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 20,
+          "fairways_hit_est": 16
+        }
+      }
+    },
+    "bryan lee": {
+      "player_name": "Bryan Lee",
+      "rounds": {
+        "1": {
+          "strokes": 67.0,
+          "birdies_or_better": 4,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 13,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 67.0,
+          "birdies_or_better": 5,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 11,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 21,
+          "fairways_hit_est": 20
+        }
+      }
+    },
+    "sebastian moss": {
+      "player_name": "Sebastian Moss",
+      "rounds": {
+        "1": {
+          "strokes": 70.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 13,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 72.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 10,
+          "bogeys_or_worse": 5,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 24,
+          "fairways_hit_est": 20
+        }
+      }
+    },
+    "drew goodman": {
+      "player_name": "Drew Goodman",
+      "rounds": {
+        "1": {
+          "strokes": 68.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 14,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 68.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 14,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 27,
+          "fairways_hit_est": 14
+        }
+      }
+    },
+    "charlie nikitas": {
+      "player_name": "Charlie Nikitas",
+      "rounds": {
+        "1": {
+          "strokes": 70.0,
+          "birdies_or_better": 1,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 16,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 68.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 14,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 25,
+          "fairways_hit_est": 15
+        }
+      }
+    },
+    "sangha park": {
+      "player_name": "Sangha Park",
+      "rounds": {
+        "1": {
+          "strokes": 70.0,
+          "birdies_or_better": 4,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 12,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 69.0,
+          "birdies_or_better": 4,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 12,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 24,
+          "fairways_hit_est": 18
+        }
+      }
+    },
+    "filip jakubcik": {
+      "player_name": "Filip Jakubcik",
+      "rounds": {
+        "1": {
+          "strokes": 72.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 12,
+          "bogeys_or_worse": 4,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 69.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 13,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 20,
+          "fairways_hit_est": 19
+        }
+      }
+    },
+    "anthony delisanti": {
+      "player_name": "Anthony Delisanti",
+      "rounds": {
+        "1": {
+          "strokes": 69.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 14,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 67.0,
+          "birdies_or_better": 5,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 11,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 24,
+          "fairways_hit_est": 19
+        }
+      }
+    },
+    "carson bacha": {
+      "player_name": "Carson Bacha",
+      "rounds": {
+        "1": {
+          "strokes": 67.0,
+          "birdies_or_better": 4,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 13,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 73.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 11,
+          "bogeys_or_worse": 4,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 24,
+          "fairways_hit_est": 18
+        }
+      }
+    },
+    "brett roberts": {
+      "player_name": "Brett Roberts",
+      "rounds": {
+        "1": {
+          "strokes": 68.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 16,
+          "bogeys_or_worse": 0,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 69.0,
+          "birdies_or_better": 4,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 12,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 24,
+          "fairways_hit_est": 23
+        }
+      }
+    },
+    "charlie crockett": {
+      "player_name": "Charlie Crockett",
+      "rounds": {
+        "1": {
+          "strokes": 65.0,
+          "birdies_or_better": 6,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 11,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 73.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 12,
+          "bogeys_or_worse": 4,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 26,
+          "fairways_hit_est": 20
+        }
+      }
+    },
+    "jake peacock": {
+      "player_name": "Jake Peacock",
+      "rounds": {
+        "1": {
+          "strokes": 68.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 14,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 74.0,
+          "birdies_or_better": 1,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 13,
+          "bogeys_or_worse": 4,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 24,
+          "fairways_hit_est": 18
+        }
+      }
+    },
+    "quentin debove": {
+      "player_name": "Quentin Debove",
+      "rounds": {
+        "1": {
+          "strokes": 70.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 12,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 67.0,
+          "birdies_or_better": 4,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 13,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 25,
+          "fairways_hit_est": 19
+        }
+      }
+    },
+    "alex price": {
+      "player_name": "Alex Price",
+      "rounds": {
+        "1": {
+          "strokes": 71.0,
+          "birdies_or_better": 1,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 15,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 75.0,
+          "birdies_or_better": 1,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 13,
+          "bogeys_or_worse": 4,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 20,
+          "fairways_hit_est": 19
+        }
+      }
+    },
+    "seungtaek oh": {
+      "player_name": "Seungtaek Oh",
+      "rounds": {
+        "1": {
+          "strokes": 74.0,
+          "birdies_or_better": 1,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 13,
+          "bogeys_or_worse": 4,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 70.0,
+          "birdies_or_better": 4,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 11,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 20,
+          "fairways_hit_est": 13
+        }
+      }
+    },
+    "luke potter": {
+      "player_name": "Luke Potter",
+      "rounds": {
+        "1": {
+          "strokes": 65.0,
+          "birdies_or_better": 8,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 8,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 69.0,
+          "birdies_or_better": 1,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 17,
+          "bogeys_or_worse": 0,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 22,
+          "fairways_hit_est": 15
+        }
+      }
+    },
+    "jase summy": {
+      "player_name": "Jase Summy",
+      "rounds": {
+        "1": {
+          "strokes": 70.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 13,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 69.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 15,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 23,
+          "fairways_hit_est": 21
+        }
+      }
+    },
+    "ryan voois": {
+      "player_name": "Ryan Voois",
+      "rounds": {
+        "1": {
+          "strokes": 68.0,
+          "birdies_or_better": 4,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 12,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 69.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 15,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 29,
+          "fairways_hit_est": 20
+        }
+      }
+    },
+    "justin biwer": {
+      "player_name": "Justin Biwer",
+      "rounds": {
+        "1": {
+          "strokes": 67.0,
+          "birdies_or_better": 4,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 13,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 68.0,
+          "birdies_or_better": 4,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 12,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 24,
+          "fairways_hit_est": 21
+        }
+      }
+    },
+    "daniel svrd": {
+      "player_name": "Daniel Sv\u00e4rd",
+      "rounds": {
+        "1": {
+          "strokes": 69.0,
+          "birdies_or_better": 4,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 11,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 72.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 13,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 24,
+          "fairways_hit_est": 15
+        }
+      }
+    },
+    "seonghyeon an": {
+      "player_name": "Seonghyeon An",
+      "rounds": {
+        "1": {
+          "strokes": 69.0,
+          "birdies_or_better": 4,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 11,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 71.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 11,
+          "bogeys_or_worse": 4,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 22,
+          "fairways_hit_est": 20
+        }
+      }
+    },
+    "ethan evans": {
+      "player_name": "Ethan Evans",
+      "rounds": {
+        "1": {
+          "strokes": 78.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 10,
+          "bogeys_or_worse": 6,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 76.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 9,
+          "bogeys_or_worse": 6,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 21,
+          "fairways_hit_est": 14
+        }
+      }
+    },
+    "william love": {
+      "player_name": "William Love",
+      "rounds": {
+        "1": {
+          "strokes": 69.0,
+          "birdies_or_better": 4,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 11,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 71.0,
+          "birdies_or_better": 1,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 15,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 16,
+          "fairways_hit_est": 20
+        }
+      }
+    },
+    "mesa falleur": {
+      "player_name": "Mesa Falleur",
+      "rounds": {
+        "1": {
+          "strokes": 71.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 13,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 73.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 10,
+          "bogeys_or_worse": 5,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 18,
+          "fairways_hit_est": 15
+        }
+      }
+    },
+    "ian simon": {
+      "player_name": "Ian Simon",
+      "rounds": {
+        "1": {
+          "strokes": 67.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 15,
+          "bogeys_or_worse": 0,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 71.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 12,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 21,
+          "fairways_hit_est": 23
+        }
+      }
+    },
+    "alejandro alonso": {
+      "player_name": "Alejandro Alonso",
+      "rounds": {
+        "1": {
+          "strokes": 70.0,
+          "birdies_or_better": 1,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 16,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 73.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 13,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 21,
+          "fairways_hit_est": 21
+        }
+      }
+    },
+    "jackson chandler": {
+      "player_name": "Jackson Chandler",
+      "rounds": {
+        "1": {
+          "strokes": 69.0,
+          "birdies_or_better": 4,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 11,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 70.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 13,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 20,
+          "fairways_hit_est": 15
+        }
+      }
+    },
+    "ethan tseng": {
+      "player_name": "Ethan Tseng",
+      "rounds": {
+        "1": {
+          "strokes": 72.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 11,
+          "bogeys_or_worse": 4,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 71.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 13,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 22,
+          "fairways_hit_est": 12
+        }
+      }
+    },
+    "paul chang": {
+      "player_name": "Paul Chang",
+      "rounds": {
+        "1": {
+          "strokes": 71.0,
+          "birdies_or_better": 4,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 10,
+          "bogeys_or_worse": 4,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 66.0,
+          "birdies_or_better": 6,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 10,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 27,
+          "fairways_hit_est": 18
+        }
+      }
+    },
+    "tommy cocha": {
+      "player_name": "Tommy Cocha",
+      "rounds": {
+        "1": {
+          "strokes": 69.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 13,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 69.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 13,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 22,
+          "fairways_hit_est": 21
+        }
+      }
+    },
+    "joseph bramlett": {
+      "player_name": "Joseph Bramlett",
+      "rounds": {
+        "1": {
+          "strokes": 70.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 14,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 70.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 12,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 23,
+          "fairways_hit_est": 19
+        }
+      }
+    },
+    "bryan bigley": {
+      "player_name": "Bryan Bigley",
+      "rounds": {
+        "1": {
+          "strokes": 72.0,
+          "birdies_or_better": 1,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 14,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 75.0,
+          "birdies_or_better": 1,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 12,
+          "bogeys_or_worse": 5,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 18,
+          "fairways_hit_est": 18
+        }
+      }
+    },
+    "adam long": {
+      "player_name": "Adam Long",
+      "rounds": {
+        "1": {
+          "strokes": 72.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 11,
+          "bogeys_or_worse": 4,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 72.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 11,
+          "bogeys_or_worse": 4,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 20,
+          "fairways_hit_est": 18
+        }
+      }
+    },
+    "luke guthrie": {
+      "player_name": "Luke Guthrie",
+      "rounds": {
+        "1": {
+          "strokes": 75.0,
+          "birdies_or_better": 0,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 14,
+          "bogeys_or_worse": 4,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 69.0,
+          "birdies_or_better": 4,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 12,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 21,
+          "fairways_hit_est": 15
+        }
+      }
+    },
+    "roger sloan": {
+      "player_name": "Roger Sloan",
+      "rounds": {
+        "1": {
+          "strokes": 70.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 12,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 69.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 15,
+          "bogeys_or_worse": 1,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 24,
+          "fairways_hit_est": 19
+        }
+      }
+    },
+    "sanghee lee": {
+      "player_name": "Sanghee Lee",
+      "rounds": {
+        "1": {
+          "strokes": 78.0,
+          "birdies_or_better": 1,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 10,
+          "bogeys_or_worse": 7,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 74.0,
+          "birdies_or_better": 1,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 12,
+          "bogeys_or_worse": 5,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 17,
+          "fairways_hit_est": 17
+        }
+      }
+    },
+    "kh lee": {
+      "player_name": "K.H. Lee",
+      "rounds": {
+        "1": {
+          "strokes": 71.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 13,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 71.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 13,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 21,
+          "fairways_hit_est": 15
+        }
+      }
+    },
+    "jorge fernndez valds": {
+      "player_name": "Jorge Fern\u00e1ndez Vald\u00e9s",
+      "rounds": {
+        "1": {
+          "strokes": 69.0,
+          "birdies_or_better": 4,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 12,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 71.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 13,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 24,
+          "fairways_hit_est": 17
+        }
+      }
+    },
+    "zack fischer": {
+      "player_name": "Zack Fischer",
+      "rounds": {
+        "1": {
+          "strokes": 76.0,
+          "birdies_or_better": 4,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 7,
+          "bogeys_or_worse": 7,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 74.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 11,
+          "bogeys_or_worse": 5,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 17,
+          "fairways_hit_est": 17
+        }
+      }
+    },
+    "chez reavie": {
+      "player_name": "Chez Reavie",
+      "rounds": {
+        "1": {
+          "strokes": 70.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 13,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 74.0,
+          "birdies_or_better": 2,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 10,
+          "bogeys_or_worse": 6,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 19,
+          "fairways_hit_est": 20
+        }
+      }
+    },
+    "robby shelton": {
+      "player_name": "Robby Shelton",
+      "rounds": {
+        "1": {
+          "strokes": 70.0,
+          "birdies_or_better": 5,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 8,
+          "bogeys_or_worse": 5,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 70.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 12,
+          "bogeys_or_worse": 3,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 25,
+          "fairways_hit_est": 21
+        }
+      }
+    },
+    "carl yuan": {
+      "player_name": "Carl Yuan",
+      "rounds": {
+        "1": {
+          "strokes": 68.0,
+          "birdies_or_better": 5,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 11,
+          "bogeys_or_worse": 2,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        },
+        "2": {
+          "strokes": 71.0,
+          "birdies_or_better": 3,
+          "fairways_possible": 14,
+          "holes_played": 18,
+          "pars": 11,
+          "bogeys_or_worse": 4,
+          "par_total": 70,
+          "gir": null,
+          "fairways_hit_est": null
+        }
+      },
+      "cumulative_checkpoints": {
+        "2": {
+          "gir_count": 20,
+          "fairways_hit_est": 16
         }
       }
     }
